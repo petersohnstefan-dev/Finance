@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-11-30 21:01:22",
+    "time_str": "21:01:22",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "SHLS",
+    "direction": "SHORT",
+    "trigger_price": 7.4,
+    "change_1min_pct": 0.71,
+    "vol_ratio": 2.04,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SHLS stürzt um -0.71% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-11-30 21:01:21",
+    "time_str": "21:01:21",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "JOBY",
+    "direction": "LONG",
+    "trigger_price": 4.1,
+    "change_1min_pct": 0.61,
+    "vol_ratio": 0.94,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 JOBY explodiert um +0.61% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-11-30 20:55:55",
     "time_str": "20:55:55",
     "data_age_min": 0.9,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.09,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MNTS stürzt um -0.74% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-11-30 19:41:04",
-    "time_str": "19:41:04",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "LUNR",
-    "direction": "LONG",
-    "trigger_price": 10.98,
-    "change_1min_pct": 0.6,
-    "vol_ratio": 0.74,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 LUNR explodiert um +0.60% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-11-30 19:41:04",
-    "time_str": "19:41:04",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "ALAB",
-    "direction": "LONG",
-    "trigger_price": 220.12,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 0.78,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ALAB explodiert um +0.52% in 5 Min.! Momentum aktiv."
   }
 ]
