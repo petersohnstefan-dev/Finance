@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-01 10:55:56",
+    "time_str": "10:55:56",
+    "data_age_min": 0.3,
+    "window_span_min": 4.7,
+    "symbol": "MSTR",
+    "direction": "SHORT",
+    "trigger_price": 85.9,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MSTR stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 10:55:56",
+    "time_str": "10:55:56",
+    "data_age_min": 0.3,
+    "window_span_min": 4.6,
+    "symbol": "COIN",
+    "direction": "SHORT",
+    "trigger_price": 110.2,
+    "change_1min_pct": 0.57,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 COIN stürzt um -0.57% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-01 10:46:03",
     "time_str": "10:46:03",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MRNA stürzt um -0.82% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-11-30 22:20:58",
-    "time_str": "22:20:58",
-    "data_age_min": 1.7,
-    "window_span_min": 6.3,
-    "symbol": "DKNG",
-    "direction": "SHORT",
-    "trigger_price": 17.71,
-    "change_1min_pct": 0.56,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 DKNG stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-11-30 22:20:58",
-    "time_str": "22:20:58",
-    "data_age_min": 2.0,
-    "window_span_min": 6.0,
-    "symbol": "SNOW",
-    "direction": "LONG",
-    "trigger_price": 293.03,
-    "change_1min_pct": 0.54,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SNOW explodiert um +0.54% in 5 Min.! Momentum aktiv."
   }
 ]
