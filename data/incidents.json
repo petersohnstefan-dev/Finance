@@ -1,5 +1,22 @@
 [
  {
+  "timestamp": "2026-12-01 20:56:37",
+  "component": "portfolio",
+  "kind": "position_trimmed",
+  "severity": "info",
+  "message": "medium_term: DUOL von 25.0% auf 20% des Depots zurueckgestutzt (3 von 14 Stueck zu 158.88). Die Position war durch Kursgewinne ueber den Deckel gewachsen, den das Risikomodell beim Kauf gesetzt hatte.",
+  "context": {
+   "depot": "medium_term",
+   "symbol": "DUOL",
+   "anteil_vorher_pct": 25.0,
+   "deckel_pct": 20.0,
+   "gewinn_pct": 8.7,
+   "stueck_verkauft": 2.75
+  },
+  "count": 1,
+  "last_seen": "2026-12-01 20:56:37"
+ },
+ {
   "timestamp": "2026-12-01 10:29:19",
   "component": "ai_journal",
   "kind": "param_change_rejected",
