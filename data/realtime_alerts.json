@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-01 14:05:46",
+    "time_str": "14:05:46",
+    "data_age_min": 1.4,
+    "window_span_min": 4.4,
+    "symbol": "RUN",
+    "direction": "SHORT",
+    "trigger_price": 6.9,
+    "change_1min_pct": 0.72,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RUN stürzt um -0.72% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 14:05:45",
+    "time_str": "14:05:45",
+    "data_age_min": 0.5,
+    "window_span_min": 5.2,
+    "symbol": "HIMS",
+    "direction": "SHORT",
+    "trigger_price": 15.83,
+    "change_1min_pct": 0.5,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HIMS stürzt um -0.50% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-01 14:01:22",
     "time_str": "14:01:22",
     "data_age_min": 0.3,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 PANW stürzt um -0.50% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 12:16:03",
-    "time_str": "12:16:03",
-    "data_age_min": 1.9,
-    "window_span_min": 7.2,
-    "symbol": "NET",
-    "direction": "LONG",
-    "trigger_price": 324.8,
-    "change_1min_pct": 0.87,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NET explodiert um +0.87% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 12:10:56",
-    "time_str": "12:10:56",
-    "data_age_min": 3.2,
-    "window_span_min": 3.7,
-    "symbol": "ZS",
-    "direction": "SHORT",
-    "trigger_price": 253.11,
-    "change_1min_pct": 0.89,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ZS stürzt um -0.89% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
