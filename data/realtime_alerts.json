@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-01 11:01:27",
+    "time_str": "11:01:27",
+    "data_age_min": 0.1,
+    "window_span_min": 5.4,
+    "symbol": "MU",
+    "direction": "LONG",
+    "trigger_price": 699.88,
+    "change_1min_pct": 0.61,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MU explodiert um +0.61% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 11:01:27",
+    "time_str": "11:01:27",
+    "data_age_min": 0.0,
+    "window_span_min": 5.4,
+    "symbol": "NVDA",
+    "direction": "LONG",
+    "trigger_price": 155.74,
+    "change_1min_pct": 2.02,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NVDA explodiert um +2.02% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-01 10:55:56",
     "time_str": "10:55:56",
     "data_age_min": 0.3,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ZS stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-11-30 22:25:56",
-    "time_str": "22:25:56",
-    "data_age_min": 14.0,
-    "window_span_min": 2.9,
-    "symbol": "IONS",
-    "direction": "LONG",
-    "trigger_price": 28.87,
-    "change_1min_pct": 1.98,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 IONS explodiert um +1.98% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-11-30 22:25:56",
-    "time_str": "22:25:56",
-    "data_age_min": 0.5,
-    "window_span_min": 4.5,
-    "symbol": "MRNA",
-    "direction": "SHORT",
-    "trigger_price": 241.11,
-    "change_1min_pct": 0.82,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MRNA stürzt um -0.82% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
