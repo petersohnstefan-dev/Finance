@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-01 12:31:08",
+    "time_str": "12:31:08",
+    "data_age_min": 1.8,
+    "window_span_min": 2.4,
+    "symbol": "CRM",
+    "direction": "SHORT",
+    "trigger_price": 191.0,
+    "change_1min_pct": 0.78,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CRM stürzt um -0.78% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 12:31:05",
+    "time_str": "12:31:05",
+    "data_age_min": 5.0,
+    "window_span_min": 5.1,
+    "symbol": "QUBT",
+    "direction": "SHORT",
+    "trigger_price": 5.17,
+    "change_1min_pct": 0.77,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QUBT stürzt um -0.77% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 12:31:04",
+    "time_str": "12:31:04",
+    "data_age_min": 0.4,
+    "window_span_min": 4.7,
+    "symbol": "RKLB",
+    "direction": "LONG",
+    "trigger_price": 55.88,
+    "change_1min_pct": 0.58,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RKLB explodiert um +0.58% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-01 12:21:04",
     "time_str": "12:21:04",
     "data_age_min": 0.9,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SMH explodiert um +0.88% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 10:11:00",
-    "time_str": "10:11:00",
-    "data_age_min": 4.0,
-    "window_span_min": 5.0,
-    "symbol": "STRK-USD",
-    "direction": "LONG",
-    "trigger_price": 0.03,
-    "change_1min_pct": 1.46,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD explodiert um +1.46% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 10:05:54",
-    "time_str": "10:05:54",
-    "data_age_min": 0.1,
-    "window_span_min": 4.8,
-    "symbol": "INTC",
-    "direction": "SHORT",
-    "trigger_price": 58.94,
-    "change_1min_pct": 1.14,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 INTC stürzt um -1.14% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 10:05:49",
-    "time_str": "10:05:49",
-    "data_age_min": 0.0,
-    "window_span_min": 4.8,
-    "symbol": "IONQ",
-    "direction": "SHORT",
-    "trigger_price": 26.21,
-    "change_1min_pct": 1.09,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 IONQ stürzt um -1.09% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
