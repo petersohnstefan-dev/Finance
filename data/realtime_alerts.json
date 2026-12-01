@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-01 22:21:01",
+    "time_str": "22:21:01",
+    "data_age_min": 2.9,
+    "window_span_min": 4.2,
+    "symbol": "RDDT",
+    "direction": "LONG",
+    "trigger_price": 98.8,
+    "change_1min_pct": 0.82,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RDDT explodiert um +0.82% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 22:21:01",
+    "time_str": "22:21:01",
+    "data_age_min": 0.3,
+    "window_span_min": 4.8,
+    "symbol": "SMCI",
+    "direction": "SHORT",
+    "trigger_price": 25.45,
+    "change_1min_pct": 0.59,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SMCI stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-01 22:16:14",
     "time_str": "22:16:14",
     "data_age_min": 1.9,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.55,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 RXRX explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 21:50:54",
-    "time_str": "21:50:54",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "MRNA",
-    "direction": "SHORT",
-    "trigger_price": 238.42,
-    "change_1min_pct": 0.61,
-    "vol_ratio": 0.96,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MRNA stürzt um -0.61% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 21:45:57",
-    "time_str": "21:45:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "CHPT",
-    "direction": "SHORT",
-    "trigger_price": 9.43,
-    "change_1min_pct": 0.97,
-    "vol_ratio": 1.35,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CHPT stürzt um -0.97% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
