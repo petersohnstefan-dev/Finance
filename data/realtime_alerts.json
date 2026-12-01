@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-01 18:46:03",
+    "time_str": "18:46:03",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "FSLR",
+    "direction": "LONG",
+    "trigger_price": 153.04,
+    "change_1min_pct": 0.6,
+    "vol_ratio": 0.76,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FSLR explodiert um +0.60% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 18:46:01",
+    "time_str": "18:46:01",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "DNA",
+    "direction": "SHORT",
+    "trigger_price": 7.79,
+    "change_1min_pct": 0.64,
+    "vol_ratio": 1.08,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DNA stürzt um -0.64% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-01 18:41:07",
     "time_str": "18:41:07",
     "data_age_min": 1.1,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.89,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 OKTA stürzt um -0.81% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 18:01:22",
-    "time_str": "18:01:22",
-    "data_age_min": 0.4,
-    "window_span_min": 5.0,
-    "symbol": "MDB",
-    "direction": "SHORT",
-    "trigger_price": 331.79,
-    "change_1min_pct": 0.53,
-    "vol_ratio": 1.42,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MDB stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 18:01:22",
-    "time_str": "18:01:22",
-    "data_age_min": 0.4,
-    "window_span_min": 5.0,
-    "symbol": "ZS",
-    "direction": "SHORT",
-    "trigger_price": 257.49,
-    "change_1min_pct": 0.69,
-    "vol_ratio": 1.26,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ZS stürzt um -0.69% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
