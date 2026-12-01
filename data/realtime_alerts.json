@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-01 18:55:57",
+    "time_str": "18:55:57",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "RDDT",
+    "direction": "SHORT",
+    "trigger_price": 97.07,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 1.22,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RDDT stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-01 18:55:57",
+    "time_str": "18:55:57",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "CELH",
+    "direction": "SHORT",
+    "trigger_price": 33.46,
+    "change_1min_pct": 0.62,
+    "vol_ratio": 0.44,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CELH stürzt um -0.62% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-01 18:50:59",
     "time_str": "18:50:59",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.56,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ALAB stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 18:05:56",
-    "time_str": "18:05:56",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "HUBS",
-    "direction": "LONG",
-    "trigger_price": 201.48,
-    "change_1min_pct": 0.65,
-    "vol_ratio": 0.7,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 HUBS explodiert um +0.65% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 18:05:55",
-    "time_str": "18:05:55",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "ARVN",
-    "direction": "LONG",
-    "trigger_price": 7.39,
-    "change_1min_pct": 0.61,
-    "vol_ratio": 3.92,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ARVN explodiert um +0.61% in 5 Min.! Momentum aktiv."
   }
 ]
