@@ -6,7 +6,7 @@
       "name": "⚡ Kurzfristiges Trading-Depot (Tage–Wochen / Squeezes & Hebel)",
       "strategy": "Trendfolgendes Swing-Trading über Tage bis Wochen auf Ausbrüche und Smart-Money-Signale. Volatilitätsskalierter Stop (ATR-Vielfaches) und Chandelier-Trailing statt festem Kursziel – Verluste eng begrenzt, Gewinner dürfen laufen.",
       "initial_cash": 10000.0,
-      "cash": 8445.862484354535,
+      "cash": 7784.169982196878,
       "positions": {
         "VKTX": {
           "symbol": "VKTX",
@@ -20,7 +20,19 @@
           "reason": "🚨 Smart-Money Ausbruch (Alpha 72/100) | PCR: 0.16 | Viking Therapeutics (VKTX) Could Be 67% Undervalued Following New VK2735 Obesity Data | ⚖️ Tribunal (BUY): Das Mandat verlangt kurzfristiges Trading ueber Tage bis Wochen mit Fokus auf Momentum und Ausbrueche, wobei Bilanzqualitaet zweitrangig ist solange keine groben Schieflagen vorliegen. Mit einem Alpha-Score von 72.9, einem Breakout-Score von 70, einem extrem niedrigen Put-Call-Ratio von 0.16 (massives bullishes Options-Sentiment) und einem hohen Short Float von 19.5% sind die Bedingungen fuer einen Short Squeeze bzw. Momentum-Ausbruch voll und ganz erfuellt. Die geforderten Ablehnungsgruende greifen nicht: Die Datenabdeckung liegt bei 75% (ueber der 50%-Huerde), es besteht kein Klumpenrisiko, da aktuell 0 Positionen im Depot sind, und das Kaufargumentstuetzt sich neben dem Momentum stark auf positive News und fundamentale Medikamenten-Daten (VK2735).",
           "derivative_type": "STOCK",
           "peak_price": 32.64,
-          "last_updated": "12:31:39"
+          "last_updated": "12:46:15"
+        },
+        "NVDA": {
+          "symbol": "NVDA",
+          "name": "NVDA",
+          "shares": 4.2338,
+          "buy_price": 156.0515,
+          "current_price": 155.74,
+          "buy_date": "2026-12-01 12:46",
+          "stop_loss": 134.03,
+          "take_profit": null,
+          "reason": "⚡ Echtzeit-Spike (+2.0%, Alpha 60/100) | PCR 0.49 | News 59/100 | ⚖️ Tribunal (BUY): Das Kurzfrist-Trading-Mandat verlangt Fokus auf Momentum und Ausbrueche, waehrend Bilanzqualitaet zweitrangig ist. Der Echtzeit-Spike (+2.0%, Alpha 67.0) und das extrem bullische Put-Call-Ratio von 0.49 liefern starke kurzfristige Signale. Die Datenabdeckung liegt bei 75% (ueber dem Ausschlusskriterium von 50%), und das Kaufargument stuzt sich nicht auf nicht gemessene Bausteine, sondern auf messbare Echtzeit- und Optionsdaten. Keine der harten Ablehnungsbedingungen trifft zu.",
+          "derivative_type": "STOCK"
         }
       },
       "history": [
@@ -891,6 +903,17 @@
           "total": 721.44,
           "date": "2026-11-26 16:02",
           "reason": "🚨 Smart-Money Ausbruch (Alpha 72/100) | PCR: 0.16 | Viking Therapeutics (VKTX) Could Be 67% Undervalued Following New VK2735 Obesity Data | ⚖️ Tribunal (BUY): Das Mandat verlangt kurzfristiges Trading ueber Tage bis Wochen mit Fokus auf Momentum und Ausbrueche, wobei Bilanzqualitaet zweitrangig ist solange keine groben Schieflagen vorliegen. Mit einem Alpha-Score von 72.9, einem Breakout-Score von 70, einem extrem niedrigen Put-Call-Ratio von 0.16 (massives bullishes Options-Sentiment) und einem hohen Short Float von 19.5% sind die Bedingungen fuer einen Short Squeeze bzw. Momentum-Ausbruch voll und ganz erfuellt. Die geforderten Ablehnungsgruende greifen nicht: Die Datenabdeckung liegt bei 75% (ueber der 50%-Huerde), es besteht kein Klumpenrisiko, da aktuell 0 Positionen im Depot sind, und das Kaufargumentstuetzt sich neben dem Momentum stark auf positive News und fundamentale Medikamenten-Daten (VK2735)."
+        },
+        {
+          "type": "BUY",
+          "symbol": "NVDA",
+          "name": "NVDA",
+          "product_type": "STOCK",
+          "shares": 4.2338,
+          "price": 155.74,
+          "total": 660.69,
+          "date": "2026-12-01 12:46",
+          "reason": "⚡ Echtzeit-Spike (+2.0%, Alpha 60/100) | PCR 0.49 | News 59/100 | ⚖️ Tribunal (BUY): Das Kurzfrist-Trading-Mandat verlangt Fokus auf Momentum und Ausbrueche, waehrend Bilanzqualitaet zweitrangig ist. Der Echtzeit-Spike (+2.0%, Alpha 67.0) und das extrem bullische Put-Call-Ratio von 0.49 liefern starke kurzfristige Signale. Die Datenabdeckung liegt bei 75% (ueber dem Ausschlusskriterium von 50%), und das Kaufargument stuzt sich nicht auf nicht gemessene Bausteine, sondern auf messbare Echtzeit- und Optionsdaten. Keine der harten Ablehnungsbedingungen trifft zu."
         }
       ]
     },
@@ -2343,13 +2366,13 @@
           "name": "Gold Dec 26",
           "shares": 0.3232,
           "buy_price": 4640.8,
-          "current_price": 3690.6,
+          "current_price": 3690.9,
           "buy_date": "2026-08-24 22:07",
           "stop_loss": null,
           "take_profit": null,
           "reason": "Gold: Makro-Wertspeicher & Inflationsschutz im Bullenmarkt",
           "derivative_type": "STOCK",
-          "last_updated": "12:31:39",
+          "last_updated": "12:46:15",
           "peak_price": 4640.8
         },
         "BTC-USD": {
@@ -2357,13 +2380,13 @@
           "name": "Bitcoin USD",
           "shares": 0.019,
           "buy_price": 78964.48,
-          "current_price": 61237.52,
+          "current_price": 61234.98,
           "buy_date": "2026-08-24 22:07",
           "stop_loss": null,
           "take_profit": null,
           "reason": "Bitcoin: Digitales Gold & langfristiger Makrotrend über SMA200",
           "derivative_type": "STOCK",
-          "last_updated": "12:31:39",
+          "last_updated": "12:46:15",
           "peak_price": 86727.81
         },
         "UBER": {
@@ -2377,7 +2400,7 @@
           "take_profit": null,
           "reason": "🏰 Burggraben & Bilanz-Audit: 🛡️ Solide Bilanz | Piotroski: 6 / 9 (✅ Gute Solidität) | Analystenpotenzial 42.7% (ungedeckelt gekauft) | ⚖️ Tribunal (BUY): Der Langfrist-Score von 100, ein attraktives KGV von 15.50 sowie eine hohe Eigenkapitalrendite (ROE) von 37.16% untermauern die fundamentale Qualität und das Mandat für ein langfristiges Qualitätsinvestment, während die Bilanz mit einem Altman-Z-Score von 3.56 und einem Piotroski-Score von 6/9 solide bleibt und keine Ausschlusskriterien greifen.",
           "derivative_type": "STOCK",
-          "last_updated": "12:31:39",
+          "last_updated": "12:46:15",
           "peak_price": 72.18
         },
         "CRM": {
