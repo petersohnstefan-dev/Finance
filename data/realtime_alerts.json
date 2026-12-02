@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-02 09:01:07",
+    "time_str": "09:01:07",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "PYTH-USD",
+    "direction": "LONG",
+    "trigger_price": 0.05,
+    "change_1min_pct": 1.13,
+    "vol_ratio": 2.44,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PYTH-USD explodiert um +1.13% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 09:01:06",
+    "time_str": "09:01:06",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "INJ-USD",
+    "direction": "LONG",
+    "trigger_price": 6.03,
+    "change_1min_pct": 1.02,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INJ-USD explodiert um +1.02% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-02 07:20:51",
     "time_str": "07:20:51",
     "data_age_min": 1.9,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.42,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 STEM explodiert um +0.73% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 22:01:14",
-    "time_str": "22:01:14",
-    "data_age_min": 2.3,
-    "window_span_min": 5.0,
-    "symbol": "BKSY",
-    "direction": "SHORT",
-    "trigger_price": 18.64,
-    "change_1min_pct": 0.59,
-    "vol_ratio": 7.42,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BKSY stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-01 22:01:14",
-    "time_str": "22:01:14",
-    "data_age_min": 2.3,
-    "window_span_min": 5.0,
-    "symbol": "ALAB",
-    "direction": "SHORT",
-    "trigger_price": 226.18,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 4.44,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ALAB stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
