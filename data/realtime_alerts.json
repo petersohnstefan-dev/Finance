@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-02 14:05:51",
+    "time_str": "14:05:51",
+    "data_age_min": 8.2,
+    "window_span_min": 9.7,
+    "symbol": "S",
+    "direction": "LONG",
+    "trigger_price": 25.45,
+    "change_1min_pct": 0.63,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 S explodiert um +0.63% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 14:05:50",
+    "time_str": "14:05:50",
+    "data_age_min": 3.1,
+    "window_span_min": 5.8,
+    "symbol": "HIMS",
+    "direction": "SHORT",
+    "trigger_price": 15.27,
+    "change_1min_pct": 0.77,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HIMS stürzt um -0.77% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-02 14:01:33",
     "time_str": "14:01:33",
     "data_age_min": 0.0,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 RXRX explodiert um +0.61% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 11:36:00",
-    "time_str": "11:36:00",
-    "data_age_min": 4.9,
-    "window_span_min": 5.2,
-    "symbol": "ALAB",
-    "direction": "LONG",
-    "trigger_price": 201.0,
-    "change_1min_pct": 0.5,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ALAB explodiert um +0.50% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 11:16:01",
-    "time_str": "11:16:01",
-    "data_age_min": 3.8,
-    "window_span_min": 6.2,
-    "symbol": "QBTS",
-    "direction": "SHORT",
-    "trigger_price": 8.45,
-    "change_1min_pct": 0.59,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QBTS stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
