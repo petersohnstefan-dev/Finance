@@ -1,6 +1,6 @@
 {
-  "scan_time": "2026-12-02 09:11:14",
-  "total_scanned": 206,
+  "scan_time": "2026-12-02 09:16:29",
+  "total_scanned": 213,
   "data": [
     {
       "symbol": "CELH",
@@ -59,7 +59,7 @@
         "Analysten-Kurspotenzial +27.5%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "GTLB",
@@ -117,7 +117,7 @@
         "Unprofitabel / Verlust",
         "Analysten-Kurspotenzial +21.8%"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "CAVA",
@@ -175,7 +175,7 @@
         "Analysten-Kurspotenzial +30.5%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "ENPH",
@@ -232,7 +232,7 @@
         "Konservative Verschuldung (0.49)",
         "Analysten-Kurspotenzial +70.1%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "ALNY",
@@ -290,7 +290,65 @@
         "Hohe Nettomarge (52.8%)",
         "Analysten-Kurspotenzial +73.2%"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
+    },
+    {
+      "symbol": "MNTS",
+      "name": "Momentus Inc.",
+      "region": "USA",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "price": 2.3,
+      "currency": "USD",
+      "total_score": 85,
+      "short_score": 68,
+      "long_score": 47,
+      "breakout_score": 25,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "Insider Kauf (Wert: $1,254,316)"
+      ],
+      "vol_ratio": 0.85,
+      "daily_return_pct": -10.85,
+      "short_float": 7.1100004,
+      "short_ratio": 2.02,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Moderat Bullish / Trendfolge",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 61.24,
+      "pe": 0.13805522,
+      "forward_pe": -1.483871,
+      "peg": null,
+      "roe": -58.289002999999994,
+      "fcf_yield": -41.93473689611971,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 6.883,
+      "upside_pct": 247.82608695652178,
+      "target_mean_price": 8.0,
+      "analyst_rec": null,
+      "analyst_count": 1,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 25,
+      "recent_insider_buys": 4,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "Gesunder RSI (61.2)",
+        "Positives MACD-Momentum",
+        "Social Sentiment Sehr Bullish (77%)"
+      ],
+      "long_signals": [
+        "Günstiges KGV (0.1)",
+        "Niedrige Eigenkapitalrendite (-58.3%)",
+        "Hohe Verschuldung (6.88)",
+        "Negativer Free Cashflow",
+        "Analysten-Kurspotenzial +247.8%"
+      ],
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "ASTS",
@@ -321,7 +379,7 @@
       "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
       "rsi": 42.28,
       "pe": null,
-      "forward_pe": -21.661524,
+      "forward_pe": -18.306622,
       "peg": null,
       "roe": -43.232,
       "fcf_yield": -15.983351791516014,
@@ -347,64 +405,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +88.4%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
-    },
-    {
-      "symbol": "MNTS",
-      "name": "Momentus Inc.",
-      "region": "USA",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "price": 2.3,
-      "currency": "USD",
-      "total_score": 83,
-      "short_score": 68,
-      "long_score": 32,
-      "breakout_score": 25,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "Insider Kauf (Wert: $1,254,316)"
-      ],
-      "vol_ratio": 0.85,
-      "daily_return_pct": -10.85,
-      "short_float": 7.1100004,
-      "short_ratio": 2.02,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Moderat Bullish / Trendfolge",
-      "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
-      "rsi": 61.24,
-      "pe": null,
-      "forward_pe": -1.483871,
-      "peg": null,
-      "roe": -58.289002999999994,
-      "fcf_yield": -41.93473689611971,
-      "dividend_yield": 0.0,
-      "debt_to_equity": 6.883,
-      "upside_pct": 247.82608695652178,
-      "target_mean_price": 8.0,
-      "analyst_rec": null,
-      "analyst_count": 1,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 25,
-      "recent_insider_buys": 4,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "Gesunder RSI (61.2)",
-        "Positives MACD-Momentum",
-        "Social Sentiment Sehr Bullish (77%)"
-      ],
-      "long_signals": [
-        "Niedrige Eigenkapitalrendite (-58.3%)",
-        "Hohe Verschuldung (6.88)",
-        "Negativer Free Cashflow",
-        "Analysten-Kurspotenzial +247.8%"
-      ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "VKTX",
@@ -464,7 +465,7 @@
         "Analysten-Kurspotenzial +190.3%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "PLTR",
@@ -494,7 +495,7 @@
       "short_status": "?? Stark Bullish / Kauf-Setup",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
       "rsi": 57.58,
-      "pe": 121.1745,
+      "pe": 127.147896,
       "forward_pe": 70.945816,
       "peg": 1.14,
       "roe": 40.907001,
@@ -515,17 +516,17 @@
         "Gesunder RSI (57.6)",
         "Positives MACD-Momentum",
         "Am oberen Bollinger Band",
-        "Social Sentiment Sehr Bullish (88%)"
+        "Social Sentiment Sehr Bullish (86%)"
       ],
       "long_signals": [
-        "Hohes KGV (121.2)",
+        "Hohes KGV (127.1)",
         "Attraktives PEG-Ratio (1.14)",
         "Exzellente Eigenkapitalrendite (40.9%)",
         "Hohe Nettomarge (50.3%)",
         "Analysten-Kurspotenzial +23.5%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "HUBS",
@@ -583,7 +584,7 @@
         "Konservative Verschuldung (0.14)",
         "Starke Free-Cashflow-Rendite (6.7%)"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "DKNG",
@@ -641,7 +642,7 @@
         "Analysten-Kurspotenzial +45.9%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "FOUR",
@@ -700,7 +701,7 @@
         "Hohe Verschuldung (3.51)",
         "Starke Free-Cashflow-Rendite (13.6%)"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "SMCI",
@@ -760,7 +761,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +70.1%"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "RDWR",
@@ -817,7 +818,7 @@
         "Niedrige Eigenkapitalrendite (3.6%)",
         "Hohe Verschuldung (4.18)"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "ONON",
@@ -854,8 +855,8 @@
       "fcf_yield": 1.2183568371816067,
       "dividend_yield": 0.0,
       "debt_to_equity": 0.33669,
-      "upside_pct": 39.25403329065303,
-      "target_mean_price": 43.50296,
+      "upside_pct": 39.23763444302176,
+      "target_mean_price": 43.497837,
       "analyst_rec": 1.6875,
       "analyst_count": 31,
       "forum_mentions": 0,
@@ -873,10 +874,10 @@
         "Attraktives PEG-Ratio (0.21)",
         "Exzellente Eigenkapitalrendite (23.7%)",
         "Konservative Verschuldung (0.34)",
-        "Analysten-Kurspotenzial +39.3%",
+        "Analysten-Kurspotenzial +39.2%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "IONS",
@@ -937,7 +938,7 @@
         "Analysten-Kurspotenzial +122.4%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "HOOD",
@@ -995,7 +996,7 @@
         "Analysten-Kurspotenzial +67.3%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "ARGX",
@@ -1022,7 +1023,7 @@
       "short_status": "?? Stark Bullish / Kauf-Setup",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
       "rsi": 54.74,
-      "pe": 34.18012,
+      "pe": 34.563225,
       "forward_pe": 27.814249,
       "peg": 1.47,
       "roe": null,
@@ -1050,7 +1051,7 @@
         "Konservative Verschuldung (0.56)",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "TOST",
@@ -1104,7 +1105,7 @@
         "Attraktives PEG-Ratio (0.35)",
         "Exzellente Eigenkapitalrendite (25.6%)"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "BLNK",
@@ -1164,7 +1165,7 @@
         "Starke Free-Cashflow-Rendite (47.3%)",
         "Analysten-Kurspotenzial +537.8%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "APP",
@@ -1222,7 +1223,7 @@
         "Hohe Nettomarge (65.9%)",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "IOT",
@@ -1280,7 +1281,7 @@
         "Analysten-Kurspotenzial +28.4%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "CART",
@@ -1310,7 +1311,7 @@
       "short_status": "?? Stark Bullish / Kauf-Setup",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
       "rsi": 38.64,
-      "pe": 29.931936,
+      "pe": 30.248676,
       "forward_pe": 11.457695,
       "peg": 0.55,
       "roe": 15.568000000000001,
@@ -1337,7 +1338,7 @@
         "Solide Eigenkapitalrendite (15.6%)",
         "Starke Free-Cashflow-Rendite (7.5%)"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "FNTN.DE",
@@ -1394,7 +1395,7 @@
         "Starke Free-Cashflow-Rendite (19.1%)",
         "Dividendenrendite: 8.27%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "EUZ.DE",
@@ -1421,7 +1422,7 @@
       "short_status": "?? Stark Bullish / Kauf-Setup",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
       "rsi": 65.26,
-      "pe": 18.209301,
+      "pe": 18.642857,
       "forward_pe": 17.94863,
       "peg": 1.97,
       "roe": 21.069,
@@ -1443,13 +1444,13 @@
         "Positives MACD-Momentum"
       ],
       "long_signals": [
-        "Faires KGV (18.2)",
+        "Faires KGV (18.6)",
         "Exzellente Eigenkapitalrendite (21.1%)",
         "Konservative Verschuldung (0.14)",
         "Analysten-Kurspotenzial +40.1%",
         "Dividendenrendite: 1.40%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "INH.DE",
@@ -1457,7 +1458,7 @@
       "region": "Deutschland",
       "sector": "Industrials",
       "industry": "Conglomerates",
-      "price": 35.025,
+      "price": 34.75,
       "currency": "EUR",
       "total_score": 67,
       "short_score": 78,
@@ -1465,8 +1466,8 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.36,
-      "daily_return_pct": 1.52,
+      "vol_ratio": 0.4,
+      "daily_return_pct": 0.72,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -1475,15 +1476,15 @@
       "color": "gray",
       "short_status": "?? Stark Bullish / Kauf-Setup",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
-      "rsi": 46.82,
-      "pe": 7.924208,
-      "forward_pe": 8.087402,
+      "rsi": 45.41,
+      "pe": 7.861991,
+      "forward_pe": 8.023903,
       "peg": 0.39,
       "roe": 14.457999999999998,
-      "fcf_yield": 6.082178914436384,
+      "fcf_yield": 6.13031136858945,
       "dividend_yield": 3.83,
       "debt_to_equity": 0.96194,
-      "upside_pct": 23.911491791577447,
+      "upside_pct": 24.89208633093525,
       "target_mean_price": 43.4,
       "analyst_rec": 1.33333,
       "analyst_count": 5,
@@ -1494,7 +1495,7 @@
       "recent_insider_buys": 0,
       "short_signals": [
         "Über 200-Tage-Linie",
-        "Gesunder RSI (46.8)",
+        "Gesunder RSI (45.4)",
         "Positives MACD-Momentum"
       ],
       "long_signals": [
@@ -1502,11 +1503,11 @@
         "Attraktives PEG-Ratio (0.39)",
         "Solide Eigenkapitalrendite (14.5%)",
         "Starke Free-Cashflow-Rendite (6.1%)",
-        "Analysten-Kurspotenzial +23.9%",
+        "Analysten-Kurspotenzial +24.9%",
         "Analysten-Konsens: KAUFEN",
         "Dividendenrendite: 3.83%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "SPY",
@@ -1553,13 +1554,13 @@
         "Über 200-Tage-Linie",
         "Gesunder RSI (46.1)",
         "MACD Kaufsignal (Bullish Cross)",
-        "Social Sentiment Sehr Bullish (71%)"
+        "Social Sentiment Sehr Bullish (88%)"
       ],
       "long_signals": [
         "Faires KGV (23.5)",
         "Dividendenrendite: 100.00%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "VOO",
@@ -1612,7 +1613,7 @@
         "Faires KGV (22.9)",
         "Dividendenrendite: 1.07%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "XLE",
@@ -1665,7 +1666,7 @@
         "Faires KGV (15.8)",
         "Dividendenrendite: 2.18%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:15"
     },
     {
       "symbol": "XLY",
@@ -1719,7 +1720,7 @@
       "long_signals": [
         "Dividendenrendite: 81.00%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "BMRN",
@@ -1776,7 +1777,7 @@
         "Analysten-Kurspotenzial +37.9%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "SNOW",
@@ -1834,7 +1835,7 @@
         "Analysten-Kurspotenzial +42.0%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "ELF",
@@ -1861,7 +1862,7 @@
       "short_status": "?? Stark Bullish / Kauf-Setup",
       "long_status": "⚖️ Fair bewertet / Halteposition",
       "rsi": 51.51,
-      "pe": 84.42254,
+      "pe": 81.55102,
       "forward_pe": 28.587372,
       "peg": 2.46,
       "roe": 7.327999999999999,
@@ -1885,11 +1886,11 @@
         "Social Sentiment Sehr Bullish (82%)"
       ],
       "long_signals": [
-        "Hohes KGV (84.4)",
+        "Hohes KGV (81.6)",
         "Konservative Verschuldung (0.75)",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "AFRM",
@@ -1916,7 +1917,7 @@
       "short_status": "?? Moderat Bullish / Trendfolge",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
       "rsi": 49.23,
-      "pe": 11.357018,
+      "pe": 10.921666,
       "forward_pe": 13.422255,
       "peg": 0.01,
       "roe": 44.491002,
@@ -1939,14 +1940,14 @@
         "Social Sentiment Sehr Bullish (92%)"
       ],
       "long_signals": [
-        "Günstiges KGV (11.4)",
+        "Günstiges KGV (10.9)",
         "Attraktives PEG-Ratio (0.01)",
         "Exzellente Eigenkapitalrendite (44.5%)",
         "Hohe Nettomarge (43.9%)",
         "Analysten-Kurspotenzial +46.4%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "SHLS",
@@ -2001,7 +2002,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +34.6%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "XLB",
@@ -2053,7 +2054,7 @@
         "Faires KGV (21.5)",
         "Dividendenrendite: 1.64%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "NG=F",
@@ -2069,7 +2070,7 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.05,
+      "vol_ratio": 0.06,
       "daily_return_pct": 1.32,
       "short_float": null,
       "short_ratio": null,
@@ -2106,7 +2107,7 @@
         "Über 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "CRSP",
@@ -2164,7 +2165,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +87.3%"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "BEAM",
@@ -2224,7 +2225,7 @@
         "Analysten-Kurspotenzial +90.4%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "DUOL",
@@ -2280,7 +2281,7 @@
         "Attraktives PEG-Ratio (0.21)",
         "Hohe Verschuldung (5.68)"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "SYM",
@@ -2312,8 +2313,8 @@
       "short_status": "?? Moderat Bullish / Trendfolge",
       "long_status": "⚖️ Fair bewertet / Halteposition",
       "rsi": 60.47,
-      "pe": 188.45454,
-      "forward_pe": 38.191917,
+      "pe": 518.25,
+      "forward_pe": 56.75642,
       "peg": null,
       "roe": 15.515,
       "fcf_yield": 1.6583930431391822,
@@ -2336,11 +2337,11 @@
         "Social Sentiment Sehr Bullish (100%)"
       ],
       "long_signals": [
-        "Hohes KGV (188.5)",
+        "Hohes KGV (518.2)",
         "Solide Eigenkapitalrendite (15.5%)",
         "Analysten-Kurspotenzial +36.5%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "PATH",
@@ -2401,7 +2402,7 @@
         "Starke Free-Cashflow-Rendite (7.4%)",
         "Analysten-Kurspotenzial +25.6%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "MDB",
@@ -2435,7 +2436,7 @@
       "forward_pe": 41.925056,
       "peg": null,
       "roe": 1.989,
-      "fcf_yield": 2.0771640229214263,
+      "fcf_yield": 2.073955927445517,
       "dividend_yield": 0.0,
       "debt_to_equity": 1.846,
       "upside_pct": 31.846041666666668,
@@ -2460,7 +2461,7 @@
         "Analysten-Kurspotenzial +31.8%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "DRW3.DE",
@@ -2488,7 +2489,7 @@
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
       "rsi": 66.96,
       "pe": 14.035476,
-      "forward_pe": 14.017682,
+      "forward_pe": 13.943069,
       "peg": 3.6,
       "roe": 10.476,
       "fcf_yield": 6.80803852930442,
@@ -2515,7 +2516,7 @@
         "Starke Free-Cashflow-Rendite (6.8%)",
         "Dividendenrendite: 1.87%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "RUNE-USD",
@@ -2523,7 +2524,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.57695687,
+      "price": 0.5759334,
       "currency": "USD",
       "total_score": 64,
       "short_score": 78,
@@ -2532,7 +2533,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.82,
-      "daily_return_pct": 2.02,
+      "daily_return_pct": 1.83,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -2541,7 +2542,7 @@
       "color": "gray",
       "short_status": "?? Stark Bullish / Kauf-Setup",
       "long_status": "🚀 Starker Krypto-Makrotrend",
-      "rsi": 62.09,
+      "rsi": 61.88,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -2560,13 +2561,13 @@
       "recent_insider_buys": 0,
       "short_signals": [
         "Über 200-Tage-Linie",
-        "Gesunder RSI (62.1)",
+        "Gesunder RSI (61.9)",
         "Positives MACD-Momentum"
       ],
       "long_signals": [
         "Über 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:11"
     },
     {
       "symbol": "DIA",
@@ -2618,7 +2619,7 @@
         "Faires KGV (20.2)",
         "Dividendenrendite: 1.39%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "URTH",
@@ -2672,7 +2673,7 @@
         "Faires KGV (21.4)",
         "Dividendenrendite: 1.39%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "ROIV",
@@ -2732,7 +2733,7 @@
         "Negativer Free Cashflow",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "HALO",
@@ -2791,7 +2792,7 @@
         "Hohe Nettomarge (26.9%)",
         "Analysten-Kurspotenzial +28.4%"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "RDDT",
@@ -2850,7 +2851,7 @@
         "Hohe Nettomarge (32.1%)",
         "Analysten-Kurspotenzial +48.5%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "S",
@@ -2907,7 +2908,7 @@
         "Niedrige Eigenkapitalrendite (-23.0%)",
         "Unprofitabel / Verlust"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "ESTC",
@@ -2934,8 +2935,8 @@
       "short_status": "?? Moderat Bullish / Trendfolge",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
       "rsi": 43.95,
-      "pe": 20.912062,
-      "forward_pe": 20.902975,
+      "pe": 20.601486,
+      "forward_pe": 20.904814,
       "peg": null,
       "roe": 38.222,
       "fcf_yield": 5.664942560176646,
@@ -2957,14 +2958,14 @@
         "Social Sentiment Sehr Bullish (86%)"
       ],
       "long_signals": [
-        "Faires KGV (20.9)",
+        "Faires KGV (20.6)",
         "Exzellente Eigenkapitalrendite (38.2%)",
         "Hohe Nettomarge (22.8%)",
         "Konservative Verschuldung (0.44)",
         "Starke Free-Cashflow-Rendite (5.7%)",
         "Analysten-Kurspotenzial +23.2%"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "KVYO",
@@ -3024,7 +3025,7 @@
         "Konservative Verschuldung (0.16)",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "LUNR",
@@ -3082,7 +3083,7 @@
         "Analysten-Kurspotenzial +112.5%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "ZC=F",
@@ -3137,7 +3138,7 @@
       "long_signals": [
         "Über 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "ZS=F",
@@ -3145,7 +3146,7 @@
       "region": "🛢️ Rohstoffe",
       "sector": "Energie & Agrar",
       "industry": "N/A",
-      "price": 1282.75,
+      "price": 1282.5,
       "currency": "USX",
       "total_score": 63,
       "short_score": 60,
@@ -3154,7 +3155,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.26,
-      "daily_return_pct": 0.92,
+      "daily_return_pct": 0.9,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -3163,7 +3164,7 @@
       "color": "gray",
       "short_status": "?? Moderat Bullish / Trendfolge",
       "long_status": "🚀 Starker Rohstoff/Edelmetall-Makrotrend",
-      "rsi": 69.3,
+      "rsi": 69.24,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -3189,7 +3190,7 @@
         "Über 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Hoch"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "CT=F",
@@ -3245,7 +3246,7 @@
         "Über 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Hoch"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "PACB",
@@ -3300,7 +3301,7 @@
         "Über 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "NVAX",
@@ -3356,7 +3357,7 @@
       "long_signals": [
         "Unter 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "RXRX",
@@ -3387,7 +3388,7 @@
       "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
       "rsi": 45.34,
       "pe": null,
-      "forward_pe": -4.1194005,
+      "forward_pe": -4.1928453,
       "peg": null,
       "roe": -48.716998000000004,
       "fcf_yield": -9.78528937362215,
@@ -3414,7 +3415,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +104.2%"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "CHPT",
@@ -3471,7 +3472,7 @@
         "Starke Free-Cashflow-Rendite (12.8%)",
         "Kurs über Analystenziel (-21.6%)"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "ARRY",
@@ -3529,7 +3530,7 @@
         "Starke Free-Cashflow-Rendite (16.6%)",
         "Analysten-Kurspotenzial +39.0%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "VTI",
@@ -3582,7 +3583,7 @@
         "Faires KGV (22.4)",
         "Dividendenrendite: 1.06%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "ARKG",
@@ -3632,7 +3633,7 @@
       "long_signals": [
         "Über 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "CRWD",
@@ -3688,7 +3689,7 @@
         "Konservative Verschuldung (0.14)",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "OKTA",
@@ -3716,7 +3717,7 @@
       "long_status": "⚖️ Fair bewertet / Halteposition",
       "rsi": 62.52,
       "pe": 124.26506,
-      "forward_pe": 47.11471,
+      "forward_pe": 47.081917,
       "peg": 1.4,
       "roe": 4.3130003,
       "fcf_yield": 2.8773314900682787,
@@ -3744,7 +3745,7 @@
         "Konservative Verschuldung (0.76)",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "ALAB",
@@ -3801,7 +3802,7 @@
         "Analysten-Kurspotenzial +49.7%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "JEN.DE",
@@ -3857,26 +3858,24 @@
         "Analysten-Konsens: KAUFEN",
         "Dividendenrendite: 1.14%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
-      "symbol": "BZ=F",
-      "name": "Brent Crude Oil Last Day Financ",
-      "region": "🛢️ Rohstoffe",
-      "sector": "Energie & Agrar",
+      "symbol": "INJ-USD",
+      "name": "Injective USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 95.82,
+      "price": 6.033,
       "currency": "USD",
       "total_score": 61,
-      "short_score": 63,
+      "short_score": 60,
       "long_score": 70,
-      "breakout_score": 15,
+      "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
-      ],
-      "vol_ratio": 0.18,
-      "daily_return_pct": 1.09,
+      "breakout_triggers": [],
+      "vol_ratio": 0.65,
+      "daily_return_pct": -0.51,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -3884,8 +3883,8 @@
       "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
       "color": "gray",
       "short_status": "?? Moderat Bullish / Trendfolge",
-      "long_status": "🚀 Starker Rohstoff/Edelmetall-Makrotrend",
-      "rsi": 57.51,
+      "long_status": "🚀 Starker Krypto-Makrotrend",
+      "rsi": 32.1,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -3905,13 +3904,12 @@
       "short_signals": [
         "Abwärtstrend",
         "Über 200-Tage-Linie",
-        "Gesunder RSI (57.5)",
-        "Positives MACD-Momentum"
+        "MACD Kaufsignal (Bullish Cross)"
       ],
       "long_signals": [
         "Über 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:11"
     },
     {
       "symbol": "CC=F",
@@ -3963,7 +3961,7 @@
       "long_signals": [
         "Über 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "ARVN",
@@ -4021,7 +4019,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +92.6%"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "SRPT",
@@ -4052,7 +4050,7 @@
       "long_status": "⚖️ Fair bewertet / Halteposition",
       "rsi": 36.58,
       "pe": 742.50006,
-      "forward_pe": 9.885107,
+      "forward_pe": 10.011124,
       "peg": null,
       "roe": -8.046000000000001,
       "fcf_yield": 6.864491227176134,
@@ -4081,7 +4079,7 @@
         "Starke Free-Cashflow-Rendite (6.9%)",
         "Analysten-Kurspotenzial +47.2%"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "INCY",
@@ -4136,7 +4134,7 @@
         "Konservative Verschuldung (0.66)",
         "Starke Free-Cashflow-Rendite (5.4%)"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "IONQ",
@@ -4193,7 +4191,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +94.6%"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "TEM",
@@ -4251,7 +4249,7 @@
         "Hohe Verschuldung (2.86)",
         "Analysten-Kurspotenzial +44.8%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "DDOG",
@@ -4279,7 +4277,7 @@
       "long_status": "✅ Solides Langfrist-Investment",
       "rsi": 53.76,
       "pe": 256.7639,
-      "forward_pe": 58.082253,
+      "forward_pe": 57.976967,
       "peg": 5.39,
       "roe": 6.426,
       "fcf_yield": 1.5978318759686403,
@@ -4307,7 +4305,7 @@
         "Analysten-Kurspotenzial +45.1%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "FTNT",
@@ -4364,7 +4362,7 @@
         "Hohe Nettomarge (29.0%)",
         "Konservative Verschuldung (0.25)"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "BILL",
@@ -4395,7 +4393,7 @@
       "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
       "rsi": 72.38,
       "pe": 119.42308,
-      "forward_pe": 13.356906,
+      "forward_pe": 13.370135,
       "peg": null,
       "roe": 1.447,
       "fcf_yield": 2.8797032830279,
@@ -4420,7 +4418,62 @@
         "Niedrige Eigenkapitalrendite (1.4%)",
         "Konservative Verschuldung (0.57)"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
+    },
+    {
+      "symbol": "RGTI",
+      "name": "Rigetti Computing, Inc.",
+      "region": "USA",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "price": 9.92,
+      "currency": "USD",
+      "total_score": 61,
+      "short_score": 58,
+      "long_score": 44,
+      "breakout_score": 25,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "🪤 Hohe Leerverkaufsquote (20.2% Short Float)"
+      ],
+      "vol_ratio": 1.09,
+      "daily_return_pct": 11.34,
+      "short_float": 20.22,
+      "short_ratio": 4.13,
+      "squeeze_score": 50.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Neutral / Konsolidierung",
+      "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
+      "rsi": 37.27,
+      "pe": null,
+      "forward_pe": -45.296806,
+      "peg": null,
+      "roe": -8.939,
+      "fcf_yield": -0.7968015476281356,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 1.331,
+      "upside_pct": 91.43921370967743,
+      "target_mean_price": 18.99077,
+      "analyst_rec": 1.92857,
+      "analyst_count": 13,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum",
+        "Social Sentiment Sehr Bullish (80%)"
+      ],
+      "long_signals": [
+        "Niedrige Eigenkapitalrendite (-8.9%)",
+        "Negativer Free Cashflow",
+        "Analysten-Kurspotenzial +91.4%"
+      ],
+      "last_updated": "2026-12-02 09:16:23"
     },
     {
       "symbol": "QUBT",
@@ -4478,62 +4531,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +237.7%"
       ],
-      "last_updated": "2026-12-02 09:11:11"
-    },
-    {
-      "symbol": "RGTI",
-      "name": "Rigetti Computing, Inc.",
-      "region": "USA",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "price": 9.92,
-      "currency": "USD",
-      "total_score": 61,
-      "short_score": 58,
-      "long_score": 44,
-      "breakout_score": 25,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "🪤 Hohe Leerverkaufsquote (20.2% Short Float)"
-      ],
-      "vol_ratio": 1.09,
-      "daily_return_pct": 11.34,
-      "short_float": 20.22,
-      "short_ratio": 4.13,
-      "squeeze_score": 50.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Neutral / Konsolidierung",
-      "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
-      "rsi": 37.27,
-      "pe": null,
-      "forward_pe": -45.296806,
-      "peg": null,
-      "roe": -8.939,
-      "fcf_yield": -0.7968015476281356,
-      "dividend_yield": 0.0,
-      "debt_to_equity": 1.331,
-      "upside_pct": 91.43921370967743,
-      "target_mean_price": 18.99077,
-      "analyst_rec": 1.92857,
-      "analyst_count": 13,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum",
-        "Social Sentiment Sehr Bullish (80%)"
-      ],
-      "long_signals": [
-        "Niedrige Eigenkapitalrendite (-8.9%)",
-        "Negativer Free Cashflow",
-        "Analysten-Kurspotenzial +91.4%"
-      ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "SBS.DE",
@@ -4591,7 +4589,63 @@
         "Analysten-Konsens: KAUFEN",
         "Dividendenrendite: 2.03%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "WUW.DE",
+      "name": "WUESTENROT+WUERTT.AG O.N.",
+      "region": "Deutschland",
+      "sector": "Financial Services",
+      "industry": "Insurance - Life",
+      "price": 13.5,
+      "currency": "EUR",
+      "total_score": 61,
+      "short_score": 58,
+      "long_score": 71,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.04,
+      "daily_return_pct": -0.3,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Neutral / Konsolidierung",
+      "long_status": "✅ Solides Langfrist-Investment",
+      "rsi": 54.76,
+      "pe": 9.375,
+      "forward_pe": 6.716418,
+      "peg": 0.04,
+      "roe": 2.701,
+      "fcf_yield": -546.6038583451655,
+      "dividend_yield": 4.77,
+      "debt_to_equity": 1.90954,
+      "upside_pct": 48.148148148148145,
+      "target_mean_price": 20.0,
+      "analyst_rec": null,
+      "analyst_count": 1,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "Gesunder RSI (54.8)",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Günstiges KGV (9.4)",
+        "Attraktives PEG-Ratio (0.04)",
+        "Niedrige Eigenkapitalrendite (2.7%)",
+        "Negativer Free Cashflow",
+        "Analysten-Kurspotenzial +48.1%",
+        "Dividendenrendite: 4.77%"
+      ],
+      "last_updated": "2026-12-02 09:16:28"
     },
     {
       "symbol": "NEAR-USD",
@@ -4599,7 +4653,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 3.1003,
+      "price": 3.105,
       "currency": "USD",
       "total_score": 60,
       "short_score": 53,
@@ -4610,7 +4664,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 0.94,
-      "daily_return_pct": -1.74,
+      "daily_return_pct": -1.59,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -4619,7 +4673,7 @@
       "color": "gray",
       "short_status": "?? Neutral / Konsolidierung",
       "long_status": "🚀 Starker Krypto-Makrotrend",
-      "rsi": 41.37,
+      "rsi": 41.53,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -4644,59 +4698,7 @@
       "long_signals": [
         "Über 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:02"
-    },
-    {
-      "symbol": "EEM",
-      "name": "iShares MSCI Emerging Index Fun",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 60.42,
-      "currency": "USD",
-      "total_score": 60,
-      "short_score": 58,
-      "long_score": 65,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.66,
-      "daily_return_pct": 1.1,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Neutral / Konsolidierung",
-      "long_status": "✅ Solides Langfrist-Investment",
-      "rsi": 49.61,
-      "pe": 14.185611,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 1.83,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "Gesunder RSI (49.6)",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Günstiges KGV (14.2)",
-        "Dividendenrendite: 1.83%"
-      ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:10"
     },
     {
       "symbol": "SOXX",
@@ -4748,7 +4750,109 @@
       "long_signals": [
         "Dividendenrendite: 27.00%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:14"
+    },
+    {
+      "symbol": "EEM",
+      "name": "iShares MSCI Emerging Index Fun",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 60.42,
+      "currency": "USD",
+      "total_score": 60,
+      "short_score": 58,
+      "long_score": 65,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.66,
+      "daily_return_pct": 1.1,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Neutral / Konsolidierung",
+      "long_status": "✅ Solides Langfrist-Investment",
+      "rsi": 49.61,
+      "pe": 14.185611,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 1.83,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "Gesunder RSI (49.6)",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Günstiges KGV (14.2)",
+        "Dividendenrendite: 1.83%"
+      ],
+      "last_updated": "2026-12-02 09:16:14"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "State Street Real Estate Select",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 43.56,
+      "currency": "USD",
+      "total_score": 60,
+      "short_score": 67,
+      "long_score": 50,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 1.34,
+      "daily_return_pct": -0.3,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Moderat Bullish / Trendfolge",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 38.62,
+      "pe": 29.08711,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 3.34,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Starker Aufwärtstrend",
+        "Über 200-Tage-Linie"
+      ],
+      "long_signals": [
+        "Dividendenrendite: 3.34%"
+      ],
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "XLU",
@@ -4804,7 +4908,7 @@
         "Faires KGV (18.1)",
         "Dividendenrendite: 2.79%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "XLI",
@@ -4856,57 +4960,7 @@
       "long_signals": [
         "Dividendenrendite: 1.13%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
-    },
-    {
-      "symbol": "XLRE",
-      "name": "State Street Real Estate Select",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 43.56,
-      "currency": "USD",
-      "total_score": 60,
-      "short_score": 67,
-      "long_score": 50,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 1.34,
-      "daily_return_pct": -0.3,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Moderat Bullish / Trendfolge",
-      "long_status": "⚖️ Fair bewertet / Halteposition",
-      "rsi": 38.62,
-      "pe": 29.08711,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 3.34,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Starker Aufwärtstrend",
-        "Über 200-Tage-Linie"
-      ],
-      "long_signals": [
-        "Dividendenrendite: 3.34%"
-      ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "ARKQ",
@@ -4958,58 +5012,7 @@
       "long_signals": [
         "Dividendenrendite: 28.00%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
-    },
-    {
-      "symbol": "SB=F",
-      "name": "Sugar #11 Mar 27",
-      "region": "🛢️ Rohstoffe",
-      "sector": "Energie & Agrar",
-      "industry": "N/A",
-      "price": 17.82,
-      "currency": "USX",
-      "total_score": 60,
-      "short_score": 53,
-      "long_score": 70,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.03,
-      "daily_return_pct": -2.62,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Neutral / Konsolidierung",
-      "long_status": "🚀 Starker Rohstoff/Edelmetall-Makrotrend",
-      "rsi": 42.92,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Über 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Über 200-Tage-Trendlinie"
-      ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "MRNA",
@@ -5068,7 +5071,58 @@
         "Negativer Free Cashflow",
         "Kurs über Analystenziel (-31.4%)"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
+    },
+    {
+      "symbol": "SB=F",
+      "name": "Sugar #11 Mar 27",
+      "region": "🛢️ Rohstoffe",
+      "sector": "Energie & Agrar",
+      "industry": "N/A",
+      "price": 17.88,
+      "currency": "USX",
+      "total_score": 60,
+      "short_score": 53,
+      "long_score": 70,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.03,
+      "daily_return_pct": -2.3,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Neutral / Konsolidierung",
+      "long_status": "🚀 Starker Rohstoff/Edelmetall-Makrotrend",
+      "rsi": 43.48,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Über 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Über 200-Tage-Trendlinie"
+      ],
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "SOFI",
@@ -5098,7 +5152,7 @@
       "long_status": "✅ Solides Langfrist-Investment",
       "rsi": 27.97,
       "pe": 25.181818,
-      "forward_pe": 15.468293,
+      "forward_pe": 15.395561,
       "peg": 5.27,
       "roe": 7.351000000000001,
       "fcf_yield": null,
@@ -5124,7 +5178,7 @@
         "Konservative Verschuldung (0.35)",
         "Analysten-Kurspotenzial +48.8%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "LCID",
@@ -5185,7 +5239,7 @@
         "Analysten-Kurspotenzial +96.1%",
         "Analysten-Konsens: Halten / Verkaufen"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "NET",
@@ -5239,62 +5293,7 @@
         "Unprofitabel / Verlust",
         "Hohe Verschuldung (3.21)"
       ],
-      "last_updated": "2026-12-02 09:11:10"
-    },
-    {
-      "symbol": "HAG.DE",
-      "name": "HENSOLDT AG                   I",
-      "region": "Deutschland",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "price": 86.08,
-      "currency": "EUR",
-      "total_score": 60,
-      "short_score": 75,
-      "long_score": 38,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.09,
-      "daily_return_pct": 1.53,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Stark Bullish / Kauf-Setup",
-      "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
-      "rsi": 67.01,
-      "pe": 61.92806,
-      "forward_pe": 33.719177,
-      "peg": 3.17,
-      "roe": 16.580000000000002,
-      "fcf_yield": 2.6716814838557044,
-      "dividend_yield": 65.0,
-      "debt_to_equity": 1.57559,
-      "upside_pct": 8.619888475836433,
-      "target_mean_price": 93.5,
-      "analyst_rec": 2.0,
-      "analyst_count": 16,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Starker Aufwärtstrend",
-        "Über 200-Tage-Linie",
-        "Positives MACD-Momentum",
-        "Am oberen Bollinger Band"
-      ],
-      "long_signals": [
-        "Hohes KGV (61.9)",
-        "Erhöhtes PEG-Ratio (3.17)",
-        "Solide Eigenkapitalrendite (16.6%)",
-        "Dividendenrendite: 65.00%"
-      ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "MLP.DE",
@@ -5323,7 +5322,7 @@
       "short_status": "?? Moderat Bullish / Trendfolge",
       "long_status": "✅ Solides Langfrist-Investment",
       "rsi": 34.25,
-      "pe": 17.625,
+      "pe": 18.491802,
       "forward_pe": 13.536055,
       "peg": 4.21,
       "roe": 11.781,
@@ -5344,12 +5343,12 @@
         "Social Sentiment Sehr Bullish (100%)"
       ],
       "long_signals": [
-        "Faires KGV (17.6)",
+        "Faires KGV (18.5)",
         "Erhöhtes PEG-Ratio (4.21)",
         "Analysten-Kurspotenzial +25.0%",
         "Dividendenrendite: 3.15%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "IWM",
@@ -5401,7 +5400,7 @@
         "Faires KGV (16.1)",
         "Dividendenrendite: 98.00%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "XLF",
@@ -5453,7 +5452,7 @@
         "Faires KGV (15.4)",
         "Dividendenrendite: 1.46%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:15"
     },
     {
       "symbol": "XLV",
@@ -5503,7 +5502,7 @@
       "long_signals": [
         "Dividendenrendite: 1.38%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:15"
     },
     {
       "symbol": "COPX",
@@ -5556,7 +5555,60 @@
         "Günstiges KGV (13.9)",
         "Dividendenrendite: 2.66%"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
+    },
+    {
+      "symbol": "SHY",
+      "name": "iShares 1-3 Year Treasury Bond ",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 81.13,
+      "currency": "USD",
+      "total_score": 59,
+      "short_score": 65,
+      "long_score": 38,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 1.03,
+      "daily_return_pct": -0.49,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Moderat Bullish / Trendfolge",
+      "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
+      "rsi": 42.52,
+      "pe": 3687.727,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 3.61,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Über 200-Tage-Linie",
+        "MACD Verkaufssignal (Bearish Cross)",
+        "Am unteren Bollinger Band",
+        "Social Sentiment Sehr Bullish (100%)"
+      ],
+      "long_signals": [
+        "Hohes KGV (3687.7)",
+        "Dividendenrendite: 3.61%"
+      ],
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
       "symbol": "ZS",
@@ -5584,7 +5636,7 @@
       "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
       "rsi": 78.4,
       "pe": null,
-      "forward_pe": 45.355503,
+      "forward_pe": 45.787205,
       "peg": null,
       "roe": -3.308,
       "fcf_yield": 2.5536125040643483,
@@ -5612,7 +5664,7 @@
         "Unprofitabel / Verlust",
         "Konservative Verschuldung (0.66)"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "QBTS",
@@ -5669,7 +5721,60 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +169.5%"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:23"
+    },
+    {
+      "symbol": "HAG.DE",
+      "name": "HENSOLDT AG                   I",
+      "region": "Deutschland",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "price": 85.72,
+      "currency": "EUR",
+      "total_score": 59,
+      "short_score": 68,
+      "long_score": 38,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.09,
+      "daily_return_pct": 1.11,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Moderat Bullish / Trendfolge",
+      "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
+      "rsi": 66.39,
+      "pe": 61.669067,
+      "forward_pe": 33.57816,
+      "peg": 3.17,
+      "roe": 16.580000000000002,
+      "fcf_yield": 2.6829019451911047,
+      "dividend_yield": 65.0,
+      "debt_to_equity": 1.57559,
+      "upside_pct": 9.07606159589361,
+      "target_mean_price": 93.5,
+      "analyst_rec": 2.0,
+      "analyst_count": 16,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Über 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Hohes KGV (61.7)",
+        "Erhöhtes PEG-Ratio (3.17)",
+        "Solide Eigenkapitalrendite (16.6%)",
+        "Dividendenrendite: 65.00%"
+      ],
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "NDX1.DE",
@@ -5677,7 +5782,7 @@
       "region": "Deutschland",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 37.94,
+      "price": 38.02,
       "currency": "EUR",
       "total_score": 59,
       "short_score": 32,
@@ -5685,8 +5790,8 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.09,
-      "daily_return_pct": 3.15,
+      "vol_ratio": 0.1,
+      "daily_return_pct": 3.37,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -5695,15 +5800,15 @@
       "color": "blue",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
-      "rsi": 36.5,
-      "pe": 18.59804,
-      "forward_pe": 13.624056,
+      "rsi": 36.84,
+      "pe": 20.010527,
+      "forward_pe": 13.811793,
       "peg": 0.11,
       "roe": 36.991,
-      "fcf_yield": 6.0471824881340845,
+      "fcf_yield": 6.034457788845537,
       "dividend_yield": 0.0,
       "debt_to_equity": 0.32726999999999995,
-      "upside_pct": 37.40993674222457,
+      "upside_pct": 37.12080483955812,
       "target_mean_price": 52.13333,
       "analyst_rec": 1.73333,
       "analyst_count": 15,
@@ -5716,15 +5821,15 @@
         "Unter 200-Tage-Linie"
       ],
       "long_signals": [
-        "Faires KGV (18.6)",
+        "Faires KGV (20.0)",
         "Attraktives PEG-Ratio (0.11)",
         "Exzellente Eigenkapitalrendite (37.0%)",
         "Konservative Verschuldung (0.33)",
         "Starke Free-Cashflow-Rendite (6.0%)",
-        "Analysten-Kurspotenzial +37.4%",
+        "Analysten-Kurspotenzial +37.1%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "OHB.DE",
@@ -5740,7 +5845,7 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.73,
       "daily_return_pct": -2.2,
       "short_float": null,
       "short_ratio": null,
@@ -5781,7 +5886,7 @@
         "Analysten-Konsens: KAUFEN",
         "Dividendenrendite: 29.00%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "QQQ",
@@ -5832,7 +5937,7 @@
       "long_signals": [
         "Dividendenrendite: 45.00%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "XLP",
@@ -5886,7 +5991,7 @@
         "Faires KGV (24.4)",
         "Dividendenrendite: 2.46%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:15"
     },
     {
       "symbol": "ARKW",
@@ -5937,7 +6042,61 @@
       "long_signals": [
         "Dividendenrendite: 1.60%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "Brent Crude Oil Last Day Financ",
+      "region": "🛢️ Rohstoffe",
+      "sector": "Energie & Agrar",
+      "industry": "N/A",
+      "price": 95.65,
+      "currency": "USD",
+      "total_score": 58,
+      "short_score": 63,
+      "long_score": 35,
+      "breakout_score": 15,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
+      ],
+      "vol_ratio": 0.19,
+      "daily_return_pct": 0.91,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Moderat Bullish / Trendfolge",
+      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
+      "rsi": 57.15,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Über 200-Tage-Linie",
+        "Gesunder RSI (57.1)",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie"
+      ],
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "COIN",
@@ -5967,7 +6126,7 @@
       "long_status": "⚖️ Fair bewertet / Halteposition",
       "rsi": 32.71,
       "pe": null,
-      "forward_pe": 43.288143,
+      "forward_pe": 43.02557,
       "peg": null,
       "roe": -4.6830002,
       "fcf_yield": 12.689768979227168,
@@ -5994,62 +6153,7 @@
         "Starke Free-Cashflow-Rendite (12.7%)",
         "Analysten-Kurspotenzial +71.3%"
       ],
-      "last_updated": "2026-12-02 09:11:09"
-    },
-    {
-      "symbol": "RIVN",
-      "name": "Rivian Automotive, Inc.",
-      "region": "USA",
-      "sector": "Consumer Cyclical",
-      "industry": "Auto Manufacturers",
-      "price": 12.46,
-      "currency": "USD",
-      "total_score": 58,
-      "short_score": 48,
-      "long_score": 29,
-      "breakout_score": 25,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "🪤 Hohe Leerverkaufsquote (15.5% Short Float)"
-      ],
-      "vol_ratio": 0.86,
-      "daily_return_pct": 1.8,
-      "short_float": 15.52,
-      "short_ratio": 5.94,
-      "squeeze_score": 60.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Neutral / Konsolidierung",
-      "long_status": "❌ Fundamental ungeeignet für Buy & Hold",
-      "rsi": 38.73,
-      "pe": null,
-      "forward_pe": -7.108383,
-      "peg": null,
-      "roe": -54.879003999999995,
-      "fcf_yield": -12.054577233071157,
-      "dividend_yield": 0.0,
-      "debt_to_equity": 0.9498099999999999,
-      "upside_pct": 42.45585874799357,
-      "target_mean_price": 17.75,
-      "analyst_rec": 2.30769,
-      "analyst_count": 26,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Niedrige Eigenkapitalrendite (-54.9%)",
-        "Unprofitabel / Verlust",
-        "Negativer Free Cashflow",
-        "Analysten-Kurspotenzial +42.5%"
-      ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "JOBY",
@@ -6106,7 +6210,62 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +116.2%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
+    },
+    {
+      "symbol": "RIVN",
+      "name": "Rivian Automotive, Inc.",
+      "region": "USA",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "price": 12.46,
+      "currency": "USD",
+      "total_score": 58,
+      "short_score": 48,
+      "long_score": 29,
+      "breakout_score": 25,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "🪤 Hohe Leerverkaufsquote (15.5% Short Float)"
+      ],
+      "vol_ratio": 0.86,
+      "daily_return_pct": 1.8,
+      "short_float": 15.52,
+      "short_ratio": 5.94,
+      "squeeze_score": 60.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Neutral / Konsolidierung",
+      "long_status": "❌ Fundamental ungeeignet für Buy & Hold",
+      "rsi": 38.73,
+      "pe": null,
+      "forward_pe": -7.108383,
+      "peg": null,
+      "roe": -54.879003999999995,
+      "fcf_yield": -12.054577233071157,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 0.9498099999999999,
+      "upside_pct": 42.45585874799357,
+      "target_mean_price": 17.75,
+      "analyst_rec": 2.30769,
+      "analyst_count": 26,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Niedrige Eigenkapitalrendite (-54.9%)",
+        "Unprofitabel / Verlust",
+        "Negativer Free Cashflow",
+        "Analysten-Kurspotenzial +42.5%"
+      ],
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "ENVX",
@@ -6163,7 +6322,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +108.3%"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "FSLR",
@@ -6221,7 +6380,7 @@
         "Analysten-Kurspotenzial +61.0%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "HAW.DE",
@@ -6275,57 +6434,7 @@
         "Starke Free-Cashflow-Rendite (38.8%)",
         "Dividendenrendite: 7.41%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
-    },
-    {
-      "symbol": "INJ-USD",
-      "name": "Injective USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 6.013,
-      "currency": "USD",
-      "total_score": 57,
-      "short_score": 37,
-      "long_score": 70,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.65,
-      "daily_return_pct": -0.84,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "🚀 Starker Krypto-Makrotrend",
-      "rsi": 31.86,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Über 200-Tage-Linie"
-      ],
-      "long_signals": [
-        "Über 200-Tage-Trendlinie"
-      ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "XLK",
@@ -6378,7 +6487,7 @@
       "long_signals": [
         "Dividendenrendite: 47.00%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:15"
     },
     {
       "symbol": "ARKF",
@@ -6430,7 +6539,7 @@
       "long_signals": [
         "Dividendenrendite: 10.00%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "ICLN",
@@ -6482,7 +6591,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "URA",
@@ -6535,7 +6644,7 @@
         "Faires KGV (20.8)",
         "Dividendenrendite: 6.14%"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
       "symbol": "GDX",
@@ -6588,7 +6697,7 @@
         "Günstiges KGV (12.4)",
         "Dividendenrendite: 82.00%"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
       "symbol": "GDXJ",
@@ -6641,39 +6750,39 @@
         "Günstiges KGV (11.3)",
         "Dividendenrendite: 2.77%"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
-      "symbol": "SHY",
-      "name": "iShares 1-3 Year Treasury Bond ",
+      "symbol": "HYG",
+      "name": "iShares iBoxx $ High Yield Corp",
       "region": "USA",
       "sector": "N/A",
       "industry": "N/A",
-      "price": 81.13,
+      "price": 76.24,
       "currency": "USD",
       "total_score": 57,
-      "short_score": 65,
-      "long_score": 20,
+      "short_score": 42,
+      "long_score": 65,
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 1.03,
-      "daily_return_pct": -0.49,
+      "vol_ratio": 0.94,
+      "daily_return_pct": -0.5,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
       "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
       "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
       "color": "gray",
-      "short_status": "?? Moderat Bullish / Trendfolge",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 42.52,
-      "pe": null,
-      "forward_pe": null,
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "✅ Solides Langfrist-Investment",
+      "rsi": 27.4,
+      "pe": 10.483086,
+      "forward_pe": 1270.6666,
       "peg": null,
       "roe": null,
       "fcf_yield": null,
-      "dividend_yield": 3.61,
+      "dividend_yield": 6.09,
       "debt_to_equity": null,
       "upside_pct": null,
       "target_mean_price": null,
@@ -6685,16 +6794,69 @@
       "insider_score": 0,
       "recent_insider_buys": 0,
       "short_signals": [
-        "Über 200-Tage-Linie",
-        "MACD Verkaufssignal (Bearish Cross)",
-        "Am unteren Bollinger Band",
-        "Social Sentiment Sehr Bullish (100%)"
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "RSI Überverkauft (27.4)",
+        "Am unteren Bollinger Band"
       ],
       "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
+        "Günstiges KGV (10.5)",
+        "Dividendenrendite: 6.09%"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "Crude Oil Jan 27",
+      "region": "🛢️ Rohstoffe",
+      "sector": "Energie & Agrar",
+      "industry": "N/A",
+      "price": 86.89,
+      "currency": "USD",
+      "total_score": 57,
+      "short_score": 58,
+      "long_score": 35,
+      "breakout_score": 15,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
+      ],
+      "vol_ratio": 0.13,
+      "daily_return_pct": 0.56,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Neutral / Konsolidierung",
+      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
+      "rsi": 50.81,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "Gesunder RSI (50.8)",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie"
+      ],
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "PA=F",
@@ -6702,7 +6864,7 @@
       "region": "🥇 Edelmetalle",
       "sector": "Edelmetall / Rohstoff",
       "industry": "N/A",
-      "price": 900.5,
+      "price": 899.0,
       "currency": "USD",
       "total_score": 57,
       "short_score": 65,
@@ -6713,7 +6875,7 @@
         "🚨 Extremer Volumen-Schock (4.5x)"
       ],
       "vol_ratio": 4.51,
-      "daily_return_pct": 2.0,
+      "daily_return_pct": 1.84,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -6722,7 +6884,7 @@
       "color": "gray",
       "short_status": "?? Moderat Bullish / Trendfolge",
       "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 28.51,
+      "rsi": 28.19,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -6742,7 +6904,7 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "RSI Überverkauft (28.5)",
+        "RSI Überverkauft (28.2)",
         "MACD Kaufsignal (Bullish Cross)",
         "Hohes Kaufvolumen (4.5x)"
       ],
@@ -6750,60 +6912,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
-    },
-    {
-      "symbol": "CL=F",
-      "name": "Crude Oil Jan 27",
-      "region": "🛢️ Rohstoffe",
-      "sector": "Energie & Agrar",
-      "industry": "N/A",
-      "price": 87.15,
-      "currency": "USD",
-      "total_score": 57,
-      "short_score": 58,
-      "long_score": 35,
-      "breakout_score": 15,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
-      ],
-      "vol_ratio": 0.13,
-      "daily_return_pct": 0.86,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Neutral / Konsolidierung",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 51.38,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "Gesunder RSI (51.4)",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie"
-      ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "ZW=F",
@@ -6854,7 +6963,7 @@
       "long_signals": [
         "Unter 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "RKLB",
@@ -6910,7 +7019,7 @@
         "Analysten-Kurspotenzial +55.2%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "QS",
@@ -6968,7 +7077,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +70.7%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "PL",
@@ -7024,7 +7133,7 @@
         "Unprofitabel / Verlust",
         "Analysten-Kurspotenzial +142.4%"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "SEDG",
@@ -7079,7 +7188,7 @@
         "Unprofitabel / Verlust",
         "Analysten-Kurspotenzial +35.4%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "RUN",
@@ -7136,7 +7245,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +90.0%"
       ],
-      "last_updated": "2026-12-02 09:11:12"
+      "last_updated": "2026-12-02 09:16:25"
     },
     {
       "symbol": "KWS.DE",
@@ -7192,61 +7301,7 @@
         "Analysten-Konsens: KAUFEN",
         "Dividendenrendite: 2.03%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
-    },
-    {
-      "symbol": "SGL.DE",
-      "name": "SGL CARBON SE                 I",
-      "region": "Deutschland",
-      "sector": "Basic Materials",
-      "industry": "Chemicals",
-      "price": 4.445,
-      "currency": "EUR",
-      "total_score": 57,
-      "short_score": 47,
-      "long_score": 50,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.03,
-      "daily_return_pct": -0.56,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Neutral / Konsolidierung",
-      "long_status": "⚖️ Fair bewertet / Halteposition",
-      "rsi": 35.57,
-      "pe": 148.16667,
-      "forward_pe": 15.179975,
-      "peg": null,
-      "roe": 0.9079999999999999,
-      "fcf_yield": null,
-      "dividend_yield": 0.0,
-      "debt_to_equity": 0.50446,
-      "upside_pct": 20.35995500562428,
-      "target_mean_price": 5.35,
-      "analyst_rec": null,
-      "analyst_count": 4,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Über 200-Tage-Linie",
-        "Social Sentiment Sehr Bullish (100%)"
-      ],
-      "long_signals": [
-        "Hohes KGV (148.2)",
-        "Niedrige Eigenkapitalrendite (0.9%)",
-        "Konservative Verschuldung (0.50)",
-        "Analysten-Kurspotenzial +20.4%"
-      ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "STO3.DE",
@@ -7254,7 +7309,7 @@
       "region": "Deutschland",
       "sector": "Industrials",
       "industry": "Building Products & Equipment",
-      "price": 95.6,
+      "price": 96.9,
       "currency": "EUR",
       "total_score": 57,
       "short_score": 17,
@@ -7262,8 +7317,8 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.0,
-      "daily_return_pct": -1.14,
+      "vol_ratio": 0.02,
+      "daily_return_pct": 0.21,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -7272,15 +7327,15 @@
       "color": "blue",
       "short_status": "?? Stark Bearish / Meiden",
       "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
-      "rsi": 30.18,
-      "pe": 14.914197,
-      "forward_pe": 13.696275,
+      "rsi": 32.39,
+      "pe": 15.117005,
+      "forward_pe": 10.1678915,
       "peg": 0.64,
       "roe": 5.5409998,
-      "fcf_yield": 6.712604870777575,
+      "fcf_yield": 6.622548684056083,
       "dividend_yield": 33.0,
       "debt_to_equity": 0.13570000000000002,
-      "upside_pct": 30.753138075313814,
+      "upside_pct": 28.998968008255925,
       "target_mean_price": 125.0,
       "analyst_rec": 1.0,
       "analyst_count": 1,
@@ -7294,15 +7349,69 @@
         "Unter 200-Tage-Linie"
       ],
       "long_signals": [
-        "Günstiges KGV (14.9)",
+        "Faires KGV (15.1)",
         "Attraktives PEG-Ratio (0.64)",
         "Konservative Verschuldung (0.14)",
-        "Starke Free-Cashflow-Rendite (6.7%)",
-        "Analysten-Kurspotenzial +30.8%",
+        "Starke Free-Cashflow-Rendite (6.6%)",
+        "Analysten-Kurspotenzial +29.0%",
         "Analysten-Konsens: KAUFEN",
         "Dividendenrendite: 33.00%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "WAC.DE",
+      "name": "Wacker Neuson SE              N",
+      "region": "Deutschland",
+      "sector": "Industrials",
+      "industry": "Farm & Heavy Construction Machinery",
+      "price": 19.32,
+      "currency": "EUR",
+      "total_score": 57,
+      "short_score": 27,
+      "long_score": 85,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.03,
+      "daily_return_pct": -0.62,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🔵 LANGFRISTIGER QUALITY-BUY (Tranchen-Einstieg)",
+      "action_desc": "Hervorragende fundamentale Qualität und krisenfeste Bilanz bei temporärem Rücksetzer. Ideal für Buy-and-Hold.",
+      "color": "blue",
+      "short_status": "?? Stark Bearish / Meiden",
+      "long_status": "🏆 Erstklassiger Qualitäts-/Value-Wert",
+      "rsi": 34.31,
+      "pe": 10.915255,
+      "forward_pe": 9.984135,
+      "peg": 1.3,
+      "roe": 7.837999599999999,
+      "fcf_yield": 10.189821008358996,
+      "dividend_yield": 3.6,
+      "debt_to_equity": 0.17879,
+      "upside_pct": 18.40062111801242,
+      "target_mean_price": 22.875,
+      "analyst_rec": 3.0,
+      "analyst_count": 4,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Social Sentiment Sehr Bullish (92%)"
+      ],
+      "long_signals": [
+        "Günstiges KGV (10.9)",
+        "Konservative Verschuldung (0.18)",
+        "Starke Free-Cashflow-Rendite (10.2%)",
+        "Dividendenrendite: 3.60%"
+      ],
+      "last_updated": "2026-12-02 09:16:28"
     },
     {
       "symbol": "SMH",
@@ -7354,7 +7463,7 @@
       "long_signals": [
         "Dividendenrendite: 21.00%"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "ARKK",
@@ -7404,7 +7513,7 @@
       "long_signals": [
         "Hohes KGV (47.6)"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "ARM",
@@ -7433,8 +7542,8 @@
       "short_status": "?? Neutral / Konsolidierung",
       "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
       "rsi": 49.32,
-      "pe": 206.29884,
-      "forward_pe": 58.14247,
+      "pe": 195.08694,
+      "forward_pe": 57.99218,
       "peg": 19.89,
       "roe": 11.349,
       "fcf_yield": 0.5921832650949618,
@@ -7457,12 +7566,12 @@
         "Social Sentiment Sehr Bullish (100%)"
       ],
       "long_signals": [
-        "Hohes KGV (206.3)",
+        "Hohes KGV (195.1)",
         "Erhöhtes PEG-Ratio (19.89)",
         "Hohe Verschuldung (5.50)",
         "Analysten-Kurspotenzial +49.0%"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "ACHR",
@@ -7518,7 +7627,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +184.4%"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "PANW",
@@ -7575,7 +7684,7 @@
         "Hohe Verschuldung (9.46)",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:10"
+      "last_updated": "2026-12-02 09:16:22"
     },
     {
       "symbol": "STEM",
@@ -7631,7 +7740,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "RHK.DE",
@@ -7690,7 +7799,116 @@
         "Kurs über Analystenziel (-38.7%)",
         "Dividendenrendite: 1.36%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "SGL.DE",
+      "name": "SGL CARBON SE                 I",
+      "region": "Deutschland",
+      "sector": "Basic Materials",
+      "industry": "Chemicals",
+      "price": 4.495,
+      "currency": "EUR",
+      "total_score": 56,
+      "short_score": 47,
+      "long_score": 48,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.04,
+      "daily_return_pct": 0.56,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Neutral / Konsolidierung",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 37.03,
+      "pe": 149.83333,
+      "forward_pe": 15.350727,
+      "peg": null,
+      "roe": 0.9079999999999999,
+      "fcf_yield": 8.076210681067234,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 0.50446,
+      "upside_pct": 19.021134593993317,
+      "target_mean_price": 5.35,
+      "analyst_rec": null,
+      "analyst_count": 4,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Über 200-Tage-Linie",
+        "Social Sentiment Sehr Bullish (100%)"
+      ],
+      "long_signals": [
+        "Hohes KGV (149.8)",
+        "Niedrige Eigenkapitalrendite (0.9%)",
+        "Konservative Verschuldung (0.50)",
+        "Starke Free-Cashflow-Rendite (8.1%)"
+      ],
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "AOF.DE",
+      "name": "ATOSS Software SE             I",
+      "region": "Deutschland",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "price": 80.3,
+      "currency": "EUR",
+      "total_score": 56,
+      "short_score": 32,
+      "long_score": 70,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.03,
+      "daily_return_pct": -0.12,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "✅ Solides Langfrist-Investment",
+      "rsi": 27.72,
+      "pe": 25.492064,
+      "forward_pe": 21.02518,
+      "peg": 1.08,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 2.8,
+      "debt_to_equity": 6.362,
+      "upside_pct": 49.85470734744709,
+      "target_mean_price": 120.33333,
+      "analyst_rec": null,
+      "analyst_count": 9,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "RSI Überverkauft (27.7)"
+      ],
+      "long_signals": [
+        "Attraktives PEG-Ratio (1.08)",
+        "Hohe Nettomarge (25.9%)",
+        "Hohe Verschuldung (6.36)",
+        "Analysten-Kurspotenzial +49.9%",
+        "Dividendenrendite: 2.80%"
+      ],
+      "last_updated": "2026-12-02 09:16:28"
     },
     {
       "symbol": "SHIB-USD",
@@ -7744,7 +7962,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:11"
     },
     {
       "symbol": "AAVE-USD",
@@ -7752,7 +7970,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 97.13,
+      "price": 97.33,
       "currency": "USD",
       "total_score": 55,
       "short_score": 48,
@@ -7761,7 +7979,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.68,
-      "daily_return_pct": 0.34,
+      "daily_return_pct": 0.55,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -7770,7 +7988,7 @@
       "color": "gray",
       "short_status": "?? Neutral / Konsolidierung",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 28.89,
+      "rsi": 29.37,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -7790,13 +8008,13 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "RSI Überverkauft (28.9)",
+        "RSI Überverkauft (29.4)",
         "Positives MACD-Momentum"
       ],
       "long_signals": [
         "Unter 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:12"
     },
     {
       "symbol": "MSTR",
@@ -7852,7 +8070,7 @@
         "Analysten-Kurspotenzial +160.4%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "BKSY",
@@ -7909,7 +8127,7 @@
         "Analysten-Kurspotenzial +95.5%",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "SOL-USD",
@@ -7917,7 +8135,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 72.73,
+      "price": 72.75,
       "currency": "USD",
       "total_score": 54,
       "short_score": 43,
@@ -7928,7 +8146,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 0.7,
-      "daily_return_pct": 0.44,
+      "daily_return_pct": 0.47,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -7937,7 +8155,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 47.19,
+      "rsi": 47.26,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -7957,7 +8175,7 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "Gesunder RSI (47.2)",
+        "Gesunder RSI (47.3)",
         "Positives MACD-Momentum"
       ],
       "long_signals": [
@@ -7965,7 +8183,7 @@
         "In Nähe 52-Wochen-Tief",
         "Hohe Marktliquidität"
       ],
-      "last_updated": "2026-12-02 09:11:02"
+      "last_updated": "2026-12-02 09:16:10"
     },
     {
       "symbol": "TAN",
@@ -8016,7 +8234,7 @@
       "long_signals": [
         "Faires KGV (18.6)"
       ],
-      "last_updated": "2026-12-02 09:11:06"
+      "last_updated": "2026-12-02 09:16:16"
     },
     {
       "symbol": "SI=F",
@@ -8024,7 +8242,7 @@
       "region": "🥇 Edelmetalle",
       "sector": "Edelmetall / Rohstoff",
       "industry": "N/A",
-      "price": 43.93,
+      "price": 43.985,
       "currency": "USD",
       "total_score": 54,
       "short_score": 50,
@@ -8034,8 +8252,8 @@
       "breakout_triggers": [
         "🚨 Extremer Volumen-Schock (4.3x)"
       ],
-      "vol_ratio": 4.33,
-      "daily_return_pct": 2.64,
+      "vol_ratio": 4.34,
+      "daily_return_pct": 2.77,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -8044,7 +8262,7 @@
       "color": "gray",
       "short_status": "?? Neutral / Konsolidierung",
       "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 31.66,
+      "rsi": 31.83,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -8071,7 +8289,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
       "symbol": "BNTX",
@@ -8107,8 +8325,8 @@
       "fcf_yield": -6.834935399939601,
       "dividend_yield": 0.0,
       "debt_to_equity": 2.031,
-      "upside_pct": 19.558586181198752,
-      "target_mean_price": 112.30138,
+      "upside_pct": 19.58455232620036,
+      "target_mean_price": 112.32577,
       "analyst_rec": 1.71429,
       "analyst_count": 20,
       "forum_mentions": 0,
@@ -8129,7 +8347,7 @@
         "Negativer Free Cashflow",
         "Analysten-Konsens: KAUFEN"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "NVCR",
@@ -8187,7 +8405,7 @@
         "Konservative Verschuldung (0.66)",
         "Analysten-Kurspotenzial +133.0%"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:19"
     },
     {
       "symbol": "HIMS",
@@ -8243,7 +8461,7 @@
         "Starke Free-Cashflow-Rendite (15.8%)",
         "Analysten-Kurspotenzial +68.6%"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:21"
     },
     {
       "symbol": "LPK.DE",
@@ -8259,7 +8477,7 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.16,
       "daily_return_pct": -1.25,
       "short_float": null,
       "short_ratio": null,
@@ -8298,7 +8516,7 @@
         "Starke Free-Cashflow-Rendite (6.9%)",
         "Analysten-Kurspotenzial +188.7%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "PWO.DE",
@@ -8353,7 +8571,115 @@
         "Analysten-Kurspotenzial +85.2%",
         "Dividendenrendite: 8.73%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "TTK.DE",
+      "name": "TAKKT AG                      I",
+      "region": "Deutschland",
+      "sector": "Industrials",
+      "industry": "Business Equipment & Supplies",
+      "price": 2.085,
+      "currency": "EUR",
+      "total_score": 54,
+      "short_score": 33,
+      "long_score": 57,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.71,
+      "daily_return_pct": 0.72,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 40.77,
+      "pe": null,
+      "forward_pe": 20.17807,
+      "peg": null,
+      "roe": -35.848,
+      "fcf_yield": 37.29698590654083,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 0.43717,
+      "upside_pct": 79.85611510791367,
+      "target_mean_price": 3.75,
+      "analyst_rec": 2.0,
+      "analyst_count": 2,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Niedrige Eigenkapitalrendite (-35.8%)",
+        "Unprofitabel / Verlust",
+        "Konservative Verschuldung (0.44)",
+        "Starke Free-Cashflow-Rendite (37.3%)",
+        "Analysten-Kurspotenzial +79.9%"
+      ],
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "VOS.DE",
+      "name": "VOSSLOH AG                    I",
+      "region": "Deutschland",
+      "sector": "Industrials",
+      "industry": "Railroads",
+      "price": 47.08,
+      "currency": "EUR",
+      "total_score": 54,
+      "short_score": 33,
+      "long_score": 54,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.1,
+      "daily_return_pct": -0.25,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 39.67,
+      "pe": 31.597317,
+      "forward_pe": 14.06469,
+      "peg": 4.43,
+      "roe": 5.928,
+      "fcf_yield": 0.8368937312043288,
+      "dividend_yield": 2.48,
+      "debt_to_equity": 0.87531,
+      "upside_pct": 44.43500424808837,
+      "target_mean_price": 68.0,
+      "analyst_rec": null,
+      "analyst_count": 7,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Erhöhtes PEG-Ratio (4.43)",
+        "Analysten-Kurspotenzial +44.4%",
+        "Dividendenrendite: 2.48%"
+      ],
+      "last_updated": "2026-12-02 09:16:27"
     },
     {
       "symbol": "CRV-USD",
@@ -8361,7 +8687,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.1731,
+      "price": 0.1734,
       "currency": "USD",
       "total_score": 53,
       "short_score": 48,
@@ -8370,7 +8696,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.77,
-      "daily_return_pct": 0.15,
+      "daily_return_pct": 0.32,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -8379,7 +8705,7 @@
       "color": "gray",
       "short_status": "?? Neutral / Konsolidierung",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 24.79,
+      "rsi": 25.22,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -8399,14 +8725,14 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "RSI Überverkauft (24.8)",
+        "RSI Überverkauft (25.2)",
         "Positives MACD-Momentum"
       ],
       "long_signals": [
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:12"
     },
     {
       "symbol": "PENDLE-USD",
@@ -8459,7 +8785,111 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:12"
+    },
+    {
+      "symbol": "LQD",
+      "name": "iShares iBoxx $ Investment Grad",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 102.85,
+      "currency": "USD",
+      "total_score": 53,
+      "short_score": 25,
+      "long_score": 50,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.99,
+      "daily_return_pct": -1.08,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Stark Bearish / Meiden",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 39.07,
+      "pe": 31.100697,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 4.85,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "MACD Verkaufssignal (Bearish Cross)",
+        "Am unteren Bollinger Band",
+        "Social Sentiment Bearish (0%)"
+      ],
+      "long_signals": [
+        "Dividendenrendite: 4.85%"
+      ],
+      "last_updated": "2026-12-02 09:16:17"
+    },
+    {
+      "symbol": "AGG",
+      "name": "iShares Core U.S. Aggregate Bon",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 95.23,
+      "currency": "USD",
+      "total_score": 53,
+      "short_score": 35,
+      "long_score": 38,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 1.39,
+      "daily_return_pct": -1.01,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
+      "rsi": 41.19,
+      "pe": 121.46684,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 4.11,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "MACD Verkaufssignal (Bearish Cross)",
+        "Am unteren Bollinger Band"
+      ],
+      "long_signals": [
+        "Hohes KGV (121.5)",
+        "Dividendenrendite: 4.11%"
+      ],
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
       "symbol": "BND",
@@ -8512,7 +8942,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "DNA",
@@ -8567,7 +8997,7 @@
         "Unprofitabel / Verlust",
         "Negativer Free Cashflow"
       ],
-      "last_updated": "2026-12-02 09:11:09"
+      "last_updated": "2026-12-02 09:16:20"
     },
     {
       "symbol": "SES",
@@ -8625,7 +9055,7 @@
         "Negativer Free Cashflow",
         "Analysten-Kurspotenzial +741.9%"
       ],
-      "last_updated": "2026-12-02 09:11:11"
+      "last_updated": "2026-12-02 09:16:24"
     },
     {
       "symbol": "MVV1.DE",
@@ -8684,7 +9114,7 @@
         "Negativer Free Cashflow",
         "Dividendenrendite: 4.28%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "PNE3.DE",
@@ -8692,7 +9122,7 @@
       "region": "Deutschland",
       "sector": "Utilities",
       "industry": "Utilities - Renewable",
-      "price": 4.55,
+      "price": 4.49,
       "currency": "EUR",
       "total_score": 53,
       "short_score": 33,
@@ -8700,8 +9130,8 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.16,
-      "daily_return_pct": 0.0,
+      "vol_ratio": 0.17,
+      "daily_return_pct": -1.32,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -8710,15 +9140,15 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "⚠️ Schwächere Fundamentaldaten / Vorsicht",
-      "rsi": 38.28,
+      "rsi": 37.35,
       "pe": null,
-      "forward_pe": 31.022024,
+      "forward_pe": 30.61294,
       "peg": null,
       "roe": -25.0,
-      "fcf_yield": 35.31464775597071,
+      "fcf_yield": 35.78656088973201,
       "dividend_yield": 1.03,
       "debt_to_equity": 5.3076300000000005,
-      "upside_pct": 79.48725274725275,
+      "upside_pct": 81.88574610244987,
       "target_mean_price": 8.16667,
       "analyst_rec": 1.66667,
       "analyst_count": 3,
@@ -8736,20 +9166,128 @@
         "Niedrige Eigenkapitalrendite (-25.0%)",
         "Unprofitabel / Verlust",
         "Hohe Verschuldung (5.31)",
-        "Starke Free-Cashflow-Rendite (35.3%)",
-        "Analysten-Kurspotenzial +79.5%",
+        "Starke Free-Cashflow-Rendite (35.8%)",
+        "Analysten-Kurspotenzial +81.9%",
         "Analysten-Konsens: KAUFEN",
         "Dividendenrendite: 1.03%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
+      "symbol": "SZU.DE",
+      "name": "SUEDZUCKER AG                 I",
+      "region": "Deutschland",
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "price": 10.76,
+      "currency": "EUR",
+      "total_score": 53,
+      "short_score": 33,
+      "long_score": 45,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.01,
+      "daily_return_pct": 0.0,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 41.38,
+      "pe": null,
+      "forward_pe": 14.578761,
+      "peg": null,
+      "roe": -6.9110000000000005,
+      "fcf_yield": 9.308095684041128,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 0.62205,
+      "upside_pct": 19.33085501858736,
+      "target_mean_price": 12.84,
+      "analyst_rec": null,
+      "analyst_count": 5,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Niedrige Eigenkapitalrendite (-6.9%)",
+        "Unprofitabel / Verlust",
+        "Konservative Verschuldung (0.62)",
+        "Starke Free-Cashflow-Rendite (9.3%)"
+      ],
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "WCH.DE",
+      "name": "Wacker Chemie AG              I",
+      "region": "Deutschland",
+      "sector": "Basic Materials",
+      "industry": "Specialty Chemicals",
+      "price": 79.05,
+      "currency": "EUR",
+      "total_score": 53,
+      "short_score": 33,
+      "long_score": 45,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.04,
+      "daily_return_pct": 0.44,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "⚖️ Fair bewertet / Halteposition",
+      "rsi": 42.25,
+      "pe": null,
+      "forward_pe": 30.532434,
+      "peg": null,
+      "roe": -5.673,
+      "fcf_yield": 11.782396586340603,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 0.53398,
+      "upside_pct": 8.676900695762187,
+      "target_mean_price": 85.90909,
+      "analyst_rec": 3.08333,
+      "analyst_count": 11,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Niedrige Eigenkapitalrendite (-5.7%)",
+        "Unprofitabel / Verlust",
+        "Konservative Verschuldung (0.53)",
+        "Starke Free-Cashflow-Rendite (11.8%)"
+      ],
+      "last_updated": "2026-12-02 09:16:27"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 1675.49,
+      "price": 59917.25,
       "currency": "USD",
       "total_score": 52,
       "short_score": 33,
@@ -8757,8 +9295,8 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.73,
-      "daily_return_pct": 0.83,
+      "vol_ratio": 0.77,
+      "daily_return_pct": 0.5,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -8767,7 +9305,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 37.29,
+      "rsi": 36.57,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -8794,7 +9332,221 @@
         "In Nähe 52-Wochen-Tief",
         "Hohe Marktliquidität"
       ],
-      "last_updated": "2026-12-02 09:11:02"
+      "last_updated": "2026-12-02 09:16:10"
+    },
+    {
+      "symbol": "DOGE-USD",
+      "name": "Dogecoin USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 0.05956,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 43,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.7,
+      "daily_return_pct": 1.45,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 52.53,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Gesunder RSI (52.5)",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:10"
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 1676.08,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 33,
+      "long_score": 30,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.74,
+      "daily_return_pct": 0.87,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 37.39,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief",
+        "Hohe Marktliquidität"
+      ],
+      "last_updated": "2026-12-02 09:16:10"
+    },
+    {
+      "symbol": "BNB-USD",
+      "name": "BNB USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 566.26,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 33,
+      "long_score": 30,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 1.05,
+      "daily_return_pct": 0.21,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 41.82,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief",
+        "Hohe Marktliquidität"
+      ],
+      "last_updated": "2026-12-02 09:16:10"
+    },
+    {
+      "symbol": "XRP-USD",
+      "name": "XRP USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 0.9452,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 33,
+      "long_score": 30,
+      "breakout_score": 15,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
+      ],
+      "vol_ratio": 0.74,
+      "daily_return_pct": -0.13,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 42.37,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief",
+        "Hohe Marktliquidität"
+      ],
+      "last_updated": "2026-12-02 09:16:10"
     },
     {
       "symbol": "ADA-USD",
@@ -8802,7 +9554,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.14916,
+      "price": 0.14934,
       "currency": "USD",
       "total_score": 52,
       "short_score": 43,
@@ -8813,7 +9565,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 0.69,
-      "daily_return_pct": 0.56,
+      "daily_return_pct": 0.68,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -8822,7 +9574,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 46.37,
+      "rsi": 46.68,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -8842,120 +9594,14 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "Gesunder RSI (46.4)",
+        "Gesunder RSI (46.7)",
         "Positives MACD-Momentum"
       ],
       "long_signals": [
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:02"
-    },
-    {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 59876.61,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 33,
-      "long_score": 30,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.76,
-      "daily_return_pct": 0.43,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 36.34,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief",
-        "Hohe Marktliquidität"
-      ],
-      "last_updated": "2026-12-02 09:11:02"
-    },
-    {
-      "symbol": "DOGE-USD",
-      "name": "Dogecoin USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 0.05952,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 43,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.7,
-      "daily_return_pct": 1.39,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 52.41,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Gesunder RSI (52.4)",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:02"
+      "last_updated": "2026-12-02 09:16:10"
     },
     {
       "symbol": "LINK-USD",
@@ -8963,7 +9609,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 8.946,
+      "price": 8.945,
       "currency": "USD",
       "total_score": 52,
       "short_score": 43,
@@ -8974,7 +9620,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 1.09,
-      "daily_return_pct": 0.48,
+      "daily_return_pct": 0.47,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -8983,7 +9629,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 47.18,
+      "rsi": 47.16,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -9010,115 +9656,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:02"
-    },
-    {
-      "symbol": "BNB-USD",
-      "name": "BNB USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 566.24,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 33,
-      "long_score": 30,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 1.05,
-      "daily_return_pct": 0.2,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 41.81,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief",
-        "Hohe Marktliquidität"
-      ],
-      "last_updated": "2026-12-02 09:11:02"
-    },
-    {
-      "symbol": "XRP-USD",
-      "name": "XRP USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 0.9449,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 33,
-      "long_score": 30,
-      "breakout_score": 15,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
-      ],
-      "vol_ratio": 0.73,
-      "daily_return_pct": -0.16,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 42.29,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief",
-        "Hohe Marktliquidität"
-      ],
-      "last_updated": "2026-12-02 09:11:02"
+      "last_updated": "2026-12-02 09:16:10"
     },
     {
       "symbol": "WIF-USD",
@@ -9126,7 +9664,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.13678,
+      "price": 0.137,
       "currency": "USD",
       "total_score": 52,
       "short_score": 43,
@@ -9137,7 +9675,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 0.91,
-      "daily_return_pct": -0.15,
+      "daily_return_pct": 0.01,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -9146,7 +9684,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 53.29,
+      "rsi": 53.47,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -9166,14 +9704,14 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "Gesunder RSI (53.3)",
+        "Gesunder RSI (53.5)",
         "Positives MACD-Momentum"
       ],
       "long_signals": [
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:11"
     },
     {
       "symbol": "PYTH-USD",
@@ -9181,7 +9719,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.05037,
+      "price": 0.05036,
       "currency": "USD",
       "total_score": 52,
       "short_score": 33,
@@ -9190,7 +9728,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.98,
-      "daily_return_pct": 1.74,
+      "daily_return_pct": 1.72,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -9199,7 +9737,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 43.94,
+      "rsi": 43.91,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -9224,7 +9762,7 @@
       "long_signals": [
         "Unter 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:12"
     },
     {
       "symbol": "IBIT",
@@ -9277,113 +9815,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
-    },
-    {
-      "symbol": "BITB",
-      "name": "Bitwise Bitcoin ETF",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 32.75,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 42,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 1.3,
-      "daily_return_pct": 3.77,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 24.65,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 0.0,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "RSI Überverkauft (24.6)",
-        "Social Sentiment Sehr Bullish (75%)"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:04"
-    },
-    {
-      "symbol": "FBTC",
-      "name": "Fidelity Wise Origin Bitcoin Fu",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 52.53,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 42,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.96,
-      "daily_return_pct": 3.77,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 25.0,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 0.0,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "RSI Überverkauft (25.0)",
-        "Social Sentiment Sehr Bullish (100%)"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:13"
     },
     {
       "symbol": "ARKB",
@@ -9436,15 +9868,15 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:13"
     },
     {
-      "symbol": "HODL",
-      "name": "VanEck Bitcoin Trust",
+      "symbol": "FBTC",
+      "name": "Fidelity Wise Origin Bitcoin Fu",
       "region": "USA",
       "sector": "N/A",
       "industry": "N/A",
-      "price": 17.08,
+      "price": 52.53,
       "currency": "USD",
       "total_score": 52,
       "short_score": 42,
@@ -9452,7 +9884,7 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.62,
+      "vol_ratio": 0.96,
       "daily_return_pct": 3.77,
       "short_float": null,
       "short_ratio": null,
@@ -9462,60 +9894,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 24.73,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 0.0,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "RSI Überverkauft (24.7)",
-        "Social Sentiment Sehr Bullish (100%)"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:05"
-    },
-    {
-      "symbol": "BTCW",
-      "name": "WisdomTree Bitcoin Fund",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 63.81,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 42,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.54,
-      "daily_return_pct": 3.79,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 25.04,
+      "rsi": 25.0,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -9542,60 +9921,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:05"
-    },
-    {
-      "symbol": "BRRR",
-      "name": "Coinshares Bitcoin ETF",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 17.02,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 42,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.88,
-      "daily_return_pct": 3.72,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 25.01,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 0.0,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "RSI Überverkauft (25.0)",
-        "Social Sentiment Sehr Bullish (80%)"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:13"
     },
     {
       "symbol": "FETH",
@@ -9648,7 +9974,60 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:13"
+    },
+    {
+      "symbol": "BTCW",
+      "name": "WisdomTree Bitcoin Fund",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 63.81,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 42,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.54,
+      "daily_return_pct": 3.79,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
+      "rsi": 25.04,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 0.0,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "RSI Überverkauft (25.0)",
+        "Social Sentiment Sehr Bullish (100%)"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:13"
     },
     {
       "symbol": "ETHA",
@@ -9701,7 +10080,166 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:05"
+      "last_updated": "2026-12-02 09:16:13"
+    },
+    {
+      "symbol": "BRRR",
+      "name": "Coinshares Bitcoin ETF",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 17.02,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 42,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.88,
+      "daily_return_pct": 3.72,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
+      "rsi": 25.01,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 0.0,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "RSI Überverkauft (25.0)",
+        "Social Sentiment Sehr Bullish (80%)"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:13"
+    },
+    {
+      "symbol": "HODL",
+      "name": "VanEck Bitcoin Trust",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 17.08,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 42,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.62,
+      "daily_return_pct": 3.77,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
+      "rsi": 24.73,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 0.0,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "RSI Überverkauft (24.7)",
+        "Social Sentiment Sehr Bullish (100%)"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:13"
+    },
+    {
+      "symbol": "BITB",
+      "name": "Bitwise Bitcoin ETF",
+      "region": "USA",
+      "sector": "N/A",
+      "industry": "N/A",
+      "price": 32.75,
+      "currency": "USD",
+      "total_score": 52,
+      "short_score": 42,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 1.3,
+      "daily_return_pct": 3.77,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
+      "rsi": 24.65,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": 0.0,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "RSI Überverkauft (24.6)",
+        "Social Sentiment Sehr Bullish (75%)"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "EFA",
@@ -9752,60 +10290,7 @@
         "Faires KGV (16.8)",
         "Dividendenrendite: 3.26%"
       ],
-      "last_updated": "2026-12-02 09:11:05"
-    },
-    {
-      "symbol": "HYG",
-      "name": "iShares iBoxx $ High Yield Corp",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 76.24,
-      "currency": "USD",
-      "total_score": 52,
-      "short_score": 42,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.94,
-      "daily_return_pct": -0.5,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 27.4,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 6.09,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "RSI Überverkauft (27.4)",
-        "Am unteren Bollinger Band"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "PL=F",
@@ -9813,7 +10298,7 @@
       "region": "🥇 Edelmetalle",
       "sector": "Edelmetall / Rohstoff",
       "industry": "N/A",
-      "price": 1296.5,
+      "price": 1297.2,
       "currency": "USD",
       "total_score": 52,
       "short_score": 42,
@@ -9824,7 +10309,7 @@
         "🚨 Extremer Volumen-Schock (19.6x)"
       ],
       "vol_ratio": 19.63,
-      "daily_return_pct": 0.13,
+      "daily_return_pct": 0.19,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -9833,7 +10318,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 23.56,
+      "rsi": 23.67,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -9853,14 +10338,14 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "RSI Überverkauft (23.6)",
+        "RSI Überverkauft (23.7)",
         "Hohes Kaufvolumen (19.6x)"
       ],
       "long_signals": [
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "HG=F",
@@ -9868,7 +10353,7 @@
       "region": "🥇 Edelmetalle",
       "sector": "Edelmetall / Rohstoff",
       "industry": "N/A",
-      "price": 5.6405,
+      "price": 5.6435,
       "currency": "USD",
       "total_score": 52,
       "short_score": 27,
@@ -9876,10 +10361,10 @@
       "breakout_score": 35,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [
-        "🚨 Extremer Volumen-Schock (3.6x)"
+        "🚨 Extremer Volumen-Schock (3.7x)"
       ],
-      "vol_ratio": 3.62,
-      "daily_return_pct": 2.48,
+      "vol_ratio": 3.65,
+      "daily_return_pct": 2.53,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -9888,7 +10373,7 @@
       "color": "gray",
       "short_status": "?? Stark Bearish / Meiden",
       "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 30.9,
+      "rsi": 31.03,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -9908,12 +10393,12 @@
       "short_signals": [
         "Abwärtstrend",
         "Unter 200-Tage-Linie",
-        "Hohes Kaufvolumen (3.6x)"
+        "Hohes Kaufvolumen (3.7x)"
       ],
       "long_signals": [
         "Unter 200-Tage-Trendlinie"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "PSM.DE",
@@ -9968,7 +10453,7 @@
         "Analysten-Kurspotenzial +52.9%",
         "Dividendenrendite: 1.98%"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "RENDER-USD",
@@ -9976,7 +10461,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 1.2865,
+      "price": 1.2896,
       "currency": "USD",
       "total_score": 51,
       "short_score": 33,
@@ -9985,7 +10470,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.67,
-      "daily_return_pct": 0.22,
+      "daily_return_pct": 0.46,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -9994,7 +10479,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 38.49,
+      "rsi": 38.9,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -10020,7 +10505,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:02"
+      "last_updated": "2026-12-02 09:16:10"
     },
     {
       "symbol": "AVAX-USD",
@@ -10028,7 +10513,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 6.492,
+      "price": 6.506,
       "currency": "USD",
       "total_score": 51,
       "short_score": 33,
@@ -10037,7 +10522,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.95,
-      "daily_return_pct": -0.14,
+      "daily_return_pct": 0.08,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -10046,7 +10531,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 33.45,
+      "rsi": 33.83,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -10072,163 +10557,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:02"
-    },
-    {
-      "symbol": "FET-USD",
-      "name": "Artificial Superintelligence Alliance USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 0.12149,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 33,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.93,
-      "daily_return_pct": 1.09,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 42.95,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:03"
-    },
-    {
-      "symbol": "DOT-USD",
-      "name": "Polkadot USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 0.6654,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 33,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.89,
-      "daily_return_pct": -0.37,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 37.28,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:03"
-    },
-    {
-      "symbol": "ICP-USD",
-      "name": "Internet Computer USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 1.9499,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 33,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.64,
-      "daily_return_pct": 0.35,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 33.75,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:10"
     },
     {
       "symbol": "LDO-USD",
@@ -10280,69 +10609,15 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:11"
     },
     {
-      "symbol": "KAS-USD",
-      "name": "Kaspa USD",
+      "symbol": "DOT-USD",
+      "name": "Polkadot USD",
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.026031498,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 33,
-      "long_score": 20,
-      "breakout_score": 15,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
-      ],
-      "vol_ratio": 0.74,
-      "daily_return_pct": -0.01,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 41.3,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:03"
-    },
-    {
-      "symbol": "AR-USD",
-      "name": "Arweave USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 2.2486608,
+      "price": 0.6661,
       "currency": "USD",
       "total_score": 51,
       "short_score": 33,
@@ -10350,8 +10625,8 @@
       "breakout_score": 0,
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
-      "vol_ratio": 0.77,
-      "daily_return_pct": -0.56,
+      "vol_ratio": 0.89,
+      "daily_return_pct": -0.26,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -10360,7 +10635,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 35.65,
+      "rsi": 37.41,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -10386,7 +10661,111 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:11"
+    },
+    {
+      "symbol": "FET-USD",
+      "name": "Artificial Superintelligence Alliance USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 0.12179,
+      "currency": "USD",
+      "total_score": 51,
+      "short_score": 33,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.93,
+      "daily_return_pct": 1.34,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 43.28,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:11"
+    },
+    {
+      "symbol": "ICP-USD",
+      "name": "Internet Computer USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 1.9527,
+      "currency": "USD",
+      "total_score": 51,
+      "short_score": 33,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.65,
+      "daily_return_pct": 0.49,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 34.0,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:11"
     },
     {
       "symbol": "TIA-USD",
@@ -10394,7 +10773,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.3297,
+      "price": 0.3306,
       "currency": "USD",
       "total_score": 51,
       "short_score": 33,
@@ -10405,6 +10784,58 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 0.83,
+      "daily_return_pct": -0.24,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 42.1,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:11"
+    },
+    {
+      "symbol": "AR-USD",
+      "name": "Arweave USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 2.249816,
+      "currency": "USD",
+      "total_score": 51,
+      "short_score": 33,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.77,
       "daily_return_pct": -0.51,
       "short_float": null,
       "short_ratio": null,
@@ -10414,7 +10845,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 41.69,
+      "rsi": 35.69,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -10440,15 +10871,15 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:11"
     },
     {
-      "symbol": "SEI-USD",
-      "name": "Sei USD",
+      "symbol": "KAS-USD",
+      "name": "Kaspa USD",
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.03642,
+      "price": 0.026046205,
       "currency": "USD",
       "total_score": 51,
       "short_score": 33,
@@ -10458,8 +10889,8 @@
       "breakout_triggers": [
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
-      "vol_ratio": 0.59,
-      "daily_return_pct": 0.34,
+      "vol_ratio": 0.74,
+      "daily_return_pct": 0.05,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -10468,7 +10899,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 41.84,
+      "rsi": 41.44,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -10494,7 +10925,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:03"
+      "last_updated": "2026-12-02 09:16:12"
     },
     {
       "symbol": "ONDO-USD",
@@ -10502,7 +10933,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.28125,
+      "price": 0.28212,
       "currency": "USD",
       "total_score": 51,
       "short_score": 33,
@@ -10513,7 +10944,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 0.72,
-      "daily_return_pct": 0.29,
+      "daily_return_pct": 0.6,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -10522,7 +10953,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 35.02,
+      "rsi": 35.99,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -10548,7 +10979,219 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:12"
+    },
+    {
+      "symbol": "SEI-USD",
+      "name": "Sei USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 0.03655,
+      "currency": "USD",
+      "total_score": 51,
+      "short_score": 33,
+      "long_score": 20,
+      "breakout_score": 15,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
+      ],
+      "vol_ratio": 0.59,
+      "daily_return_pct": 0.7,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 42.28,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:12"
+    },
+    {
+      "symbol": "FLOKI-USD",
+      "name": "FLOKI USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 1.646e-05,
+      "currency": "USD",
+      "total_score": 51,
+      "short_score": 33,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.81,
+      "daily_return_pct": 2.88,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 38.0,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:12"
+    },
+    {
+      "symbol": "BONK-USD",
+      "name": "Bonk USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 2.17e-06,
+      "currency": "USD",
+      "total_score": 51,
+      "short_score": 33,
+      "long_score": 20,
+      "breakout_score": 0,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [],
+      "vol_ratio": 0.89,
+      "daily_return_pct": 8.5,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 92.39,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Unter 200-Tage-Linie",
+        "RSI Stark Überkauft (92.4)",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:12"
+    },
+    {
+      "symbol": "WLD-USD",
+      "name": "Worldcoin USD",
+      "region": "🪙 Krypto",
+      "sector": "Kryptowährung",
+      "industry": "N/A",
+      "price": 0.2427,
+      "currency": "USD",
+      "total_score": 51,
+      "short_score": 33,
+      "long_score": 20,
+      "breakout_score": 15,
+      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
+      "breakout_triggers": [
+        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
+      ],
+      "vol_ratio": 1.04,
+      "daily_return_pct": -0.05,
+      "short_float": null,
+      "short_ratio": null,
+      "squeeze_score": 10.0,
+      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
+      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
+      "color": "gray",
+      "short_status": "?? Vorsicht / Schwächetendenz",
+      "long_status": "📉 Schwacher Krypto-Zyklus",
+      "rsi": 37.82,
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe": null,
+      "fcf_yield": null,
+      "dividend_yield": null,
+      "debt_to_equity": null,
+      "upside_pct": null,
+      "target_mean_price": null,
+      "analyst_rec": null,
+      "analyst_count": null,
+      "forum_mentions": 0,
+      "forum_sentiment": null,
+      "sample_forum_posts": [],
+      "insider_score": 0,
+      "recent_insider_buys": 0,
+      "short_signals": [
+        "Abwärtstrend",
+        "Unter 200-Tage-Linie",
+        "Positives MACD-Momentum"
+      ],
+      "long_signals": [
+        "Unter 200-Tage-Trendlinie",
+        "In Nähe 52-Wochen-Tief"
+      ],
+      "last_updated": "2026-12-02 09:16:12"
     },
     {
       "symbol": "JUP-USD",
@@ -10604,165 +11247,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
-    },
-    {
-      "symbol": "BONK-USD",
-      "name": "Bonk USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 2.17e-06,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 33,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.89,
-      "daily_return_pct": 8.5,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 92.39,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "RSI Stark Überkauft (92.4)",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:04"
-    },
-    {
-      "symbol": "FLOKI-USD",
-      "name": "FLOKI USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 1.646e-05,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 33,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.81,
-      "daily_return_pct": 2.88,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 38.0,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:04"
-    },
-    {
-      "symbol": "WLD-USD",
-      "name": "Worldcoin USD",
-      "region": "🪙 Krypto",
-      "sector": "Kryptowährung",
-      "industry": "N/A",
-      "price": 0.2425,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 33,
-      "long_score": 20,
-      "breakout_score": 15,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [
-        "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
-      ],
-      "vol_ratio": 1.04,
-      "daily_return_pct": -0.13,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 37.72,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": null,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Abwärtstrend",
-        "Unter 200-Tage-Linie",
-        "Positives MACD-Momentum"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:12"
     },
     {
       "symbol": "HBAR-USD",
@@ -10770,7 +11255,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.05103,
+      "price": 0.05109,
       "currency": "USD",
       "total_score": 51,
       "short_score": 33,
@@ -10781,7 +11266,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 1.06,
-      "daily_return_pct": -0.16,
+      "daily_return_pct": -0.04,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -10790,7 +11275,7 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 32.16,
+      "rsi": 32.3,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -10816,7 +11301,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:13"
     },
     {
       "symbol": "ETHW",
@@ -10868,59 +11353,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:05"
-    },
-    {
-      "symbol": "AGG",
-      "name": "iShares Core U.S. Aggregate Bon",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 95.23,
-      "currency": "USD",
-      "total_score": 51,
-      "short_score": 35,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 1.39,
-      "daily_return_pct": -1.01,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Vorsicht / Schwächetendenz",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 41.19,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 4.11,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "MACD Verkaufssignal (Bearish Cross)",
-        "Am unteren Bollinger Band"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:14"
     },
     {
       "symbol": "KC=F",
@@ -10976,7 +11409,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:08"
+      "last_updated": "2026-12-02 09:16:18"
     },
     {
       "symbol": "PBB.DE",
@@ -10984,7 +11417,7 @@
       "region": "Deutschland",
       "sector": "Financial Services",
       "industry": "Mortgage Finance",
-      "price": 2.686,
+      "price": 2.696,
       "currency": "EUR",
       "total_score": 51,
       "short_score": 33,
@@ -10993,7 +11426,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.11,
-      "daily_return_pct": -1.1,
+      "daily_return_pct": -0.74,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -11002,15 +11435,15 @@
       "color": "gray",
       "short_status": "?? Vorsicht / Schwächetendenz",
       "long_status": "❌ Fundamental ungeeignet für Buy & Hold",
-      "rsi": 44.4,
+      "rsi": 44.88,
       "pe": null,
-      "forward_pe": 6.9089694,
+      "forward_pe": 6.9346914,
       "peg": null,
       "roe": -0.959,
       "fcf_yield": null,
       "dividend_yield": 0.0,
       "debt_to_equity": null,
-      "upside_pct": 19.13626209977663,
+      "upside_pct": 18.694362017804153,
       "target_mean_price": 3.2,
       "analyst_rec": 3.0,
       "analyst_count": 4,
@@ -11028,7 +11461,7 @@
         "Niedrige Eigenkapitalrendite (-1.0%)",
         "Unprofitabel / Verlust"
       ],
-      "last_updated": "2026-12-02 09:11:13"
+      "last_updated": "2026-12-02 09:16:26"
     },
     {
       "symbol": "IEF",
@@ -11081,60 +11514,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
-    },
-    {
-      "symbol": "LQD",
-      "name": "iShares iBoxx $ Investment Grad",
-      "region": "USA",
-      "sector": "N/A",
-      "industry": "N/A",
-      "price": 102.85,
-      "currency": "USD",
-      "total_score": 50,
-      "short_score": 25,
-      "long_score": 20,
-      "breakout_score": 0,
-      "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
-      "breakout_triggers": [],
-      "vol_ratio": 0.99,
-      "daily_return_pct": -1.08,
-      "short_float": null,
-      "short_ratio": null,
-      "squeeze_score": 10.0,
-      "action": "🟡 BEOBACHTEN / HALTEN (Neutral)",
-      "action_desc": "Ausgeglichenes Chance-Risiko-Verhältnis. Warten auf nächste Quartalszahlen oder Ausbruchssignal.",
-      "color": "gray",
-      "short_status": "?? Stark Bearish / Meiden",
-      "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 39.07,
-      "pe": null,
-      "forward_pe": null,
-      "peg": null,
-      "roe": null,
-      "fcf_yield": null,
-      "dividend_yield": 4.85,
-      "debt_to_equity": null,
-      "upside_pct": null,
-      "target_mean_price": null,
-      "analyst_rec": null,
-      "analyst_count": null,
-      "forum_mentions": 0,
-      "forum_sentiment": null,
-      "sample_forum_posts": [],
-      "insider_score": 0,
-      "recent_insider_buys": 0,
-      "short_signals": [
-        "Unter 200-Tage-Linie",
-        "MACD Verkaufssignal (Bearish Cross)",
-        "Am unteren Bollinger Band",
-        "Social Sentiment Bearish (0%)"
-      ],
-      "long_signals": [
-        "Unter 200-Tage-Trendlinie",
-        "In Nähe 52-Wochen-Tief"
-      ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
       "symbol": "STRK-USD",
@@ -11142,7 +11522,7 @@
       "region": "🪙 Krypto",
       "sector": "Kryptowährung",
       "industry": "N/A",
-      "price": 0.026948558,
+      "price": 0.026747024,
       "currency": "USD",
       "total_score": 49,
       "short_score": 23,
@@ -11154,7 +11534,7 @@
         "🌀 Volatilitäts-Kompression (Bollinger Squeeze)"
       ],
       "vol_ratio": 20.0,
-      "daily_return_pct": -1.01,
+      "daily_return_pct": -1.75,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -11163,7 +11543,7 @@
       "color": "red",
       "short_status": "?? Stark Bearish / Meiden",
       "long_status": "📉 Schwacher Krypto-Zyklus",
-      "rsi": 31.35,
+      "rsi": 30.93,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -11190,7 +11570,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:12"
     },
     {
       "symbol": "EZBC",
@@ -11243,7 +11623,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:04"
+      "last_updated": "2026-12-02 09:16:13"
     },
     {
       "symbol": "TLT",
@@ -11295,7 +11675,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:17"
     },
     {
       "symbol": "GC=F",
@@ -11303,7 +11683,7 @@
       "region": "🥇 Edelmetalle",
       "sector": "Edelmetall / Rohstoff",
       "industry": "N/A",
-      "price": 3650.6,
+      "price": 3652.6,
       "currency": "USD",
       "total_score": 48,
       "short_score": 17,
@@ -11312,7 +11692,7 @@
       "breakout_status": "😴 Normale Schwankung / Kein Squeeze",
       "breakout_triggers": [],
       "vol_ratio": 0.24,
-      "daily_return_pct": 0.63,
+      "daily_return_pct": 0.69,
       "short_float": null,
       "short_ratio": null,
       "squeeze_score": 10.0,
@@ -11321,7 +11701,7 @@
       "color": "red",
       "short_status": "?? Stark Bearish / Meiden",
       "long_status": "📉 Schwacher Rohstoff/Edelmetall-Zyklus",
-      "rsi": 31.62,
+      "rsi": 31.77,
       "pe": null,
       "forward_pe": null,
       "peg": null,
@@ -11346,7 +11726,7 @@
         "Unter 200-Tage-Trendlinie",
         "In Nähe 52-Wochen-Tief"
       ],
-      "last_updated": "2026-12-02 09:11:07"
+      "last_updated": "2026-12-02 09:16:18"
     }
   ]
 }
