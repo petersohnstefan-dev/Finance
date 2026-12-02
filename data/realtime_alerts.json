@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-02 21:35:45",
+    "time_str": "21:35:45",
+    "data_age_min": 2.8,
+    "window_span_min": 5.0,
+    "symbol": "ENVX",
+    "direction": "LONG",
+    "trigger_price": 1.18,
+    "change_1min_pct": 4.42,
+    "vol_ratio": 3.18,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENVX explodiert um +4.42% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 21:35:45",
+    "time_str": "21:35:45",
+    "data_age_min": 2.8,
+    "window_span_min": 5.0,
+    "symbol": "BKSY",
+    "direction": "SHORT",
+    "trigger_price": 18.17,
+    "change_1min_pct": 0.53,
+    "vol_ratio": 1.26,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BKSY stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 21:35:44",
+    "time_str": "21:35:44",
+    "data_age_min": 2.7,
+    "window_span_min": 5.0,
+    "symbol": "MRNA",
+    "direction": "LONG",
+    "trigger_price": 254.84,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 1.02,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MRNA explodiert um +0.55% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-02 21:31:06",
     "time_str": "21:31:06",
     "data_age_min": 1.1,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.72,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 QBTS explodiert um +0.59% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 20:35:56",
-    "time_str": "20:35:56",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "RGTI",
-    "direction": "LONG",
-    "trigger_price": 10.28,
-    "change_1min_pct": 1.06,
-    "vol_ratio": 1.07,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RGTI explodiert um +1.06% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 20:35:55",
-    "time_str": "20:35:55",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "HUBS",
-    "direction": "SHORT",
-    "trigger_price": 200.04,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 1.91,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 HUBS stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 20:31:21",
-    "time_str": "20:31:21",
-    "data_age_min": 0.4,
-    "window_span_min": 5.0,
-    "symbol": "SES",
-    "direction": "SHORT",
-    "trigger_price": 0.5,
-    "change_1min_pct": 0.63,
-    "vol_ratio": 3.11,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SES stürzt um -0.63% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
