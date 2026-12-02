@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-02 16:51:02",
+    "time_str": "16:51:02",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "FOUR",
+    "direction": "LONG",
+    "trigger_price": 43.58,
+    "change_1min_pct": 0.69,
+    "vol_ratio": 5.01,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FOUR explodiert um +0.69% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 16:51:01",
+    "time_str": "16:51:01",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "HUBS",
+    "direction": "LONG",
+    "trigger_price": 200.26,
+    "change_1min_pct": 0.62,
+    "vol_ratio": 0.82,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HUBS explodiert um +0.62% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 16:51:00",
+    "time_str": "16:51:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "PLTR",
+    "direction": "SHORT",
+    "trigger_price": 181.12,
+    "change_1min_pct": 0.52,
+    "vol_ratio": 1.18,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PLTR stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-02 16:46:05",
     "time_str": "16:46:05",
     "data_age_min": 1.1,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.12,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ALAB stürzt um -1.60% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 16:25:57",
-    "time_str": "16:25:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "FTNT",
-    "direction": "SHORT",
-    "trigger_price": 143.38,
-    "change_1min_pct": 0.57,
-    "vol_ratio": 1.91,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FTNT stürzt um -0.57% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 16:25:57",
-    "time_str": "16:25:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "SYM",
-    "direction": "SHORT",
-    "trigger_price": 42.41,
-    "change_1min_pct": 0.73,
-    "vol_ratio": 1.59,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SYM stürzt um -0.73% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 16:25:57",
-    "time_str": "16:25:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "DUOL",
-    "direction": "SHORT",
-    "trigger_price": 153.16,
-    "change_1min_pct": 0.67,
-    "vol_ratio": 0.53,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 DUOL stürzt um -0.67% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
