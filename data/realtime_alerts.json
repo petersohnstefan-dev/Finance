@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-02 19:45:56",
+    "time_str": "19:45:56",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "MRK",
+    "direction": "SHORT",
+    "trigger_price": 141.93,
+    "change_1min_pct": 0.64,
+    "vol_ratio": 0.13,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MRK stürzt um -0.64% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 19:45:53",
+    "time_str": "19:45:53",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "ARRY",
+    "direction": "SHORT",
+    "trigger_price": 4.5,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 1.01,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARRY stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 19:45:53",
+    "time_str": "19:45:53",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "ALAB",
+    "direction": "LONG",
+    "trigger_price": 206.28,
+    "change_1min_pct": 0.53,
+    "vol_ratio": 0.6,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ALAB explodiert um +0.53% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-02 19:41:08",
     "time_str": "19:41:08",
     "data_age_min": 2.2,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.2,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SES explodiert um +0.77% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 18:51:05",
-    "time_str": "18:51:05",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "JOBY",
-    "direction": "LONG",
-    "trigger_price": 3.86,
-    "change_1min_pct": 0.65,
-    "vol_ratio": 0.35,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 JOBY explodiert um +0.65% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 18:51:02",
-    "time_str": "18:51:02",
-    "data_age_min": 2.0,
-    "window_span_min": 5.0,
-    "symbol": "STRK-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.03,
-    "change_1min_pct": 1.63,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD stürzt um -1.63% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 18:46:10",
-    "time_str": "18:46:10",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "STEM",
-    "direction": "LONG",
-    "trigger_price": 1.81,
-    "change_1min_pct": 1.06,
-    "vol_ratio": 0.51,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STEM explodiert um +1.06% in 5 Min.! Momentum aktiv."
   }
 ]
