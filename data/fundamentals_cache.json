@@ -21,10 +21,43 @@
   }
  },
  "VKTX": {
-  "fetched_ts": 1795643486.9412518,
+  "fetched_ts": 1796248291.5806332,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 2,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": false,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": null,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 32.16,
+   "altman_detail": {
+    "X1": 0.893,
+    "X2": -1.184,
+    "X3": -0.55,
+    "X4": 57.601,
+    "X5": 0.0
+   },
+   "altman_not_applicable": false,
+   "sector": "Healthcare",
+   "beneish_m": null,
+   "beneish_detail": {
+    "DSRI": null,
+    "GMI": null,
+    "AQI": 0.782291466018386,
+    "SGI": null,
+    "DEPI": 0.30706942841565205,
+    "SGAI": null,
+    "LVGI": 3.469562683736595,
+    "TATA": -0.11310705588288304
+   },
+   "computed_at": "2026-12-02"
   }
  },
  "SRT3.DE": {
