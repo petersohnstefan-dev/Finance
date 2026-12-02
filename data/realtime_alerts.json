@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-02 14:21:05",
+    "time_str": "14:21:05",
+    "data_age_min": 0.8,
+    "window_span_min": 5.3,
+    "symbol": "ASTS",
+    "direction": "LONG",
+    "trigger_price": 28.66,
+    "change_1min_pct": 0.56,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ASTS explodiert um +0.56% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-02 14:21:05",
+    "time_str": "14:21:05",
+    "data_age_min": 0.1,
+    "window_span_min": 3.0,
+    "symbol": "DKNG",
+    "direction": "SHORT",
+    "trigger_price": 17.7,
+    "change_1min_pct": 0.51,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DKNG stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-02 14:11:03",
     "time_str": "14:11:03",
     "data_age_min": 3.2,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MDB stürzt um -0.94% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 12:25:49",
-    "time_str": "12:25:49",
-    "data_age_min": 0.2,
-    "window_span_min": 8.7,
-    "symbol": "JOBY",
-    "direction": "LONG",
-    "trigger_price": 4.03,
-    "change_1min_pct": 0.58,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 JOBY explodiert um +0.58% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 12:05:48",
-    "time_str": "12:05:48",
-    "data_age_min": 1.8,
-    "window_span_min": 4.0,
-    "symbol": "STRK-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.03,
-    "change_1min_pct": 1.32,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD stürzt um -1.32% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
