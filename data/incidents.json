@@ -1,5 +1,20 @@
 [
  {
+  "timestamp": "2026-12-03 21:41:11",
+  "component": "ai_journal",
+  "kind": "param_change_rejected",
+  "severity": "info",
+  "message": "Depot short_term: 1 Parameteraenderung(en) abgelehnt",
+  "context": {
+   "depot": "short_term",
+   "abgelehnt": {
+    "short_term_breakeven_trigger_atr": "Sprung auf eine Schrittweite begrenzt (angefragt wurde mehr)"
+   }
+  },
+  "count": 1,
+  "last_seen": "2026-12-03 21:41:11"
+ },
+ {
   "timestamp": "2026-12-02 17:21:19",
   "component": "ai_journal",
   "kind": "run_failed",
