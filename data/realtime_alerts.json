@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-03 22:36:00",
+    "time_str": "22:36:00",
+    "data_age_min": 3.0,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.04,
+    "change_1min_pct": 2.66,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -2.66% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 22:31:09",
     "time_str": "22:31:09",
     "data_age_min": 3.0,
@@ -635,18 +648,5 @@
     "vol_ratio": 4.02,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 LDO-USD explodiert um +2.21% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 22:20:58",
-    "time_str": "22:20:58",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "ICP-USD",
-    "direction": "LONG",
-    "trigger_price": 1.88,
-    "change_1min_pct": 1.59,
-    "vol_ratio": 3.91,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ICP-USD explodiert um +1.59% in 5 Min.! Momentum aktiv."
   }
 ]
