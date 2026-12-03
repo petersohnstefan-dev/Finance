@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-03 18:01:22",
+    "time_str": "18:01:22",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "BKSY",
+    "direction": "SHORT",
+    "trigger_price": 17.64,
+    "change_1min_pct": 0.7,
+    "vol_ratio": 0.38,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BKSY stürzt um -0.70% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 18:01:22",
+    "time_str": "18:01:22",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "PL",
+    "direction": "SHORT",
+    "trigger_price": 12.55,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 1.19,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PL stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 17:55:56",
     "time_str": "17:55:56",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.29,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 IOT explodiert um +0.56% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 17:26:00",
-    "time_str": "17:26:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "CELH",
-    "direction": "LONG",
-    "trigger_price": 33.12,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 1.65,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CELH explodiert um +0.52% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 17:25:59",
-    "time_str": "17:25:59",
-    "data_age_min": 11.0,
-    "window_span_min": 5.0,
-    "symbol": "NG=F",
-    "direction": "LONG",
-    "trigger_price": 3.6,
-    "change_1min_pct": 1.04,
-    "vol_ratio": 1.76,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NG=F explodiert um +1.04% in 5 Min.! Momentum aktiv."
   }
 ]
