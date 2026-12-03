@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-03 10:31:07",
+    "time_str": "10:31:07",
+    "data_age_min": 0.9,
+    "window_span_min": 3.3,
+    "symbol": "RXRX",
+    "direction": "LONG",
+    "trigger_price": 3.41,
+    "change_1min_pct": 0.59,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RXRX explodiert um +0.59% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 10:31:06",
+    "time_str": "10:31:06",
+    "data_age_min": 2.3,
+    "window_span_min": 7.8,
+    "symbol": "HODL",
+    "direction": "SHORT",
+    "trigger_price": 15.56,
+    "change_1min_pct": 0.89,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HODL stürzt um -0.89% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 10:31:06",
+    "time_str": "10:31:06",
+    "data_age_min": 3.1,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.03,
+    "change_1min_pct": 2.35,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -2.35% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 10:25:53",
     "time_str": "10:25:53",
     "data_age_min": 4.1,
@@ -609,44 +648,5 @@
     "vol_ratio": 2.71,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 PYTH-USD explodiert um +1.27% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 07:25:55",
-    "time_str": "07:25:55",
-    "data_age_min": 1.9,
-    "window_span_min": 5.0,
-    "symbol": "BONK-USD",
-    "direction": "LONG",
-    "trigger_price": 0.0,
-    "change_1min_pct": 1.95,
-    "vol_ratio": 1.68,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BONK-USD explodiert um +1.95% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 07:25:55",
-    "time_str": "07:25:55",
-    "data_age_min": 1.9,
-    "window_span_min": 5.0,
-    "symbol": "FLOKI-USD",
-    "direction": "LONG",
-    "trigger_price": 0.0,
-    "change_1min_pct": 2.09,
-    "vol_ratio": 1.25,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FLOKI-USD explodiert um +2.09% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 07:25:54",
-    "time_str": "07:25:54",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "ONDO-USD",
-    "direction": "LONG",
-    "trigger_price": 0.27,
-    "change_1min_pct": 1.05,
-    "vol_ratio": 0.84,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ONDO-USD explodiert um +1.05% in 5 Min.! Momentum aktiv."
   }
 ]
