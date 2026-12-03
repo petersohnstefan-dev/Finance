@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-03 20:55:47",
+    "time_str": "20:55:47",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "IONS",
+    "direction": "LONG",
+    "trigger_price": 30.07,
+    "change_1min_pct": 0.67,
+    "vol_ratio": 0.38,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IONS explodiert um +0.67% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 20:55:45",
+    "time_str": "20:55:45",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "RENDER-USD",
+    "direction": "SHORT",
+    "trigger_price": 1.2,
+    "change_1min_pct": 1.66,
+    "vol_ratio": 0.22,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RENDER-USD stürzt um -1.66% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 20:51:06",
     "time_str": "20:51:06",
     "data_age_min": 1.1,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.33,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 NVAX explodiert um +0.83% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 20:05:49",
-    "time_str": "20:05:49",
-    "data_age_min": 1.8,
-    "window_span_min": 5.0,
-    "symbol": "BNTX",
-    "direction": "LONG",
-    "trigger_price": 95.57,
-    "change_1min_pct": 0.6,
-    "vol_ratio": 0.9,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BNTX explodiert um +0.60% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 20:05:49",
-    "time_str": "20:05:49",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "MRNA",
-    "direction": "LONG",
-    "trigger_price": 243.67,
-    "change_1min_pct": 1.22,
-    "vol_ratio": 1.85,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MRNA explodiert um +1.22% in 5 Min.! Momentum aktiv."
   }
 ]
