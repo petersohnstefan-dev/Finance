@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-03 17:31:19",
+    "time_str": "17:31:19",
+    "data_age_min": 0.3,
+    "window_span_min": 5.0,
+    "symbol": "AMAT",
+    "direction": "LONG",
+    "trigger_price": 349.05,
+    "change_1min_pct": 0.51,
+    "vol_ratio": 0.84,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 AMAT explodiert um +0.51% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 17:31:13",
+    "time_str": "17:31:13",
+    "data_age_min": 0.2,
+    "window_span_min": 5.0,
+    "symbol": "SNOW",
+    "direction": "SHORT",
+    "trigger_price": 284.21,
+    "change_1min_pct": 0.63,
+    "vol_ratio": 0.68,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SNOW stürzt um -0.63% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 17:26:06",
     "time_str": "17:26:06",
     "data_age_min": 1.1,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ARKF explodiert um +0.52% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 17:10:59",
-    "time_str": "17:10:59",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "FETH",
-    "direction": "SHORT",
-    "trigger_price": 16.06,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 1.52,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FETH stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 17:10:59",
-    "time_str": "17:10:59",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "ETHA",
-    "direction": "SHORT",
-    "trigger_price": 36.43,
-    "change_1min_pct": 0.53,
-    "vol_ratio": 0.68,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ETHA stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
