@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-03 07:10:58",
+    "time_str": "07:10:58",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "AAVE-USD",
+    "direction": "SHORT",
+    "trigger_price": 90.53,
+    "change_1min_pct": 1.04,
+    "vol_ratio": 0.56,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 AAVE-USD stürzt um -1.04% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 07:10:57",
+    "time_str": "07:10:57",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "LDO-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.23,
+    "change_1min_pct": 1.09,
+    "vol_ratio": 0.22,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 LDO-USD stürzt um -1.09% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 07:05:55",
     "time_str": "07:05:55",
     "data_age_min": 1.9,
@@ -622,31 +648,5 @@
     "vol_ratio": 6.0,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 BKSY stürzt um -0.88% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 22:05:56",
-    "time_str": "22:05:56",
-    "data_age_min": 1.2,
-    "window_span_min": 4.8,
-    "symbol": "IOT",
-    "direction": "SHORT",
-    "trigger_price": 41.01,
-    "change_1min_pct": 0.58,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 IOT stürzt um -0.58% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-02 22:05:56",
-    "time_str": "22:05:56",
-    "data_age_min": 0.2,
-    "window_span_min": 5.8,
-    "symbol": "DDOG",
-    "direction": "LONG",
-    "trigger_price": 190.01,
-    "change_1min_pct": 1.07,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 DDOG explodiert um +1.07% in 5 Min.! Momentum aktiv."
   }
 ]
