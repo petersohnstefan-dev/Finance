@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-03 20:11:01",
+    "time_str": "20:11:01",
+    "data_age_min": 10.0,
+    "window_span_min": 5.0,
+    "symbol": "NG=F",
+    "direction": "SHORT",
+    "trigger_price": 3.67,
+    "change_1min_pct": 0.51,
+    "vol_ratio": 0.62,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NG=F stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 20:11:00",
+    "time_str": "20:11:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "FBTC",
+    "direction": "SHORT",
+    "trigger_price": 44.9,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 1.21,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FBTC stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 20:11:00",
+    "time_str": "20:11:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "IBIT",
+    "direction": "SHORT",
+    "trigger_price": 29.21,
+    "change_1min_pct": 0.52,
+    "vol_ratio": 0.8,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IBIT stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 20:05:51",
     "time_str": "20:05:51",
     "data_age_min": 0.9,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.21,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 INTC stürzt um -0.64% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 19:21:11",
-    "time_str": "19:21:11",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "MU",
-    "direction": "SHORT",
-    "trigger_price": 760.85,
-    "change_1min_pct": 0.5,
-    "vol_ratio": 1.33,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MU stürzt um -0.50% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 19:21:11",
-    "time_str": "19:21:11",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "NVDA",
-    "direction": "SHORT",
-    "trigger_price": 149.48,
-    "change_1min_pct": 0.56,
-    "vol_ratio": 1.44,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NVDA stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 19:21:08",
-    "time_str": "19:21:08",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "ENPH",
-    "direction": "SHORT",
-    "trigger_price": 22.51,
-    "change_1min_pct": 0.53,
-    "vol_ratio": 0.68,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ENPH stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
