@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-03 10:20:59",
+    "time_str": "10:20:59",
+    "data_age_min": 12.3,
+    "window_span_min": 6.7,
+    "symbol": "BITB",
+    "direction": "SHORT",
+    "trigger_price": 30.32,
+    "change_1min_pct": 1.78,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BITB stürzt um -1.78% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 10:20:59",
+    "time_str": "10:20:59",
+    "data_age_min": 13.9,
+    "window_span_min": 5.1,
+    "symbol": "ARKB",
+    "direction": "LONG",
+    "trigger_price": 18.98,
+    "change_1min_pct": 0.69,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARKB explodiert um +0.69% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 10:20:59",
+    "time_str": "10:20:59",
+    "data_age_min": 0.0,
+    "window_span_min": 5.0,
+    "symbol": "FBTC",
+    "direction": "SHORT",
+    "trigger_price": 48.26,
+    "change_1min_pct": 0.56,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FBTC stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 10:15:55",
     "time_str": "10:15:55",
     "data_age_min": 0.6,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.65,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 KAS-USD explodiert um +1.57% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 07:25:54",
-    "time_str": "07:25:54",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "INJ-USD",
-    "direction": "LONG",
-    "trigger_price": 5.85,
-    "change_1min_pct": 1.07,
-    "vol_ratio": 7.36,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 INJ-USD explodiert um +1.07% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 07:25:54",
-    "time_str": "07:25:54",
-    "data_age_min": 2.9,
-    "window_span_min": 5.0,
-    "symbol": "SHIB-USD",
-    "direction": "LONG",
-    "trigger_price": 0.0,
-    "change_1min_pct": 1.43,
-    "vol_ratio": 2.32,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SHIB-USD explodiert um +1.43% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 07:25:54",
-    "time_str": "07:25:54",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "FET-USD",
-    "direction": "LONG",
-    "trigger_price": 0.12,
-    "change_1min_pct": 1.23,
-    "vol_ratio": 1.75,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FET-USD explodiert um +1.23% in 5 Min.! Momentum aktiv."
   }
 ]
