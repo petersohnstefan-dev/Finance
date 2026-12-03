@@ -2497,10 +2497,43 @@
   }
  },
  "ARVN": {
-  "fetched_ts": 1795019502.7312562,
+  "fetched_ts": 1796300784.6016455,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 4,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": false,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": false,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": null,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": -1.34,
+   "altman_detail": {
+    "X1": 0.778,
+    "X2": -2.246,
+    "X3": -0.165,
+    "X4": 1.745,
+    "X5": 0.366
+   },
+   "altman_not_applicable": false,
+   "sector": "Healthcare",
+   "beneish_m": -1.94,
+   "beneish_detail": {
+    "DSRI": 0.176,
+    "GMI": null,
+    "AQI": 0.88,
+    "SGI": 0.997,
+    "DEPI": 1.045,
+    "SGAI": 0.582,
+    "LVGI": 0.943,
+    "TATA": 0.269
+   },
+   "computed_at": "2026-12-03"
   }
  },
  "AVAX-USD": {
