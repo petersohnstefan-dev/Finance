@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-03 12:55:59",
+    "time_str": "12:55:59",
+    "data_age_min": 0.8,
+    "window_span_min": 2.2,
+    "symbol": "CSCO",
+    "direction": "LONG",
+    "trigger_price": 103.35,
+    "change_1min_pct": 0.63,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CSCO explodiert um +0.63% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-03 12:55:59",
+    "time_str": "12:55:59",
+    "data_age_min": 1.8,
+    "window_span_min": 4.2,
+    "symbol": "BAC",
+    "direction": "SHORT",
+    "trigger_price": 47.73,
+    "change_1min_pct": 0.71,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BAC stürzt um -0.71% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-03 12:51:01",
     "time_str": "12:51:01",
     "data_age_min": 0.3,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 COIN stürzt um -0.69% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 11:55:45",
-    "time_str": "11:55:45",
-    "data_age_min": 0.2,
-    "window_span_min": 5.5,
-    "symbol": "CRWD",
-    "direction": "LONG",
-    "trigger_price": 255.0,
-    "change_1min_pct": 0.59,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CRWD explodiert um +0.59% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-03 11:50:57",
-    "time_str": "11:50:57",
-    "data_age_min": 2.7,
-    "window_span_min": 5.3,
-    "symbol": "RXRX",
-    "direction": "LONG",
-    "trigger_price": 3.36,
-    "change_1min_pct": 0.58,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RXRX explodiert um +0.58% in 5 Min.! Momentum aktiv."
   }
 ]
