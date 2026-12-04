@@ -1,5 +1,57 @@
 [
   {
+    "timestamp": "2026-12-04 22:26:04",
+    "time_str": "22:26:04",
+    "data_age_min": 4.4,
+    "window_span_min": 5.7,
+    "symbol": "CSCO",
+    "direction": "LONG",
+    "trigger_price": 109.65,
+    "change_1min_pct": 0.53,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CSCO explodiert um +0.53% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 22:25:58",
+    "time_str": "22:25:58",
+    "data_age_min": 0.1,
+    "window_span_min": 4.9,
+    "symbol": "IONQ",
+    "direction": "LONG",
+    "trigger_price": 30.99,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IONQ explodiert um +0.52% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 22:25:56",
+    "time_str": "22:25:56",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "PENDLE-USD",
+    "direction": "SHORT",
+    "trigger_price": 1.06,
+    "change_1min_pct": 1.15,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PENDLE-USD stürzt um -1.15% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 22:25:55",
+    "time_str": "22:25:55",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "INJ-USD",
+    "direction": "SHORT",
+    "trigger_price": 5.9,
+    "change_1min_pct": 1.4,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INJ-USD stürzt um -1.40% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-04 22:20:58",
     "time_str": "22:20:58",
     "data_age_min": 1.9,
@@ -596,57 +648,5 @@
     "vol_ratio": 0.24,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 BITB explodiert um +1.01% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 22:01:13",
-    "time_str": "22:01:13",
-    "data_age_min": 3.2,
-    "window_span_min": 5.0,
-    "symbol": "ARKB",
-    "direction": "LONG",
-    "trigger_price": 16.15,
-    "change_1min_pct": 1.12,
-    "vol_ratio": 0.83,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ARKB explodiert um +1.12% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 21:55:56",
-    "time_str": "21:55:56",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "FSLR",
-    "direction": "LONG",
-    "trigger_price": 149.96,
-    "change_1min_pct": 0.6,
-    "vol_ratio": 1.9,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FSLR explodiert um +0.60% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 21:55:56",
-    "time_str": "21:55:56",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "ESTC",
-    "direction": "LONG",
-    "trigger_price": 80.18,
-    "change_1min_pct": 0.63,
-    "vol_ratio": 1.92,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ESTC explodiert um +0.63% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 21:55:56",
-    "time_str": "21:55:56",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "PANW",
-    "direction": "SHORT",
-    "trigger_price": 467.22,
-    "change_1min_pct": 0.73,
-    "vol_ratio": 1.22,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PANW stürzt um -0.73% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
