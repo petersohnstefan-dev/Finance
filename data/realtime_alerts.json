@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-04 18:51:01",
+    "time_str": "18:51:01",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "RIVN",
+    "direction": "SHORT",
+    "trigger_price": 12.5,
+    "change_1min_pct": 0.52,
+    "vol_ratio": 1.39,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RIVN stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 18:51:00",
+    "time_str": "18:51:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "MRNA",
+    "direction": "LONG",
+    "trigger_price": 258.93,
+    "change_1min_pct": 1.08,
+    "vol_ratio": 1.28,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MRNA explodiert um +1.08% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-04 18:45:57",
     "time_str": "18:45:57",
     "data_age_min": 2.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 2.12,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MU explodiert um +0.73% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 17:56:00",
-    "time_str": "17:56:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "QCOM",
-    "direction": "LONG",
-    "trigger_price": 167.48,
-    "change_1min_pct": 0.58,
-    "vol_ratio": 0.64,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QCOM explodiert um +0.58% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 17:56:00",
-    "time_str": "17:56:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "NFLX",
-    "direction": "LONG",
-    "trigger_price": 59.65,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 0.8,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NFLX explodiert um +0.52% in 5 Min.! Momentum aktiv."
   }
 ]
