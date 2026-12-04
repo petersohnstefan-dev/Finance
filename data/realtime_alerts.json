@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-04 13:05:56",
+    "time_str": "13:05:56",
+    "data_age_min": 3.9,
+    "window_span_min": 2.0,
+    "symbol": "QS",
+    "direction": "SHORT",
+    "trigger_price": 3.36,
+    "change_1min_pct": 0.84,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QS stürzt um -0.84% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 13:05:56",
+    "time_str": "13:05:56",
+    "data_age_min": 0.1,
+    "window_span_min": 4.8,
+    "symbol": "IONQ",
+    "direction": "LONG",
+    "trigger_price": 33.14,
+    "change_1min_pct": 0.6,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IONQ explodiert um +0.60% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-04 13:01:25",
     "time_str": "13:01:25",
     "data_age_min": 0.2,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MSTR explodiert um +0.66% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 11:20:51",
-    "time_str": "11:20:51",
-    "data_age_min": 0.3,
-    "window_span_min": 8.6,
-    "symbol": "FBTC",
-    "direction": "LONG",
-    "trigger_price": 44.22,
-    "change_1min_pct": 1.07,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FBTC explodiert um +1.07% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 11:20:51",
-    "time_str": "11:20:51",
-    "data_age_min": 0.1,
-    "window_span_min": 4.8,
-    "symbol": "IBIT",
-    "direction": "LONG",
-    "trigger_price": 28.76,
-    "change_1min_pct": 0.59,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 IBIT explodiert um +0.59% in 5 Min.! Momentum aktiv."
   }
 ]
