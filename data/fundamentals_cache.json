@@ -115,7 +115,7 @@
   }
  },
  "SOL-USD": {
-  "fetched_ts": 1791987993.80203,
+  "fetched_ts": 1796416609.5652142,
   "scores": {
    "available": false,
    "reason": "Kein bilanzierendes Unternehmen (Krypto/Future)"
@@ -1911,10 +1911,43 @@
   }
  },
  "QUBT": {
-  "fetched_ts": 1795792295.0983555,
+  "fetched_ts": 1796416609.138625,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 3,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": false,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": false,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": false,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 37.52,
+   "altman_detail": {
+    "X1": 0.693,
+    "X2": -0.135,
+    "X3": -0.011,
+    "X4": 61.526,
+    "X5": 0.0
+   },
+   "altman_not_applicable": false,
+   "sector": "Technology",
+   "beneish_m": 8.04,
+   "beneish_detail": {
+    "DSRI": 10.513,
+    "GMI": 3.056,
+    "AQI": 0.133,
+    "SGI": 1.828,
+    "DEPI": 1.213,
+    "SGAI": 1.139,
+    "LVGI": 0.213,
+    "TATA": 0.007
+   },
+   "computed_at": "2026-12-04"
   }
  },
  "ARM": {
