@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-04 10:46:04",
+    "time_str": "10:46:04",
+    "data_age_min": 0.8,
+    "window_span_min": 7.2,
+    "symbol": "ALAB",
+    "direction": "SHORT",
+    "trigger_price": 202.0,
+    "change_1min_pct": 0.74,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ALAB stürzt um -0.74% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 10:46:03",
+    "time_str": "10:46:03",
+    "data_age_min": 0.3,
+    "window_span_min": 4.7,
+    "symbol": "MSTR",
+    "direction": "SHORT",
+    "trigger_price": 69.4,
+    "change_1min_pct": 0.74,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MSTR stürzt um -0.74% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-04 10:40:59",
     "time_str": "10:40:59",
     "data_age_min": 0.6,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.0,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SHIB-USD explodiert um +1.76% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 09:35:51",
-    "time_str": "09:35:51",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "DOT-USD",
-    "direction": "LONG",
-    "trigger_price": 0.6,
-    "change_1min_pct": 1.48,
-    "vol_ratio": 5.37,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 DOT-USD explodiert um +1.48% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 09:35:51",
-    "time_str": "09:35:51",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "FET-USD",
-    "direction": "LONG",
-    "trigger_price": 0.12,
-    "change_1min_pct": 1.81,
-    "vol_ratio": 2.42,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FET-USD explodiert um +1.81% in 5 Min.! Momentum aktiv."
   }
 ]
