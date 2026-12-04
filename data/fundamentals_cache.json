@@ -2157,43 +2157,10 @@
   }
  },
  "RDDT": {
-  "fetched_ts": 1794839515.4681234,
+  "fetched_ts": 1796418384.1844633,
   "scores": {
-   "available": true,
-   "piotroski": 7,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": true,
-    "Liquiditätsgrad gestiegen": false,
-    "Keine Kapitalverwässerung": false,
-    "Bruttomarge gestiegen": true,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": 37.12,
-   "altman_detail": {
-    "X1": 0.884,
-    "X2": -0.207,
-    "X3": 0.136,
-    "X4": 58.703,
-    "X5": 0.68
-   },
-   "altman_not_applicable": false,
-   "sector": "Communication Services",
-   "beneish_m": -2.1,
-   "beneish_detail": {
-    "DSRI": 0.997,
-    "GMI": 0.992,
-    "AQI": 0.873,
-    "SGI": 1.694,
-    "DEPI": 0.941,
-    "SGAI": 0.576,
-    "LVGI": 1.055,
-    "TATA": -0.05
-   },
-   "computed_at": "2026-11-16"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "ABBV": {
