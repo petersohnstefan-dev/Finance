@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-04 12:31:14",
+    "time_str": "12:31:14",
+    "data_age_min": 0.6,
+    "window_span_min": 9.7,
+    "symbol": "ENVX",
+    "direction": "LONG",
+    "trigger_price": 1.2,
+    "change_1min_pct": 0.84,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENVX explodiert um +0.84% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 12:31:14",
+    "time_str": "12:31:14",
+    "data_age_min": 0.2,
+    "window_span_min": 5.0,
+    "symbol": "RGTI",
+    "direction": "LONG",
+    "trigger_price": 11.55,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RGTI explodiert um +0.52% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-04 12:25:55",
     "time_str": "12:25:55",
     "data_age_min": 3.2,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ACHR explodiert um +0.58% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 10:35:57",
-    "time_str": "10:35:57",
-    "data_age_min": 1.5,
-    "window_span_min": 5.4,
-    "symbol": "OKTA",
-    "direction": "SHORT",
-    "trigger_price": 226.13,
-    "change_1min_pct": 1.06,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 OKTA stürzt um -1.06% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 10:31:17",
-    "time_str": "10:31:17",
-    "data_age_min": 4.1,
-    "window_span_min": 5.2,
-    "symbol": "QCOM",
-    "direction": "LONG",
-    "trigger_price": 163.83,
-    "change_1min_pct": 0.73,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QCOM explodiert um +0.73% in 5 Min.! Momentum aktiv."
   }
 ]
