@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-04 18:56:00",
+    "time_str": "18:56:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "MNTS",
+    "direction": "SHORT",
+    "trigger_price": 1.99,
+    "change_1min_pct": 1.49,
+    "vol_ratio": 1.9,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MNTS stürzt um -1.49% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-04 18:55:59",
+    "time_str": "18:55:59",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "IOT",
+    "direction": "SHORT",
+    "trigger_price": 42.35,
+    "change_1min_pct": 0.6,
+    "vol_ratio": 0.37,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IOT stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-04 18:51:01",
     "time_str": "18:51:01",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.92,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 TXN explodiert um +0.54% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 17:56:00",
-    "time_str": "17:56:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "INTC",
-    "direction": "LONG",
-    "trigger_price": 59.84,
-    "change_1min_pct": 0.61,
-    "vol_ratio": 0.25,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 INTC explodiert um +0.61% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 17:56:00",
-    "time_str": "17:56:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "MU",
-    "direction": "LONG",
-    "trigger_price": 733.27,
-    "change_1min_pct": 0.73,
-    "vol_ratio": 2.12,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MU explodiert um +0.73% in 5 Min.! Momentum aktiv."
   }
 ]
