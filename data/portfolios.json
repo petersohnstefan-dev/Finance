@@ -2714,37 +2714,8 @@
       ]
     },
     "day_trading": {
-      "cash": 3891.281335453581,
-      "positions": {
-        "NEAR-USD": {
-          "symbol": "NEAR-USD",
-          "name": "NEAR Protocol USD",
-          "shares": 112.9447,
-          "buy_price": 3.3198,
-          "current_price": 3.22,
-          "buy_date": "2026-12-04 11:26",
-          "stop_loss": 2.97,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.3% Spike, Score 77/100 [volu25 tren10 spik15 stop12 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 3.35,
-          "last_updated": "20:26:25"
-        },
-        "BZ=F": {
-          "symbol": "BZ=F",
-          "name": "Brent Crude Oil Last Day Financ",
-          "shares": 4.2332,
-          "buy_price": 88.2261,
-          "current_price": 91.6,
-          "buy_date": "2026-12-04 14:47",
-          "stop_loss": 88.31,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+3.0% Spike, Score 75/100 [volu0 tren20 spik20 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 91.76,
-          "last_updated": "20:36:27"
-        }
-      },
+      "cash": 4637.766775609581,
+      "positions": {},
       "history": [
         {
           "type": "BUY",
@@ -6642,6 +6613,34 @@
           "pnl_pct": -0.47,
           "date": "2026-12-04 18:41",
           "reason": "🚨 Stop-Loss Disziplin (-0.3%) — Verlust akzeptiert"
+        },
+        {
+          "type": "SELL",
+          "symbol": "NEAR-USD",
+          "name": "NEAR Protocol USD",
+          "product_type": "STOCK",
+          "shares": 112.9447,
+          "buy_price": 3.3198,
+          "sell_price": 3.2007,
+          "total": 361.5,
+          "pnl": -13.45,
+          "pnl_pct": -3.59,
+          "date": "2026-12-04 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (-3.0%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "BZ=F",
+          "name": "Brent Crude Oil Last Day Financ",
+          "product_type": "STOCK",
+          "shares": 4.2332,
+          "buy_price": 88.2261,
+          "sell_price": 91.4168,
+          "total": 386.99,
+          "pnl": 13.51,
+          "pnl_pct": 3.62,
+          "date": "2026-12-04 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+3.8%) — Kein Übernacht-Risiko"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
