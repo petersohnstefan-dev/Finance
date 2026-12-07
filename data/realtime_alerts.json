@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-07 12:31:12",
+    "time_str": "12:31:12",
+    "data_age_min": 0.8,
+    "window_span_min": 6.4,
+    "symbol": "ADBE",
+    "direction": "SHORT",
+    "trigger_price": 219.64,
+    "change_1min_pct": 0.6,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ADBE stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-07 12:31:08",
+    "time_str": "12:31:08",
+    "data_age_min": 0.6,
+    "window_span_min": 5.5,
+    "symbol": "RDDT",
+    "direction": "LONG",
+    "trigger_price": 97.49,
+    "change_1min_pct": 0.91,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RDDT explodiert um +0.91% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-07 12:25:55",
     "time_str": "12:25:55",
     "data_age_min": 0.7,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 NET stürzt um -0.78% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 10:21:00",
-    "time_str": "10:21:00",
-    "data_age_min": 1.1,
-    "window_span_min": 6.0,
-    "symbol": "ASTS",
-    "direction": "LONG",
-    "trigger_price": 28.17,
-    "change_1min_pct": 0.68,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ASTS explodiert um +0.68% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 10:16:05",
-    "time_str": "10:16:05",
-    "data_age_min": 0.6,
-    "window_span_min": 5.5,
-    "symbol": "S",
-    "direction": "LONG",
-    "trigger_price": 33.0,
-    "change_1min_pct": 0.52,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 S explodiert um +0.52% in 5 Min.! Momentum aktiv."
   }
 ]
