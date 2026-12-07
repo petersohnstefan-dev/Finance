@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-07 15:11:08",
+    "time_str": "15:11:08",
+    "data_age_min": 8.3,
+    "window_span_min": 6.8,
+    "symbol": "ENVX",
+    "direction": "SHORT",
+    "trigger_price": 1.17,
+    "change_1min_pct": 0.85,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENVX stürzt um -0.85% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-07 15:11:07",
+    "time_str": "15:11:07",
+    "data_age_min": 0.5,
+    "window_span_min": 4.7,
+    "symbol": "NET",
+    "direction": "SHORT",
+    "trigger_price": 368.5,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NET stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-07 15:06:00",
     "time_str": "15:06:00",
     "data_age_min": 2.6,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MDB explodiert um +0.62% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 14:01:23",
-    "time_str": "14:01:23",
-    "data_age_min": 0.7,
-    "window_span_min": 7.7,
-    "symbol": "NET",
-    "direction": "LONG",
-    "trigger_price": 377.43,
-    "change_1min_pct": 0.78,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NET explodiert um +0.78% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 13:55:53",
-    "time_str": "13:55:53",
-    "data_age_min": 0.9,
-    "window_span_min": 4.0,
-    "symbol": "AMAT",
-    "direction": "LONG",
-    "trigger_price": 313.44,
-    "change_1min_pct": 0.57,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 AMAT explodiert um +0.57% in 5 Min.! Momentum aktiv."
   }
 ]
