@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-07 09:11:05",
+    "time_str": "09:11:05",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "VWS.CO",
+    "direction": "SHORT",
+    "trigger_price": 162.05,
+    "change_1min_pct": 0.67,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 VWS.CO stürzt um -0.67% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-07 09:11:01",
+    "time_str": "09:11:01",
+    "data_age_min": 2.0,
+    "window_span_min": 4.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.06,
+    "change_1min_pct": 2.9,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -2.90% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-07 09:05:51",
     "time_str": "09:05:51",
     "data_age_min": 0.9,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 TEM explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 22:20:57",
-    "time_str": "22:20:57",
-    "data_age_min": 4.9,
-    "window_span_min": 3.0,
-    "symbol": "ARKK",
-    "direction": "LONG",
-    "trigger_price": 72.02,
-    "change_1min_pct": 0.55,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ARKK explodiert um +0.55% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 22:15:58",
-    "time_str": "22:15:58",
-    "data_age_min": 2.5,
-    "window_span_min": 6.5,
-    "symbol": "APP",
-    "direction": "LONG",
-    "trigger_price": 386.49,
-    "change_1min_pct": 0.59,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 APP explodiert um +0.59% in 5 Min.! Momentum aktiv."
   }
 ]
