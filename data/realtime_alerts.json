@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-07 11:15:50",
+    "time_str": "11:15:50",
+    "data_age_min": 0.3,
+    "window_span_min": 5.5,
+    "symbol": "ASTS",
+    "direction": "SHORT",
+    "trigger_price": 27.8,
+    "change_1min_pct": 0.54,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ASTS stürzt um -0.54% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-07 11:15:49",
+    "time_str": "11:15:49",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "BONK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.0,
+    "vol_ratio": 2.74,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BONK-USD stürzt um -1.00% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-07 11:10:59",
     "time_str": "11:10:59",
     "data_age_min": 2.0,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SMCI stürzt um -0.74% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 22:50:59",
-    "time_str": "22:50:59",
-    "data_age_min": 1.9,
-    "window_span_min": 8.1,
-    "symbol": "BEAM",
-    "direction": "LONG",
-    "trigger_price": 27.62,
-    "change_1min_pct": 1.06,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BEAM explodiert um +1.06% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-04 22:46:09",
-    "time_str": "22:46:09",
-    "data_age_min": 0.1,
-    "window_span_min": 5.1,
-    "symbol": "ORCL",
-    "direction": "SHORT",
-    "trigger_price": 96.8,
-    "change_1min_pct": 0.99,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ORCL stürzt um -0.99% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
