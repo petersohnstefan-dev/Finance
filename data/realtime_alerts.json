@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-07 12:01:28",
+    "time_str": "12:01:28",
+    "data_age_min": 1.4,
+    "window_span_min": 5.1,
+    "symbol": "QBTS",
+    "direction": "SHORT",
+    "trigger_price": 9.9,
+    "change_1min_pct": 0.8,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QBTS stürzt um -0.80% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-07 12:01:27",
+    "time_str": "12:01:27",
+    "data_age_min": 1.7,
+    "window_span_min": 3.7,
+    "symbol": "URA",
+    "direction": "LONG",
+    "trigger_price": 30.11,
+    "change_1min_pct": 0.51,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 URA explodiert um +0.51% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-07 12:01:26",
+    "time_str": "12:01:26",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "FLOKI-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.4,
+    "vol_ratio": 3.23,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FLOKI-USD stürzt um -1.40% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-07 11:51:02",
     "time_str": "11:51:02",
     "data_age_min": 1.0,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 STRK-USD stürzt um -2.90% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 09:05:51",
-    "time_str": "09:05:51",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "MAERSK-B.CO",
-    "direction": "LONG",
-    "trigger_price": 21890.0,
-    "change_1min_pct": 1.34,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MAERSK-B.CO explodiert um +1.34% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 09:05:50",
-    "time_str": "09:05:50",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "NOVO-B.CO",
-    "direction": "SHORT",
-    "trigger_price": 282.4,
-    "change_1min_pct": 0.72,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NOVO-B.CO stürzt um -0.72% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 08:35:51",
-    "time_str": "08:35:51",
-    "data_age_min": 1.9,
-    "window_span_min": 4.0,
-    "symbol": "STRK-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.06,
-    "change_1min_pct": 1.38,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD stürzt um -1.38% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
