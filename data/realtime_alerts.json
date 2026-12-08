@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-08 20:20:59",
+    "time_str": "20:20:59",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "S",
+    "direction": "LONG",
+    "trigger_price": 33.59,
+    "change_1min_pct": 1.27,
+    "vol_ratio": 0.5,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 S explodiert um +1.27% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 20:20:58",
+    "time_str": "20:20:58",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "NET",
+    "direction": "LONG",
+    "trigger_price": 378.08,
+    "change_1min_pct": 0.53,
+    "vol_ratio": 1.17,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NET explodiert um +0.53% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 20:20:58",
+    "time_str": "20:20:58",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "ARVN",
+    "direction": "SHORT",
+    "trigger_price": 7.51,
+    "change_1min_pct": 0.73,
+    "vol_ratio": 1.78,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARVN stürzt um -0.73% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-08 20:16:08",
     "time_str": "20:16:08",
     "data_age_min": 0.2,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.26,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 TEM explodiert um +0.58% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 19:25:53",
-    "time_str": "19:25:53",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "DNA",
-    "direction": "LONG",
-    "trigger_price": 7.34,
-    "change_1min_pct": 0.82,
-    "vol_ratio": 0.61,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 DNA explodiert um +0.82% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 19:25:53",
-    "time_str": "19:25:53",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "BEAM",
-    "direction": "LONG",
-    "trigger_price": 27.36,
-    "change_1min_pct": 0.7,
-    "vol_ratio": 2.32,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BEAM explodiert um +0.70% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 19:21:03",
-    "time_str": "19:21:03",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "RDDT",
-    "direction": "SHORT",
-    "trigger_price": 94.72,
-    "change_1min_pct": 0.69,
-    "vol_ratio": 0.67,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RDDT stürzt um -0.69% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
