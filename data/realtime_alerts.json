@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08 09:31:08",
+    "time_str": "09:31:08",
+    "data_age_min": 2.1,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.05,
+    "change_1min_pct": 2.12,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -2.12% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 09:31:07",
+    "time_str": "09:31:07",
+    "data_age_min": 3.1,
+    "window_span_min": 5.0,
+    "symbol": "KAS-USD",
+    "direction": "LONG",
+    "trigger_price": 0.03,
+    "change_1min_pct": 1.1,
+    "vol_ratio": 2.72,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 KAS-USD explodiert um +1.10% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-08 09:11:08",
     "time_str": "09:11:08",
     "data_age_min": 1.1,
@@ -622,31 +648,5 @@
     "vol_ratio": 3.75,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 TEM explodiert um +0.78% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 22:05:57",
-    "time_str": "22:05:57",
-    "data_age_min": 0.1,
-    "window_span_min": 5.8,
-    "symbol": "MRNA",
-    "direction": "LONG",
-    "trigger_price": 259.37,
-    "change_1min_pct": 0.92,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MRNA explodiert um +0.92% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 22:05:56",
-    "time_str": "22:05:56",
-    "data_age_min": 1.6,
-    "window_span_min": 5.4,
-    "symbol": "ARKG",
-    "direction": "SHORT",
-    "trigger_price": 44.27,
-    "change_1min_pct": 0.8,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ARKG stürzt um -0.80% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
