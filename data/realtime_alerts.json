@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08 13:31:18",
+    "time_str": "13:31:18",
+    "data_age_min": 0.2,
+    "window_span_min": 5.1,
+    "symbol": "S",
+    "direction": "SHORT",
+    "trigger_price": 32.33,
+    "change_1min_pct": 0.6,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 S stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 13:31:18",
+    "time_str": "13:31:18",
+    "data_age_min": 1.2,
+    "window_span_min": 5.2,
+    "symbol": "COIN",
+    "direction": "SHORT",
+    "trigger_price": 99.1,
+    "change_1min_pct": 0.55,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 COIN stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-08 13:25:53",
     "time_str": "13:25:53",
     "data_age_min": 5.2,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 JOBY explodiert um +0.54% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 10:21:06",
-    "time_str": "10:21:06",
-    "data_age_min": 0.2,
-    "window_span_min": 4.9,
-    "symbol": "MSTR",
-    "direction": "LONG",
-    "trigger_price": 65.64,
-    "change_1min_pct": 0.54,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MSTR explodiert um +0.54% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 10:15:58",
-    "time_str": "10:15:58",
-    "data_age_min": 0.7,
-    "window_span_min": 3.3,
-    "symbol": "S",
-    "direction": "SHORT",
-    "trigger_price": 32.67,
-    "change_1min_pct": 0.55,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 S stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
