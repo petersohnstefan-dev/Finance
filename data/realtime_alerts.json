@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08 12:25:56",
+    "time_str": "12:25:56",
+    "data_age_min": 4.6,
+    "window_span_min": 6.3,
+    "symbol": "STEM",
+    "direction": "SHORT",
+    "trigger_price": 1.31,
+    "change_1min_pct": 3.68,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STEM stürzt um -3.68% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 12:25:56",
+    "time_str": "12:25:56",
+    "data_age_min": 4.8,
+    "window_span_min": 4.2,
+    "symbol": "PL",
+    "direction": "LONG",
+    "trigger_price": 11.01,
+    "change_1min_pct": 0.55,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PL explodiert um +0.55% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-08 12:20:54",
     "time_str": "12:20:54",
     "data_age_min": 2.4,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 STRK-USD explodiert um +2.09% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 07:31:08",
-    "time_str": "07:31:08",
-    "data_age_min": 1.2,
-    "window_span_min": 5.0,
-    "symbol": "PENDLE-USD",
-    "direction": "LONG",
-    "trigger_price": 0.94,
-    "change_1min_pct": 1.58,
-    "vol_ratio": 2.45,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PENDLE-USD explodiert um +1.58% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 07:15:52",
-    "time_str": "07:15:52",
-    "data_age_min": 1.9,
-    "window_span_min": 4.0,
-    "symbol": "STRK-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.06,
-    "change_1min_pct": 2.36,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD stürzt um -2.36% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
