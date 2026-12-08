@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-08 09:01:07",
+    "time_str": "09:01:07",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.06,
+    "change_1min_pct": 1.15,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -1.15% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-08 08:25:51",
     "time_str": "08:25:51",
     "data_age_min": 1.9,
@@ -635,18 +648,5 @@
     "vol_ratio": 5.12,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 BKSY explodiert um +0.94% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 22:01:26",
-    "time_str": "22:01:26",
-    "data_age_min": 2.5,
-    "window_span_min": 5.0,
-    "symbol": "COIN",
-    "direction": "LONG",
-    "trigger_price": 98.51,
-    "change_1min_pct": 0.6,
-    "vol_ratio": 2.78,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 COIN explodiert um +0.60% in 5 Min.! Momentum aktiv."
   }
 ]
