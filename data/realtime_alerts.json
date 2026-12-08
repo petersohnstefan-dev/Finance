@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08 19:16:03",
+    "time_str": "19:16:03",
+    "data_age_min": 3.1,
+    "window_span_min": 4.0,
+    "symbol": "HUBS",
+    "direction": "LONG",
+    "trigger_price": 187.6,
+    "change_1min_pct": 0.72,
+    "vol_ratio": 0.85,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HUBS explodiert um +0.72% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 19:16:03",
+    "time_str": "19:16:03",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "SMCI",
+    "direction": "SHORT",
+    "trigger_price": 22.08,
+    "change_1min_pct": 0.61,
+    "vol_ratio": 0.94,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SMCI stürzt um -0.61% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-08 19:11:10",
     "time_str": "19:11:10",
     "data_age_min": 0.2,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.45,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 AFRM explodiert um +0.50% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 18:41:06",
-    "time_str": "18:41:06",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "RKLB",
-    "direction": "LONG",
-    "trigger_price": 56.72,
-    "change_1min_pct": 0.5,
-    "vol_ratio": 1.76,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RKLB explodiert um +0.50% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 18:41:06",
-    "time_str": "18:41:06",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "DNA",
-    "direction": "LONG",
-    "trigger_price": 7.26,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 0.41,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 DNA explodiert um +0.55% in 5 Min.! Momentum aktiv."
   }
 ]
