@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08 22:21:00",
+    "time_str": "22:21:00",
+    "data_age_min": 0.7,
+    "window_span_min": 5.3,
+    "symbol": "NET",
+    "direction": "SHORT",
+    "trigger_price": 374.02,
+    "change_1min_pct": 0.79,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NET stürzt um -0.79% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 22:20:59",
+    "time_str": "22:20:59",
+    "data_age_min": 0.2,
+    "window_span_min": 4.8,
+    "symbol": "RKLB",
+    "direction": "LONG",
+    "trigger_price": 57.6,
+    "change_1min_pct": 0.7,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RKLB explodiert um +0.70% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-08 22:16:11",
     "time_str": "22:16:11",
     "data_age_min": 2.4,
@@ -622,31 +648,5 @@
     "vol_ratio": 2.51,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 QUBT explodiert um +0.50% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 21:46:00",
-    "time_str": "21:46:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "QBTS",
-    "direction": "LONG",
-    "trigger_price": 9.77,
-    "change_1min_pct": 0.51,
-    "vol_ratio": 0.77,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QBTS explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 21:45:59",
-    "time_str": "21:45:59",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "GTLB",
-    "direction": "LONG",
-    "trigger_price": 57.78,
-    "change_1min_pct": 0.64,
-    "vol_ratio": 1.37,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 GTLB explodiert um +0.64% in 5 Min.! Momentum aktiv."
   }
 ]
