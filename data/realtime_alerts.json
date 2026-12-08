@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08 15:16:10",
+    "time_str": "15:16:10",
+    "data_age_min": 1.8,
+    "window_span_min": 3.4,
+    "symbol": "TOST",
+    "direction": "SHORT",
+    "trigger_price": 34.92,
+    "change_1min_pct": 0.92,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 TOST stürzt um -0.92% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 15:16:07",
+    "time_str": "15:16:07",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "AAVE-USD",
+    "direction": "SHORT",
+    "trigger_price": 92.68,
+    "change_1min_pct": 1.12,
+    "vol_ratio": 1.04,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 AAVE-USD stürzt um -1.12% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-08 15:10:57",
     "time_str": "15:10:57",
     "data_age_min": 0.1,
@@ -622,31 +648,5 @@
     "vol_ratio": 7.61,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 VWS.CO stürzt um -0.65% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 13:55:48",
-    "time_str": "13:55:48",
-    "data_age_min": 13.8,
-    "window_span_min": 3.0,
-    "symbol": "RDDT",
-    "direction": "LONG",
-    "trigger_price": 98.54,
-    "change_1min_pct": 0.51,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RDDT explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 13:55:48",
-    "time_str": "13:55:48",
-    "data_age_min": 0.4,
-    "window_span_min": 6.4,
-    "symbol": "ACHR",
-    "direction": "SHORT",
-    "trigger_price": 3.21,
-    "change_1min_pct": 0.59,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ACHR stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
