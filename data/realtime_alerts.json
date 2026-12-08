@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08 11:21:08",
+    "time_str": "11:21:08",
+    "data_age_min": 0.2,
+    "window_span_min": 6.9,
+    "symbol": "QS",
+    "direction": "SHORT",
+    "trigger_price": 3.03,
+    "change_1min_pct": 0.54,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QS stürzt um -0.54% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-08 11:21:06",
+    "time_str": "11:21:06",
+    "data_age_min": 2.1,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.05,
+    "change_1min_pct": 1.15,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD explodiert um +1.15% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-08 11:16:04",
     "time_str": "11:16:04",
     "data_age_min": 6.0,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 RXRX stürzt um -0.64% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 22:26:00",
-    "time_str": "22:26:00",
-    "data_age_min": 1.9,
-    "window_span_min": 2.1,
-    "symbol": "V",
-    "direction": "LONG",
-    "trigger_price": 433.06,
-    "change_1min_pct": 0.59,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 V explodiert um +0.59% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-07 22:25:56",
-    "time_str": "22:25:56",
-    "data_age_min": 3.5,
-    "window_span_min": 3.5,
-    "symbol": "LUNR",
-    "direction": "LONG",
-    "trigger_price": 9.94,
-    "change_1min_pct": 0.61,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 LUNR explodiert um +0.61% in 5 Min.! Momentum aktiv."
   }
 ]
