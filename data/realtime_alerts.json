@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-09 18:46:01",
+    "time_str": "18:46:01",
+    "data_age_min": 2.0,
+    "window_span_min": 5.0,
+    "symbol": "STEM",
+    "direction": "LONG",
+    "trigger_price": 0.92,
+    "change_1min_pct": 1.77,
+    "vol_ratio": 0.11,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STEM explodiert um +1.77% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 18:45:59",
+    "time_str": "18:45:59",
+    "data_age_min": 1.0,
+    "window_span_min": 4.0,
+    "symbol": "DNA",
+    "direction": "SHORT",
+    "trigger_price": 7.24,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 2.01,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DNA stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 18:45:57",
+    "time_str": "18:45:57",
+    "data_age_min": 2.0,
+    "window_span_min": 9.0,
+    "symbol": "BRRR",
+    "direction": "LONG",
+    "trigger_price": 14.32,
+    "change_1min_pct": 0.74,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BRRR explodiert um +0.74% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-09 18:40:58",
     "time_str": "18:40:58",
     "data_age_min": 1.0,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.76,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MSTR stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 17:55:52",
-    "time_str": "17:55:52",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "PACB",
-    "direction": "SHORT",
-    "trigger_price": 1.62,
-    "change_1min_pct": 0.79,
-    "vol_ratio": 1.79,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PACB stürzt um -0.79% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 17:51:08",
-    "time_str": "17:51:08",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "FSLR",
-    "direction": "SHORT",
-    "trigger_price": 145.2,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 1.19,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FSLR stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 17:51:08",
-    "time_str": "17:51:08",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "RUN",
-    "direction": "SHORT",
-    "trigger_price": 7.05,
-    "change_1min_pct": 0.56,
-    "vol_ratio": 0.99,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RUN stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
