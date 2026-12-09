@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-09 13:07:19",
+    "time_str": "13:07:19",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "QUBT",
+    "direction": "SHORT",
+    "trigger_price": 5.31,
+    "change_1min_pct": 1.05,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QUBT stürzt um -1.05% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 13:07:18",
+    "time_str": "13:07:18",
+    "data_age_min": 2.3,
+    "window_span_min": 5.0,
+    "symbol": "CRWD",
+    "direction": "SHORT",
+    "trigger_price": 249.51,
+    "change_1min_pct": 0.51,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CRWD stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-09 13:01:25",
     "time_str": "13:01:25",
     "data_age_min": 0.5,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.72,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 FET-USD explodiert um +1.21% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 08:10:57",
-    "time_str": "08:10:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "PENDLE-USD",
-    "direction": "LONG",
-    "trigger_price": 0.95,
-    "change_1min_pct": 1.04,
-    "vol_ratio": 0.51,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PENDLE-USD explodiert um +1.04% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 08:10:56",
-    "time_str": "08:10:56",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "WLD-USD",
-    "direction": "LONG",
-    "trigger_price": 0.2,
-    "change_1min_pct": 1.2,
-    "vol_ratio": 0.11,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 WLD-USD explodiert um +1.20% in 5 Min.! Momentum aktiv."
   }
 ]
