@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-09 09:35:55",
+    "time_str": "09:35:55",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "INJ-USD",
+    "direction": "LONG",
+    "trigger_price": 5.16,
+    "change_1min_pct": 1.02,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INJ-USD explodiert um +1.02% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-09 09:31:06",
     "time_str": "09:31:06",
     "data_age_min": 2.1,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 LIN explodiert um +0.87% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 22:11:09",
-    "time_str": "22:11:09",
-    "data_age_min": 13.2,
-    "window_span_min": 5.0,
-    "symbol": "STEM",
-    "direction": "SHORT",
-    "trigger_price": 0.84,
-    "change_1min_pct": 1.24,
-    "vol_ratio": 0.03,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STEM stürzt um -1.24% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
