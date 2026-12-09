@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-09 12:31:14",
+    "time_str": "12:31:14",
+    "data_age_min": 2.0,
+    "window_span_min": 2.2,
+    "symbol": "RGTI",
+    "direction": "LONG",
+    "trigger_price": 10.74,
+    "change_1min_pct": 0.66,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RGTI explodiert um +0.66% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 12:31:13",
+    "time_str": "12:31:13",
+    "data_age_min": 1.0,
+    "window_span_min": 6.2,
+    "symbol": "NET",
+    "direction": "SHORT",
+    "trigger_price": 361.15,
+    "change_1min_pct": 0.58,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NET stürzt um -0.58% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-09 12:25:57",
     "time_str": "12:25:57",
     "data_age_min": 11.0,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 FLOKI-USD explodiert um +1.56% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 08:10:56",
-    "time_str": "08:10:56",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "ONDO-USD",
-    "direction": "LONG",
-    "trigger_price": 0.23,
-    "change_1min_pct": 1.13,
-    "vol_ratio": 2.71,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ONDO-USD explodiert um +1.13% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 08:10:56",
-    "time_str": "08:10:56",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "SEI-USD",
-    "direction": "LONG",
-    "trigger_price": 0.03,
-    "change_1min_pct": 1.01,
-    "vol_ratio": 6.11,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SEI-USD explodiert um +1.01% in 5 Min.! Momentum aktiv."
   }
 ]
