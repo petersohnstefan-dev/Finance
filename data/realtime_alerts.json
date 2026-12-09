@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-09 17:35:56",
+    "time_str": "17:35:56",
+    "data_age_min": 2.0,
+    "window_span_min": 5.0,
+    "symbol": "STEM",
+    "direction": "SHORT",
+    "trigger_price": 0.93,
+    "change_1min_pct": 1.08,
+    "vol_ratio": 0.8,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STEM stürzt um -1.08% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 17:35:56",
+    "time_str": "17:35:56",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "QUBT",
+    "direction": "LONG",
+    "trigger_price": 5.68,
+    "change_1min_pct": 0.62,
+    "vol_ratio": 10.0,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QUBT explodiert um +0.62% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 17:35:54",
+    "time_str": "17:35:54",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "MRNA",
+    "direction": "SHORT",
+    "trigger_price": 257.73,
+    "change_1min_pct": 0.9,
+    "vol_ratio": 0.53,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MRNA stürzt um -0.90% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-09 17:31:16",
     "time_str": "17:31:16",
     "data_age_min": 0.3,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.08,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 COIN stürzt um -0.95% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 16:45:56",
-    "time_str": "16:45:56",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "SNOW",
-    "direction": "LONG",
-    "trigger_price": 296.28,
-    "change_1min_pct": 0.65,
-    "vol_ratio": 1.03,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SNOW explodiert um +0.65% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 16:45:55",
-    "time_str": "16:45:55",
-    "data_age_min": 10.9,
-    "window_span_min": 5.0,
-    "symbol": "NG=F",
-    "direction": "SHORT",
-    "trigger_price": 3.6,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 1.66,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NG=F stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 16:45:54",
-    "time_str": "16:45:54",
-    "data_age_min": 2.9,
-    "window_span_min": 5.0,
-    "symbol": "STRK-USD",
-    "direction": "LONG",
-    "trigger_price": 0.04,
-    "change_1min_pct": 1.1,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD explodiert um +1.10% in 5 Min.! Momentum aktiv."
   }
 ]
