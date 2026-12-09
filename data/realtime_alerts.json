@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-09 13:11:02",
+    "time_str": "13:11:02",
+    "data_age_min": 0.7,
+    "window_span_min": 3.4,
+    "symbol": "ENPH",
+    "direction": "SHORT",
+    "trigger_price": 20.43,
+    "change_1min_pct": 0.54,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENPH stürzt um -0.54% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-09 13:07:19",
     "time_str": "13:07:19",
     "data_age_min": 0.4,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 FET-USD stürzt um -1.08% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 08:20:52",
-    "time_str": "08:20:52",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "FET-USD",
-    "direction": "LONG",
-    "trigger_price": 0.08,
-    "change_1min_pct": 1.21,
-    "vol_ratio": 0.72,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FET-USD explodiert um +1.21% in 5 Min.! Momentum aktiv."
   }
 ]
