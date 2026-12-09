@@ -1,5 +1,59 @@
 [
  {
+  "timestamp": "2026-12-09 05:56:33",
+  "component": "ai_journal",
+  "kind": "run_skipped",
+  "severity": "info",
+  "message": "short_term/daily: Retrospektive fuer short_term (daily) wurde heute bereits erstellt. Mit --force erzwingen.",
+  "context": {
+   "depot": "short_term",
+   "mode": "daily",
+   "fehler": "RuntimeError"
+  },
+  "count": 1,
+  "last_seen": "2026-12-09 05:56:33"
+ },
+ {
+  "timestamp": "2026-12-09 05:56:33",
+  "component": "ai_journal",
+  "kind": "duplicate_run_skipped",
+  "severity": "info",
+  "message": "short_term/daily: Retrospektive fuer heute lag bereits vor - zweiter Lauf uebersprungen",
+  "context": {
+   "depot": "short_term",
+   "mode": "daily"
+  },
+  "count": 1,
+  "last_seen": "2026-12-09 05:56:33"
+ },
+ {
+  "timestamp": "2026-12-09 05:56:33",
+  "component": "ai_journal",
+  "kind": "run_skipped",
+  "severity": "info",
+  "message": "day_trading/daily: Retrospektive fuer day_trading (daily) wurde heute bereits erstellt. Mit --force erzwingen.",
+  "context": {
+   "depot": "day_trading",
+   "mode": "daily",
+   "fehler": "RuntimeError"
+  },
+  "count": 1,
+  "last_seen": "2026-12-09 05:56:33"
+ },
+ {
+  "timestamp": "2026-12-09 05:56:33",
+  "component": "ai_journal",
+  "kind": "duplicate_run_skipped",
+  "severity": "info",
+  "message": "day_trading/daily: Retrospektive fuer heute lag bereits vor - zweiter Lauf uebersprungen",
+  "context": {
+   "depot": "day_trading",
+   "mode": "daily"
+  },
+  "count": 1,
+  "last_seen": "2026-12-09 05:56:33"
+ },
+ {
   "timestamp": "2026-12-03 21:41:11",
   "component": "ai_journal",
   "kind": "param_change_rejected",
