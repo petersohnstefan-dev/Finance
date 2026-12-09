@@ -6,7 +6,7 @@
       "name": "⚡ Kurzfristiges Trading-Depot (Tage–Wochen / Squeezes & Hebel)",
       "strategy": "Trendfolgendes Swing-Trading über Tage bis Wochen auf Ausbrüche und Smart-Money-Signale. Volatilitätsskalierter Stop (ATR-Vielfaches) und Chandelier-Trailing statt festem Kursziel – Verluste eng begrenzt, Gewinner dürfen laufen.",
       "initial_cash": 10000.0,
-      "cash": 7835.818200090478,
+      "cash": 7081.862599692923,
       "positions": {
         "VKTX": {
           "symbol": "VKTX",
@@ -35,6 +35,18 @@
           "derivative_type": "STOCK",
           "peak_price": 27.2344,
           "last_updated": "15:06:41"
+        },
+        "INTC": {
+          "symbol": "INTC",
+          "name": "INTC",
+          "shares": 13.4621,
+          "buy_price": 55.9316,
+          "current_price": 55.82,
+          "buy_date": "2026-12-09 15:31",
+          "stop_loss": 49.122,
+          "take_profit": null,
+          "reason": "⚡ Echtzeit-Spike (+2.1%, Alpha 61/100) | keine Optionsdaten | News 61/100 | ⚖️ Tribunal (BUY): Das Depot-Mandat verlangt kurzfristiges Momentum und Ausbrüche. Die harten Ausschlusskriterien greifen nicht: Die Bilanz ist mit einem Altman-Z-Score von 3.14 und einem Piotroski-Score von 6/9 völlig unbedenklich und sogar über dem geforderten Mindestmaß, die Datenabdeckung liegt mit 70% über der 50%-Grenze, und es liegt eine klare Kombination aus Echtzeit-Spike (+2.1%), Alpha-Score (67.7) und positiven News (Sentiment 61) vor. Ausreichend Depot-Cash (7836) ist vorhanden.",
+          "derivative_type": "STOCK"
         }
       },
       "history": [
@@ -1016,6 +1028,17 @@
           "total": 473.34,
           "date": "2026-12-09 07:36",
           "reason": "🚨 Smart-Money Ausbruch (Alpha 62/100) | PCR: 0.44 | AST SpaceMobile can't get enough rockets, so it's building one | ⚖️ Tribunal (BUY): Das Kurzfrist-Trading-Mandat verlangt Momentum und Ausbrueche, wobei fundamentale Schieflagen der einzige absolute Ausschlussgrund sind. Die Datenabdeckung liegt mit 75% ueber der 50%-Grenze, es gibt keine harten Belege fuer eine unloesbare fundamentale Schieflage (trotz negativem ROE, der bei fruehphasigen Space-Tech-Werten wachstumsbedingt vorkommt), und es existieren starke positive Katalysatoren in Form eines Smart-Money-Ausbruchssignals, eines extrem bullischen Put-Call-Ratios von 0.44 sowie einer hohen Short-Quote von 23.83%, die Eindeckungsrallys beguenstigen. Die Gegenseite verweist zwar auf Intransparenz und Risiko, aber die harten Ausschlusskriterien fuer eine Ablehnung sind nicht erfuellt."
+        },
+        {
+          "type": "BUY",
+          "symbol": "INTC",
+          "name": "INTC",
+          "product_type": "STOCK",
+          "shares": 13.4621,
+          "price": 55.82,
+          "total": 752.96,
+          "date": "2026-12-09 15:31",
+          "reason": "⚡ Echtzeit-Spike (+2.1%, Alpha 61/100) | keine Optionsdaten | News 61/100 | ⚖️ Tribunal (BUY): Das Depot-Mandat verlangt kurzfristiges Momentum und Ausbrüche. Die harten Ausschlusskriterien greifen nicht: Die Bilanz ist mit einem Altman-Z-Score von 3.14 und einem Piotroski-Score von 6/9 völlig unbedenklich und sogar über dem geforderten Mindestmaß, die Datenabdeckung liegt mit 70% über der 50%-Grenze, und es liegt eine klare Kombination aus Echtzeit-Spike (+2.1%), Alpha-Score (67.7) und positiven News (Sentiment 61) vor. Ausreichend Depot-Cash (7836) ist vorhanden."
         }
       ]
     },
@@ -6879,7 +6902,7 @@
     "long_term_RUNE-USD": "2026-12-02T16:51:19.839403+01:00",
     "long_term_CT=F": "2026-12-04T16:21:19.091223+01:00",
     "short_term_HUBS": "2026-12-02T23:36:56.038750+01:00",
-    "long_term_HUBS": "2026-12-08T21:36:42.311112+01:00",
+    "long_term_HUBS": "2026-12-09T19:31:45.037041+01:00",
     "short_term_CHPT": "2026-12-04T21:31:48.793259+01:00",
     "short_term_REL.L": "2026-12-09T14:41:09.237689+01:00",
     "long_term_STRK-USD": "2026-12-09T11:21:25.901327+01:00"
