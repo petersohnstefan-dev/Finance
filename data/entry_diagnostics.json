@@ -1,31 +1,4 @@
 {
-  "2026-11-19": {
-    "short_term": {
-      "runs": 193,
-      "scored": 235,
-      "entries": 0,
-      "best_score": 64.6,
-      "above_threshold": 0,
-      "threshold": 65.0,
-      "blocks": {
-        "unter_min_alpha_score": 109,
-        "keine_kandidaten": 84
-      }
-    },
-    "day_trading": {
-      "runs": 193,
-      "scored": 943,
-      "entries": 1,
-      "best_score": 87,
-      "above_threshold": 1,
-      "threshold": 75.0,
-      "blocks": {
-        "ausserhalb_handelszeit": 37,
-        "unter_min_entry_score": 133,
-        "keine_kandidaten_nach_gates": 22
-      }
-    }
-  },
   "2026-11-20": {
     "short_term": {
       "runs": 194,
@@ -389,6 +362,30 @@
         "ausserhalb_handelszeit": 36,
         "keine_kandidaten_nach_gates": 17,
         "unter_min_entry_score": 139
+      }
+    }
+  },
+  "2026-12-09": {
+    "short_term": {
+      "runs": 1,
+      "scored": 2,
+      "entries": 0,
+      "best_score": 54.1,
+      "above_threshold": 0,
+      "threshold": 60.0,
+      "blocks": {
+        "unter_min_alpha_score": 1
+      }
+    },
+    "day_trading": {
+      "runs": 1,
+      "scored": 0,
+      "entries": 0,
+      "best_score": null,
+      "above_threshold": 0,
+      "threshold": 75.0,
+      "blocks": {
+        "ausserhalb_handelszeit": 1
       }
     }
   }
