@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-09 09:05:53",
+    "time_str": "09:05:53",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "ATCO-A.ST",
+    "direction": "SHORT",
+    "trigger_price": 190.65,
+    "change_1min_pct": 0.73,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ATCO-A.ST stürzt um -0.73% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 09:05:53",
+    "time_str": "09:05:53",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "MAERSK-B.CO",
+    "direction": "LONG",
+    "trigger_price": 21950.0,
+    "change_1min_pct": 0.92,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MAERSK-B.CO explodiert um +0.92% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-09 09:05:48",
+    "time_str": "09:05:48",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "FET-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.08,
+    "change_1min_pct": 1.08,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FET-USD stürzt um -1.08% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-09 08:20:52",
     "time_str": "08:20:52",
     "data_age_min": 0.9,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MDB stürzt um -0.94% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 22:11:08",
-    "time_str": "22:11:08",
-    "data_age_min": 4.7,
-    "window_span_min": 6.4,
-    "symbol": "ELF",
-    "direction": "SHORT",
-    "trigger_price": 120.7,
-    "change_1min_pct": 2.0,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ELF stürzt um -2.00% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 22:05:50",
-    "time_str": "22:05:50",
-    "data_age_min": 0.6,
-    "window_span_min": 4.3,
-    "symbol": "ZTS",
-    "direction": "LONG",
-    "trigger_price": 83.55,
-    "change_1min_pct": 1.17,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ZTS explodiert um +1.17% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-08 22:05:50",
-    "time_str": "22:05:50",
-    "data_age_min": 4.0,
-    "window_span_min": 4.8,
-    "symbol": "REGN",
-    "direction": "SHORT",
-    "trigger_price": 1046.9,
-    "change_1min_pct": 1.39,
-    "vol_ratio": 8.64,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 REGN stürzt um -1.39% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
