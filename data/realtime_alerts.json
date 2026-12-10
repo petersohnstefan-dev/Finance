@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-10 18:41:06",
+    "time_str": "18:41:06",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "SES",
+    "direction": "SHORT",
+    "trigger_price": 0.36,
+    "change_1min_pct": 0.75,
+    "vol_ratio": 0.61,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SES stürzt um -0.75% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-10 18:41:04",
+    "time_str": "18:41:04",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "DNA",
+    "direction": "SHORT",
+    "trigger_price": 6.84,
+    "change_1min_pct": 0.8,
+    "vol_ratio": 1.24,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DNA stürzt um -0.80% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-10 18:41:04",
+    "time_str": "18:41:04",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "VKTX",
+    "direction": "LONG",
+    "trigger_price": 36.7,
+    "change_1min_pct": 1.16,
+    "vol_ratio": 0.62,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 VKTX explodiert um +1.16% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-10 18:35:56",
     "time_str": "18:35:56",
     "data_age_min": 1.0,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.94,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MU explodiert um +0.77% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 17:56:06",
-    "time_str": "17:56:06",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "QCOM",
-    "direction": "LONG",
-    "trigger_price": 155.41,
-    "change_1min_pct": 0.64,
-    "vol_ratio": 0.93,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QCOM explodiert um +0.64% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 17:56:06",
-    "time_str": "17:56:06",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "AMD",
-    "direction": "LONG",
-    "trigger_price": 420.18,
-    "change_1min_pct": 0.58,
-    "vol_ratio": 0.78,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 AMD explodiert um +0.58% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 17:56:06",
-    "time_str": "17:56:06",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "AVGO",
-    "direction": "LONG",
-    "trigger_price": 328.92,
-    "change_1min_pct": 0.54,
-    "vol_ratio": 0.64,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 AVGO explodiert um +0.54% in 5 Min.! Momentum aktiv."
   }
 ]
