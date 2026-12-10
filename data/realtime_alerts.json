@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-10 14:21:06",
+    "time_str": "14:21:06",
+    "data_age_min": 1.4,
+    "window_span_min": 9.8,
+    "symbol": "BLNK",
+    "direction": "LONG",
+    "trigger_price": 0.21,
+    "change_1min_pct": 2.0,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BLNK explodiert um +2.00% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-10 14:21:06",
+    "time_str": "14:21:06",
+    "data_age_min": 1.5,
+    "window_span_min": 4.6,
+    "symbol": "SES",
+    "direction": "SHORT",
+    "trigger_price": 0.39,
+    "change_1min_pct": 0.64,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SES stürzt um -0.64% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-10 14:16:05",
     "time_str": "14:16:05",
     "data_age_min": 1.9,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 AMAT stürzt um -0.65% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 12:31:13",
-    "time_str": "12:31:13",
-    "data_age_min": 4.0,
-    "window_span_min": 4.3,
-    "symbol": "LUNR",
-    "direction": "SHORT",
-    "trigger_price": 10.17,
-    "change_1min_pct": 0.78,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 LUNR stürzt um -0.78% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 12:31:12",
-    "time_str": "12:31:12",
-    "data_age_min": 4.0,
-    "window_span_min": 5.2,
-    "symbol": "SOFI",
-    "direction": "SHORT",
-    "trigger_price": 13.43,
-    "change_1min_pct": 0.52,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SOFI stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
