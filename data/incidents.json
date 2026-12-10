@@ -1,5 +1,23 @@
 [
  {
+  "timestamp": "2026-12-10 15:21:59",
+  "component": "tribunal",
+  "kind": "model_unavailable",
+  "severity": "error",
+  "message": "Kein Gemini-Modell lieferte eine Antwort: Timeout of 600.0s exceeded, last exception: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "context": {
+   "versucht": [
+    "models/gemini-flash-lite-latest",
+    "models/gemini-2.5-flash-lite",
+    "models/gemini-3.1-flash-lite-preview"
+   ],
+   "folge": "Kauf wird abgelehnt (fail-closed)",
+   "hinweis": null
+  },
+  "count": 1,
+  "last_seen": "2026-12-10 15:21:59"
+ },
+ {
   "timestamp": "2026-12-09 05:56:33",
   "component": "ai_journal",
   "kind": "run_skipped",
