@@ -711,43 +711,10 @@
   }
  },
  "INTU": {
-  "fetched_ts": 1795098711.1385503,
+  "fetched_ts": 1796893308.2952316,
   "scores": {
-   "available": true,
-   "piotroski": 8,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": false,
-    "Liquiditätsgrad gestiegen": true,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": true,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": 4.9,
-   "altman_detail": {
-    "X1": 0.14,
-    "X2": 0.518,
-    "X3": 0.171,
-    "X4": 4.763,
-    "X5": 0.583
-   },
-   "altman_not_applicable": false,
-   "sector": "Technology",
-   "beneish_m": -2.91,
-   "beneish_detail": {
-    "DSRI": 1.035,
-    "GMI": 0.992,
-    "AQI": 0.886,
-    "SGI": 1.139,
-    "DEPI": 1.025,
-    "SGAI": 0.947,
-    "LVGI": 1.019,
-    "TATA": -0.116
-   },
-   "computed_at": "2026-11-19"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "AMAT": {
@@ -2583,43 +2550,10 @@
   }
  },
  "QCOM": {
-  "fetched_ts": 1795108006.1072304,
+  "fetched_ts": 1796893309.676819,
   "scores": {
-   "available": true,
-   "piotroski": 5,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": false,
-    "Verschuldung gesunken": true,
-    "Liquiditätsgrad gestiegen": false,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": false,
-    "Kapitalumschlag gestiegen": false
-   },
-   "altman_z": 5.5,
-   "altman_detail": {
-    "X1": 0.169,
-    "X2": 0.452,
-    "X3": 0.166,
-    "X4": 5.682,
-    "X5": 0.709
-   },
-   "altman_not_applicable": false,
-   "sector": "Technology",
-   "beneish_m": -2.04,
-   "beneish_detail": {
-    "DSRI": 0.961,
-    "GMI": 1.044,
-    "AQI": 1.609,
-    "SGI": 0.974,
-    "DEPI": 1.208,
-    "SGAI": 1.222,
-    "LVGI": 0.846,
-    "TATA": 0.041
-   },
-   "computed_at": "2026-11-19"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "ORCL": {
@@ -2981,7 +2915,7 @@
   }
  },
  "GS": {
-  "fetched_ts": 1791898597.8082979,
+  "fetched_ts": 1796893310.7794983,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
