@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-10 19:55:57",
+    "time_str": "19:55:57",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "VKTX",
+    "direction": "SHORT",
+    "trigger_price": 38.79,
+    "change_1min_pct": 1.31,
+    "vol_ratio": 0.38,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 VKTX stürzt um -1.31% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-10 19:55:56",
+    "time_str": "19:55:56",
+    "data_age_min": 11.0,
+    "window_span_min": 5.0,
+    "symbol": "NG=F",
+    "direction": "LONG",
+    "trigger_price": 4.0,
+    "change_1min_pct": 0.5,
+    "vol_ratio": 0.96,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NG=F explodiert um +0.50% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-10 19:50:55",
     "time_str": "19:50:55",
     "data_age_min": 0.9,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.55,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ARRY stürzt um -0.84% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 18:55:56",
-    "time_str": "18:55:56",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "OKTA",
-    "direction": "SHORT",
-    "trigger_price": 199.0,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 1.42,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 OKTA stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 18:51:00",
-    "time_str": "18:51:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "SEDG",
-    "direction": "SHORT",
-    "trigger_price": 19.12,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 0.27,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SEDG stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
