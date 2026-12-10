@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-10 12:01:25",
+    "time_str": "12:01:25",
+    "data_age_min": 0.1,
+    "window_span_min": 5.3,
+    "symbol": "AVGO",
+    "direction": "LONG",
+    "trigger_price": 323.12,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 AVGO explodiert um +0.52% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-10 12:01:25",
+    "time_str": "12:01:25",
+    "data_age_min": 0.1,
+    "window_span_min": 5.3,
+    "symbol": "NVDA",
+    "direction": "LONG",
+    "trigger_price": 133.86,
+    "change_1min_pct": 0.67,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NVDA explodiert um +0.67% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-10 12:01:18",
+    "time_str": "12:01:18",
+    "data_age_min": 2.3,
+    "window_span_min": 4.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.04,
+    "change_1min_pct": 1.19,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -1.19% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-10 11:50:58",
     "time_str": "11:50:58",
     "data_age_min": 4.1,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 AMAT explodiert um +1.74% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 22:46:02",
-    "time_str": "22:46:02",
-    "data_age_min": 0.9,
-    "window_span_min": 5.2,
-    "symbol": "CSCO",
-    "direction": "LONG",
-    "trigger_price": 120.99,
-    "change_1min_pct": 1.06,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CSCO explodiert um +1.06% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 22:46:01",
-    "time_str": "22:46:01",
-    "data_age_min": 0.8,
-    "window_span_min": 5.2,
-    "symbol": "BAC",
-    "direction": "LONG",
-    "trigger_price": 46.67,
-    "change_1min_pct": 0.55,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BAC explodiert um +0.55% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-09 22:46:01",
-    "time_str": "22:46:01",
-    "data_age_min": 0.9,
-    "window_span_min": 5.1,
-    "symbol": "QCOM",
-    "direction": "LONG",
-    "trigger_price": 160.87,
-    "change_1min_pct": 1.55,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QCOM explodiert um +1.55% in 5 Min.! Momentum aktiv."
   }
 ]
