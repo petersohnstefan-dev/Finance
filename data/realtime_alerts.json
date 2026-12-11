@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-11 13:31:06",
+    "time_str": "13:31:06",
+    "data_age_min": 3.4,
+    "window_span_min": 7.7,
+    "symbol": "ENVX",
+    "direction": "SHORT",
+    "trigger_price": 1.08,
+    "change_1min_pct": 1.32,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENVX stürzt um -1.32% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-11 13:31:05",
+    "time_str": "13:31:05",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "SMCI",
+    "direction": "SHORT",
+    "trigger_price": 22.5,
+    "change_1min_pct": 0.59,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SMCI stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-11 13:25:57",
     "time_str": "13:25:57",
     "data_age_min": 0.5,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SES explodiert um +1.44% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 11:55:44",
-    "time_str": "11:55:44",
-    "data_age_min": 0.9,
-    "window_span_min": 5.8,
-    "symbol": "VKTX",
-    "direction": "LONG",
-    "trigger_price": 39.55,
-    "change_1min_pct": 0.56,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 VKTX explodiert um +0.56% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 11:46:04",
-    "time_str": "11:46:04",
-    "data_age_min": 4.0,
-    "window_span_min": 9.1,
-    "symbol": "CRM",
-    "direction": "SHORT",
-    "trigger_price": 168.5,
-    "change_1min_pct": 0.57,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CRM stürzt um -0.57% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
