@@ -1142,43 +1142,10 @@
   }
  },
  "META": {
-  "fetched_ts": 1796303191.1779766,
+  "fetched_ts": 1796999506.8092465,
   "scores": {
-   "available": true,
-   "piotroski": 5,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": false,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": false,
-    "Liquiditätsgrad gestiegen": false,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": true,
-    "Kapitalumschlag gestiegen": false
-   },
-   "altman_z": 8.68,
-   "altman_detail": {
-    "X1": 0.183,
-    "X2": 0.331,
-    "X3": 0.238,
-    "X4": 11.104,
-    "X5": 0.549
-   },
-   "altman_not_applicable": false,
-   "sector": "Communication Services",
-   "beneish_m": -3.18,
-   "beneish_detail": {
-    "DSRI": 0.952,
-    "GMI": 0.996,
-    "AQI": 0.739,
-    "SGI": 1.222,
-    "DEPI": 1.182,
-    "SGAI": 0.937,
-    "LVGI": 1.215,
-    "TATA": -0.151
-   },
-   "computed_at": "2026-12-03"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "URTH": {
@@ -1491,7 +1458,7 @@
   }
  },
  "PATH": {
-  "fetched_ts": 1796223097.7147803,
+  "fetched_ts": 1796999508.741699,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
