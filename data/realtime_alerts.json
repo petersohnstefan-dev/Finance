@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-11 22:41:13",
+    "time_str": "22:41:13",
+    "data_age_min": 12.7,
+    "window_span_min": 2.5,
+    "symbol": "GS",
+    "direction": "SHORT",
+    "trigger_price": 793.43,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 GS stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-11 22:41:07",
+    "time_str": "22:41:07",
+    "data_age_min": 0.3,
+    "window_span_min": 6.8,
+    "symbol": "ACHR",
+    "direction": "LONG",
+    "trigger_price": 3.17,
+    "change_1min_pct": 0.69,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ACHR explodiert um +0.69% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-11 22:35:37",
     "time_str": "22:35:37",
     "data_age_min": 0.6,
@@ -622,31 +648,5 @@
     "vol_ratio": 2.28,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 RDDT stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 21:55:50",
-    "time_str": "21:55:50",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "APP",
-    "direction": "LONG",
-    "trigger_price": 448.46,
-    "change_1min_pct": 0.94,
-    "vol_ratio": 1.28,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 APP explodiert um +0.94% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 21:55:50",
-    "time_str": "21:55:50",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "SMCI",
-    "direction": "SHORT",
-    "trigger_price": 21.64,
-    "change_1min_pct": 0.69,
-    "vol_ratio": 1.73,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SMCI stürzt um -0.69% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
