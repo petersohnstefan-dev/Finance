@@ -589,43 +589,10 @@
   }
  },
  "SES": {
-  "fetched_ts": 1796397397.713702,
+  "fetched_ts": 1797018680.3624628,
   "scores": {
-   "available": true,
-   "piotroski": 5,
-   "piotroski_detail": {
-    "ROA positiv": false,
-    "Operativer Cashflow positiv": false,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": true,
-    "Liquiditätsgrad gestiegen": false,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": false,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": -0.01,
-   "altman_detail": {
-    "X1": 0.705,
-    "X2": -1.364,
-    "X3": -0.303,
-    "X4": 3.287,
-    "X5": 0.077
-   },
-   "altman_not_applicable": false,
-   "sector": "Consumer Cyclical",
-   "beneish_m": 5.41,
-   "beneish_detail": {
-    "DSRI": 0.489,
-    "GMI": 1.173,
-    "AQI": 1.409,
-    "SGI": 10.294,
-    "DEPI": 0.67,
-    "SGAI": 0.068,
-    "LVGI": 1.177,
-    "TATA": -0.054
-   },
-   "computed_at": "2026-12-04"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "SEDG": {
@@ -3163,7 +3130,7 @@
   }
  },
  "XLP": {
-  "fetched_ts": 1795542097.6719093,
+  "fetched_ts": 1797018681.8779964,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
