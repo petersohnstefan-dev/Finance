@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-11 10:16:09",
+    "time_str": "10:16:09",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "MU",
+    "direction": "LONG",
+    "trigger_price": 704.91,
+    "change_1min_pct": 0.68,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MU explodiert um +0.68% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-11 10:11:00",
     "time_str": "10:11:00",
     "data_age_min": 2.0,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 RXRX explodiert um +1.09% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 22:06:09",
-    "time_str": "22:06:09",
-    "data_age_min": 4.0,
-    "window_span_min": 5.2,
-    "symbol": "VZ",
-    "direction": "SHORT",
-    "trigger_price": 47.78,
-    "change_1min_pct": 0.56,
-    "vol_ratio": 3.14,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 VZ stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
