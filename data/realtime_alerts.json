@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-11 11:15:54",
+    "time_str": "11:15:54",
+    "data_age_min": 0.1,
+    "window_span_min": 4.8,
+    "symbol": "INTC",
+    "direction": "LONG",
+    "trigger_price": 53.73,
+    "change_1min_pct": 0.51,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INTC explodiert um +0.51% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-11 11:15:50",
+    "time_str": "11:15:50",
+    "data_age_min": 1.1,
+    "window_span_min": 6.7,
+    "symbol": "ARM",
+    "direction": "LONG",
+    "trigger_price": 152.8,
+    "change_1min_pct": 0.6,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARM explodiert um +0.60% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-11 11:11:00",
     "time_str": "11:11:00",
     "data_age_min": 2.5,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ABBV explodiert um +0.60% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 22:45:58",
-    "time_str": "22:45:58",
-    "data_age_min": 0.1,
-    "window_span_min": 5.8,
-    "symbol": "SYM",
-    "direction": "LONG",
-    "trigger_price": 32.3,
-    "change_1min_pct": 1.03,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SYM explodiert um +1.03% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-10 22:41:03",
-    "time_str": "22:41:03",
-    "data_age_min": 0.7,
-    "window_span_min": 5.4,
-    "symbol": "BLNK",
-    "direction": "SHORT",
-    "trigger_price": 0.2,
-    "change_1min_pct": 1.67,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BLNK stürzt um -1.67% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
