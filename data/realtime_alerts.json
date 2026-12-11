@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-11 20:01:30",
+    "time_str": "20:01:30",
+    "data_age_min": 0.5,
+    "window_span_min": 5.0,
+    "symbol": "BKSY",
+    "direction": "LONG",
+    "trigger_price": 15.9,
+    "change_1min_pct": 0.76,
+    "vol_ratio": 0.72,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BKSY explodiert um +0.76% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-11 20:01:29",
+    "time_str": "20:01:29",
+    "data_age_min": 0.5,
+    "window_span_min": 5.0,
+    "symbol": "SRPT",
+    "direction": "SHORT",
+    "trigger_price": 14.17,
+    "change_1min_pct": 0.63,
+    "vol_ratio": 1.77,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SRPT stürzt um -0.63% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-11 19:55:59",
     "time_str": "19:55:59",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.72,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 CELH stürzt um -0.86% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 18:41:00",
-    "time_str": "18:41:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "VKTX",
-    "direction": "SHORT",
-    "trigger_price": 40.04,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 1.4,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 VKTX stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 18:35:53",
-    "time_str": "18:35:53",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "SEDG",
-    "direction": "SHORT",
-    "trigger_price": 19.29,
-    "change_1min_pct": 0.67,
-    "vol_ratio": 2.49,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SEDG stürzt um -0.67% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
