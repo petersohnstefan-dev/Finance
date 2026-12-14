@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-14 19:41:06",
+    "time_str": "19:41:06",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "TSLA",
+    "direction": "LONG",
+    "trigger_price": 367.26,
+    "change_1min_pct": 0.53,
+    "vol_ratio": 1.91,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 TSLA explodiert um +0.53% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-14 19:41:00",
+    "time_str": "19:41:00",
+    "data_age_min": 2.0,
+    "window_span_min": 5.0,
+    "symbol": "ARVN",
+    "direction": "SHORT",
+    "trigger_price": 7.1,
+    "change_1min_pct": 0.7,
+    "vol_ratio": 0.18,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARVN stürzt um -0.70% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-14 19:41:00",
+    "time_str": "19:41:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "IONS",
+    "direction": "LONG",
+    "trigger_price": 27.89,
+    "change_1min_pct": 0.61,
+    "vol_ratio": 6.57,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IONS explodiert um +0.61% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-14 19:35:53",
     "time_str": "19:35:53",
     "data_age_min": 0.9,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.86,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 VKTX stürzt um -1.00% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 18:51:03",
-    "time_str": "18:51:03",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "BLNK",
-    "direction": "SHORT",
-    "trigger_price": 4.28,
-    "change_1min_pct": 1.72,
-    "vol_ratio": 4.44,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BLNK stürzt um -1.72% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 18:51:00",
-    "time_str": "18:51:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "PENDLE-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.93,
-    "change_1min_pct": 1.18,
-    "vol_ratio": 2.36,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PENDLE-USD stürzt um -1.18% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 18:46:03",
-    "time_str": "18:46:03",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "NVCR",
-    "direction": "LONG",
-    "trigger_price": 12.34,
-    "change_1min_pct": 0.53,
-    "vol_ratio": 0.9,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NVCR explodiert um +0.53% in 5 Min.! Momentum aktiv."
   }
 ]
