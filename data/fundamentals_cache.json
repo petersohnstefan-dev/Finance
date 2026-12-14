@@ -1327,10 +1327,43 @@
   }
  },
  "INCY": {
-  "fetched_ts": 1795536386.3484907,
+  "fetched_ts": 1797267719.5884745,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 7,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 10.68,
+   "altman_detail": {
+    "X1": 0.504,
+    "X2": 0.031,
+    "X3": 0.24,
+    "X4": 14.177,
+    "X5": 0.739
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.46,
+   "beneish_detail": {
+    "DSRI": 0.991,
+    "GMI": 0.999,
+    "AQI": 0.576,
+    "SGI": 1.212,
+    "DEPI": 0.922,
+    "SGAI": 0.929,
+    "LVGI": 0.722,
+    "TATA": -0.018
+   },
+   "computed_at": "2026-12-14"
   }
  },
  "PACB": {
@@ -3237,7 +3270,7 @@
   }
  },
  "ZS=F": {
-  "fetched_ts": 1796383277.1698604,
+  "fetched_ts": 1797267723.2667274,
   "scores": {
    "available": false,
    "reason": "Kein bilanzierendes Unternehmen (Krypto/Future)"
@@ -3272,10 +3305,43 @@
   }
  },
  "AIR.PA": {
-  "fetched_ts": 1794866191.10277,
+  "fetched_ts": 1797267720.8629696,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 8,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": false,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 1.91,
+   "altman_detail": {
+    "X1": 0.075,
+    "X2": 0.166,
+    "X3": 0.053,
+    "X4": 1.455,
+    "X5": 0.544
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.55,
+   "beneish_detail": {
+    "DSRI": 0.972,
+    "GMI": 1.032,
+    "AQI": 0.925,
+    "SGI": 1.061,
+    "DEPI": 0.996,
+    "SGAI": 0.927,
+    "LVGI": 0.975,
+    "TATA": -0.022
+   },
+   "computed_at": "2026-12-14"
   }
  },
  "DIS": {
@@ -3354,7 +3420,7 @@
   }
  },
  "TLT": {
-  "fetched_ts": 1795591884.4694633,
+  "fetched_ts": 1797267722.7701025,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
@@ -3513,6 +3579,46 @@
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+  }
+ },
+ "AIR.DE": {
+  "fetched_ts": 1797267721.9431148,
+  "scores": {
+   "available": true,
+   "piotroski": 8,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": false,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 1.91,
+   "altman_detail": {
+    "X1": 0.075,
+    "X2": 0.166,
+    "X3": 0.053,
+    "X4": 1.456,
+    "X5": 0.544
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.55,
+   "beneish_detail": {
+    "DSRI": 0.972,
+    "GMI": 1.032,
+    "AQI": 0.925,
+    "SGI": 1.061,
+    "DEPI": 0.996,
+    "SGAI": 0.927,
+    "LVGI": 0.975,
+    "TATA": -0.022
+   },
+   "computed_at": "2026-12-14"
   }
  }
 }
