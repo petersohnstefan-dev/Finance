@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-14 14:55:58",
+    "time_str": "14:55:58",
+    "data_age_min": 1.4,
+    "window_span_min": 5.6,
+    "symbol": "ZS",
+    "direction": "SHORT",
+    "trigger_price": 251.19,
+    "change_1min_pct": 0.6,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ZS stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-14 14:55:58",
+    "time_str": "14:55:58",
+    "data_age_min": 0.3,
+    "window_span_min": 2.7,
+    "symbol": "SYM",
+    "direction": "LONG",
+    "trigger_price": 31.99,
+    "change_1min_pct": 0.6,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SYM explodiert um +0.60% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-14 14:55:56",
+    "time_str": "14:55:56",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "FET-USD",
+    "direction": "LONG",
+    "trigger_price": 0.09,
+    "change_1min_pct": 1.09,
+    "vol_ratio": 0.83,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FET-USD explodiert um +1.09% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-14 14:46:05",
     "time_str": "14:46:05",
     "data_age_min": 0.9,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 VKTX stürzt um -1.16% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 13:05:57",
-    "time_str": "13:05:57",
-    "data_age_min": 0.5,
-    "window_span_min": 5.5,
-    "symbol": "COPX",
-    "direction": "SHORT",
-    "trigger_price": 60.0,
-    "change_1min_pct": 0.56,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 COPX stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 13:01:28",
-    "time_str": "13:01:28",
-    "data_age_min": 0.1,
-    "window_span_min": 5.4,
-    "symbol": "BA",
-    "direction": "SHORT",
-    "trigger_price": 154.8,
-    "change_1min_pct": 1.09,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BA stürzt um -1.09% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 13:01:28",
-    "time_str": "13:01:28",
-    "data_age_min": 0.1,
-    "window_span_min": 5.4,
-    "symbol": "GE",
-    "direction": "SHORT",
-    "trigger_price": 337.14,
-    "change_1min_pct": 0.55,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 GE stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
