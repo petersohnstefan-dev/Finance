@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-14 11:31:13",
+    "time_str": "11:31:13",
+    "data_age_min": 0.2,
+    "window_span_min": 3.0,
+    "symbol": "AMAT",
+    "direction": "LONG",
+    "trigger_price": 307.11,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 AMAT explodiert um +0.52% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-14 11:31:13",
+    "time_str": "11:31:13",
+    "data_age_min": 1.2,
+    "window_span_min": 5.0,
+    "symbol": "AMD",
+    "direction": "SHORT",
+    "trigger_price": 415.0,
+    "change_1min_pct": 0.6,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 AMD stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-14 11:31:07",
+    "time_str": "11:31:07",
+    "data_age_min": 2.0,
+    "window_span_min": 8.1,
+    "symbol": "SMH",
+    "direction": "SHORT",
+    "trigger_price": 423.86,
+    "change_1min_pct": 0.5,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SMH stürzt um -0.50% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-14 11:20:53",
     "time_str": "11:20:53",
     "data_age_min": 1.9,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 FTNT explodiert um +0.57% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 22:20:57",
-    "time_str": "22:20:57",
-    "data_age_min": 11.3,
-    "window_span_min": 9.6,
-    "symbol": "HODL",
-    "direction": "LONG",
-    "trigger_price": 13.2,
-    "change_1min_pct": 0.53,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 HODL explodiert um +0.53% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 22:10:59",
-    "time_str": "22:10:59",
-    "data_age_min": 1.2,
-    "window_span_min": 5.8,
-    "symbol": "SHLS",
-    "direction": "SHORT",
-    "trigger_price": 6.7,
-    "change_1min_pct": 1.03,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SHLS stürzt um -1.03% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 22:10:59",
-    "time_str": "22:10:59",
-    "data_age_min": 12.0,
-    "window_span_min": 5.0,
-    "symbol": "BLNK",
-    "direction": "SHORT",
-    "trigger_price": 5.41,
-    "change_1min_pct": 0.58,
-    "vol_ratio": 1.97,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BLNK stürzt um -0.58% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
