@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-14 10:11:01",
+    "time_str": "10:11:01",
+    "data_age_min": 4.0,
+    "window_span_min": 4.0,
+    "symbol": "STRK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.04,
+    "change_1min_pct": 1.51,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD explodiert um +1.51% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-14 09:46:03",
     "time_str": "09:46:03",
     "data_age_min": 1.1,
@@ -635,18 +648,5 @@
     "vol_ratio": 2.85,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ADBE explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-11 22:01:19",
-    "time_str": "22:01:19",
-    "data_age_min": 0.3,
-    "window_span_min": 5.0,
-    "symbol": "QUBT",
-    "direction": "SHORT",
-    "trigger_price": 5.43,
-    "change_1min_pct": 1.0,
-    "vol_ratio": 2.04,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QUBT stürzt um -1.00% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
