@@ -35,7 +35,7 @@
           "reason": "🚨 Smart-Money Ausbruch (Alpha 62/100) | PCR: 0.44 | AST SpaceMobile can't get enough rockets, so it's building one | ⚖️ Tribunal (BUY): Das Kurzfrist-Trading-Mandat verlangt Momentum und Ausbrueche, wobei fundamentale Schieflagen der einzige absolute Ausschlussgrund sind. Die Datenabdeckung liegt mit 75% ueber der 50%-Grenze, es gibt keine harten Belege fuer eine unloesbare fundamentale Schieflage (trotz negativem ROE, der bei fruehphasigen Space-Tech-Werten wachstumsbedingt vorkommt), und es existieren starke positive Katalysatoren in Form eines Smart-Money-Ausbruchssignals, eines extrem bullischen Put-Call-Ratios von 0.44 sowie einer hohen Short-Quote von 23.83%, die Eindeckungsrallys beguenstigen. Die Gegenseite verweist zwar auf Intransparenz und Risiko, aber die harten Ausschlusskriterien fuer eine Ablehnung sind nicht erfuellt.",
           "derivative_type": "STOCK",
           "peak_price": 27.39,
-          "last_updated": "09:36:28"
+          "last_updated": "09:51:28"
         }
       },
       "history": [
@@ -2574,13 +2574,13 @@
           "name": "Bitcoin USD",
           "shares": 0.019,
           "buy_price": 78964.48,
-          "current_price": 46996.15,
+          "current_price": 47034.17,
           "buy_date": "2026-08-24 22:07",
           "stop_loss": null,
           "take_profit": null,
           "reason": "Bitcoin: Digitales Gold & langfristiger Makrotrend über SMA200",
           "derivative_type": "STOCK",
-          "last_updated": "09:36:28",
+          "last_updated": "09:51:28",
           "peak_price": 86727.81
         },
         "UBER": {
@@ -2815,8 +2815,21 @@
       ]
     },
     "day_trading": {
-      "cash": 4591.890136877668,
-      "positions": {},
+      "cash": 4221.702169872703,
+      "positions": {
+        "AAVE-USD": {
+          "symbol": "AAVE-USD",
+          "name": "Aave USD",
+          "shares": 4.0976,
+          "buy_price": 90.0982,
+          "current_price": 89.65,
+          "buy_date": "2026-12-14 09:51",
+          "stop_loss": 80.685,
+          "take_profit": null,
+          "reason": "⚡ Daytrade (+1.0% Spike, Score 82/100 [volu25 tren20 spik10 stop12 mark15]) | 1x Aktie | Risiko 10%",
+          "derivative_type": "STOCK"
+        }
+      },
       "history": [
         {
           "type": "BUY",
@@ -7017,6 +7030,17 @@
           "pnl_pct": -0.02,
           "date": "2026-12-11 21:01",
           "reason": "🛡️ EOD Pflichtverkauf (+0.2%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "BUY",
+          "symbol": "AAVE-USD",
+          "name": "Aave USD",
+          "product_type": "STOCK",
+          "shares": 4.0976,
+          "price": 89.65,
+          "total": 369.19,
+          "date": "2026-12-14 09:51",
+          "reason": "⚡ Daytrade (+1.0% Spike, Score 82/100 [volu25 tren20 spik10 stop12 mark15]) | 1x Aktie | Risiko 10%"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
