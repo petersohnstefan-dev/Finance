@@ -856,7 +856,7 @@
   }
  },
  "DDOG": {
-  "fetched_ts": 1796308304.6474292,
+  "fetched_ts": 1797258996.3249247,
   "scores": {
    "available": true,
    "piotroski": 6,
@@ -871,12 +871,12 @@
     "Bruttomarge gestiegen": false,
     "Kapitalumschlag gestiegen": true
    },
-   "altman_z": 15.79,
+   "altman_z": 14.05,
    "altman_detail": {
     "X1": 0.571,
     "X2": 0.021,
     "X3": 0.021,
-    "X4": 24.153,
+    "X4": 21.246,
     "X5": 0.516
    },
    "altman_not_applicable": false,
@@ -892,7 +892,7 @@
     "LVGI": 0.789,
     "TATA": -0.142
    },
-   "computed_at": "2026-12-03"
+   "computed_at": "2026-12-14"
   }
  },
  "IOT": {
@@ -1135,10 +1135,43 @@
   }
  },
  "SYK": {
-  "fetched_ts": 1793304397.9282415,
+  "fetched_ts": 1797258994.18413,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 5,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 4.31,
+   "altman_detail": {
+    "X1": 0.145,
+    "X2": 0.428,
+    "X3": 0.107,
+    "X4": 4.428,
+    "X5": 0.525
+   },
+   "altman_not_applicable": false,
+   "sector": "Healthcare",
+   "beneish_m": -2.61,
+   "beneish_detail": {
+    "DSRI": 0.911,
+    "GMI": 0.999,
+    "AQI": 1.097,
+    "SGI": 1.112,
+    "DEPI": 0.992,
+    "SGAI": 1.013,
+    "LVGI": 1.027,
+    "TATA": -0.038
+   },
+   "computed_at": "2026-12-14"
   }
  },
  "META": {
@@ -1802,10 +1835,43 @@
   }
  },
  "TSLA": {
-  "fetched_ts": 1796653906.1627934,
+  "fetched_ts": 1797258997.706329,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 5,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 17.5,
+   "altman_detail": {
+    "X1": 0.268,
+    "X2": 0.283,
+    "X3": 0.041,
+    "X4": 26.597,
+    "X5": 0.688
+   },
+   "altman_not_applicable": false,
+   "sector": "Consumer Cyclical",
+   "beneish_m": -2.62,
+   "beneish_detail": {
+    "DSRI": 1.067,
+    "GMI": 0.991,
+    "AQI": 1.569,
+    "SGI": 0.971,
+    "DEPI": 0.957,
+    "SGAI": 1.167,
+    "LVGI": 0.987,
+    "TATA": -0.079
+   },
+   "computed_at": "2026-12-14"
   }
  },
  "ARKF": {
@@ -2580,7 +2646,7 @@
   }
  },
  "PANW": {
-  "fetched_ts": 1796222488.5334442,
+  "fetched_ts": 1797258995.4767401,
   "scores": {
    "available": true,
    "piotroski": 3,
@@ -2595,12 +2661,12 @@
     "Bruttomarge gestiegen": false,
     "Kapitalumschlag gestiegen": false
    },
-   "altman_z": 9.42,
+   "altman_z": 10.76,
    "altman_detail": {
     "X1": -0.026,
     "X2": 0.058,
     "X3": 0.011,
-    "X4": 15.162,
+    "X4": 17.392,
     "X5": 0.237
    },
    "altman_not_applicable": false,
@@ -2616,7 +2682,7 @@
     "LVGI": 0.683,
     "TATA": -0.088
    },
-   "computed_at": "2026-12-02"
+   "computed_at": "2026-12-14"
   }
  },
  "IBIT": {
