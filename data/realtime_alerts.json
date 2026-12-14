@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-14 18:46:03",
+    "time_str": "18:46:03",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "NVCR",
+    "direction": "LONG",
+    "trigger_price": 12.34,
+    "change_1min_pct": 0.53,
+    "vol_ratio": 0.9,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NVCR explodiert um +0.53% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-14 18:46:01",
+    "time_str": "18:46:01",
+    "data_age_min": 3.0,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.04,
+    "change_1min_pct": 1.19,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD explodiert um +1.19% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-14 18:40:54",
     "time_str": "18:40:54",
     "data_age_min": 0.9,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.64,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 HALO explodiert um +0.69% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 18:01:26",
-    "time_str": "18:01:26",
-    "data_age_min": 0.4,
-    "window_span_min": 5.0,
-    "symbol": "VKTX",
-    "direction": "LONG",
-    "trigger_price": 41.47,
-    "change_1min_pct": 0.57,
-    "vol_ratio": 0.33,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 VKTX explodiert um +0.57% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 18:01:26",
-    "time_str": "18:01:26",
-    "data_age_min": 0.4,
-    "window_span_min": 5.0,
-    "symbol": "PACB",
-    "direction": "LONG",
-    "trigger_price": 1.32,
-    "change_1min_pct": 0.76,
-    "vol_ratio": 0.26,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PACB explodiert um +0.76% in 5 Min.! Momentum aktiv."
   }
 ]
