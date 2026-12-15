@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-15 12:35:46",
+    "time_str": "12:35:46",
+    "data_age_min": 0.4,
+    "window_span_min": 2.4,
+    "symbol": "HIMS",
+    "direction": "LONG",
+    "trigger_price": 12.07,
+    "change_1min_pct": 0.54,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HIMS explodiert um +0.54% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-15 12:35:44",
+    "time_str": "12:35:44",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "PENDLE-USD",
+    "direction": "LONG",
+    "trigger_price": 0.88,
+    "change_1min_pct": 1.19,
+    "vol_ratio": 0.53,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PENDLE-USD explodiert um +1.19% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-15 12:31:08",
     "time_str": "12:31:08",
     "data_age_min": 1.9,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 CHPT stürzt um -0.71% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 22:31:19",
-    "time_str": "22:31:19",
-    "data_age_min": 0.1,
-    "window_span_min": 5.3,
-    "symbol": "NET",
-    "direction": "SHORT",
-    "trigger_price": 320.78,
-    "change_1min_pct": 1.41,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NET stürzt um -1.41% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 22:31:19",
-    "time_str": "22:31:19",
-    "data_age_min": 2.6,
-    "window_span_min": 3.8,
-    "symbol": "AFRM",
-    "direction": "LONG",
-    "trigger_price": 64.92,
-    "change_1min_pct": 0.65,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 AFRM explodiert um +0.65% in 5 Min.! Momentum aktiv."
   }
 ]
