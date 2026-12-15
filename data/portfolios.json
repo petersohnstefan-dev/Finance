@@ -2862,51 +2862,8 @@
       ]
     },
     "day_trading": {
-      "cash": 3714.9444508446572,
-      "positions": {
-        "ACHR": {
-          "symbol": "ACHR",
-          "name": "Archer Aviation Inc.",
-          "shares": 126.799,
-          "buy_price": 2.8973,
-          "current_price": 2.75,
-          "buy_date": "2026-12-15 16:01",
-          "stop_loss": 2.592,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.2% Spike, Score 77/100 [volu15 tren20 spik15 stop12 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 2.92,
-          "last_updated": "20:41:25"
-        },
-        "CRSP": {
-          "symbol": "CRSP",
-          "name": "CRISPR Therapeutics AG",
-          "shares": 9.196,
-          "buy_price": 39.7293,
-          "current_price": 39.92,
-          "buy_date": "2026-12-15 18:06",
-          "stop_loss": 35.685,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+0.8% Spike, Score 85/100 [volu25 tren20 spik5 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 39.92,
-          "last_updated": "20:41:25"
-        },
-        "VKTX": {
-          "symbol": "VKTX",
-          "name": "Viking Therapeutics, Inc.",
-          "shares": 2.8172,
-          "buy_price": 40.5008,
-          "current_price": 40.65,
-          "buy_date": "2026-12-15 18:51",
-          "stop_loss": 36.378,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.1% Spike, Score 80/100 [volu25 tren20 spik10 stop20 mark5]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 40.91,
-          "last_updated": "20:41:25"
-        }
-      },
+      "cash": 4539.209770344657,
+      "positions": {},
       "history": [
         {
           "type": "BUY",
@@ -7215,6 +7172,48 @@
           "total": 114.1,
           "date": "2026-12-15 18:51",
           "reason": "⚡ Daytrade (+1.1% Spike, Score 80/100 [volu25 tren20 spik10 stop20 mark5]) | 1x Aktie | Risiko 10%"
+        },
+        {
+          "type": "SELL",
+          "symbol": "ACHR",
+          "name": "Archer Aviation Inc.",
+          "product_type": "STOCK",
+          "shares": 126.799,
+          "buy_price": 2.8973,
+          "sell_price": 2.7335,
+          "total": 346.61,
+          "pnl": -20.77,
+          "pnl_pct": -5.65,
+          "date": "2026-12-15 21:02",
+          "reason": "🛡️ EOD Pflichtverkauf (-5.1%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "CRSP",
+          "name": "CRISPR Therapeutics AG",
+          "product_type": "STOCK",
+          "shares": 9.196,
+          "buy_price": 39.7293,
+          "sell_price": 39.8402,
+          "total": 366.37,
+          "pnl": 1.02,
+          "pnl_pct": 0.28,
+          "date": "2026-12-15 21:02",
+          "reason": "🛡️ EOD Pflichtverkauf (+0.5%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "VKTX",
+          "name": "Viking Therapeutics, Inc.",
+          "product_type": "STOCK",
+          "shares": 2.8172,
+          "buy_price": 40.5008,
+          "sell_price": 40.5687,
+          "total": 114.29,
+          "pnl": 0.19,
+          "pnl_pct": 0.17,
+          "date": "2026-12-15 21:02",
+          "reason": "🛡️ EOD Pflichtverkauf (+0.4%) — Kein Übernacht-Risiko"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
