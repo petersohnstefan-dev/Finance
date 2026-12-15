@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-15 10:31:12",
+    "time_str": "10:31:12",
+    "data_age_min": 0.8,
+    "window_span_min": 4.5,
+    "symbol": "ASTS",
+    "direction": "SHORT",
+    "trigger_price": 23.42,
+    "change_1min_pct": 0.64,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ASTS stürzt um -0.64% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-15 10:20:58",
     "time_str": "10:20:58",
     "data_age_min": 4.8,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ARM explodiert um +0.61% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-14 22:11:02",
-    "time_str": "22:11:02",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "VKTX",
-    "direction": "LONG",
-    "trigger_price": 40.29,
-    "change_1min_pct": 1.23,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 VKTX explodiert um +1.23% in 5 Min.! Momentum aktiv."
   }
 ]
