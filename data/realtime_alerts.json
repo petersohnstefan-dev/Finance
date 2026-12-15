@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-15 13:31:08",
+    "time_str": "13:31:08",
+    "data_age_min": 0.9,
+    "window_span_min": 3.2,
+    "symbol": "CRSP",
+    "direction": "SHORT",
+    "trigger_price": 39.95,
+    "change_1min_pct": 0.5,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CRSP stürzt um -0.50% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-15 13:25:54",
     "time_str": "13:25:54",
     "data_age_min": 0.4,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 STRK-USD stürzt um -1.85% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-15 07:55:54",
-    "time_str": "07:55:54",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "INJ-USD",
-    "direction": "SHORT",
-    "trigger_price": 4.68,
-    "change_1min_pct": 1.23,
-    "vol_ratio": 0.3,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 INJ-USD stürzt um -1.23% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
