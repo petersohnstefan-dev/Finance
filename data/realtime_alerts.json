@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-15 21:05:57",
+    "time_str": "21:05:57",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "CHPT",
+    "direction": "LONG",
+    "trigger_price": 8.78,
+    "change_1min_pct": 0.8,
+    "vol_ratio": 2.32,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CHPT explodiert um +0.80% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-15 21:05:55",
+    "time_str": "21:05:55",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "PACB",
+    "direction": "SHORT",
+    "trigger_price": 1.29,
+    "change_1min_pct": 0.77,
+    "vol_ratio": 0.28,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PACB stürzt um -0.77% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-15 21:01:40",
     "time_str": "21:01:40",
     "data_age_min": 0.7,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.61,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 BONK-USD explodiert um +1.11% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-15 20:20:57",
-    "time_str": "20:20:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "WIF-USD",
-    "direction": "LONG",
-    "trigger_price": 0.1,
-    "change_1min_pct": 1.27,
-    "vol_ratio": 1.14,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 WIF-USD explodiert um +1.27% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-15 20:16:04",
-    "time_str": "20:16:04",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "ORCL",
-    "direction": "SHORT",
-    "trigger_price": 108.79,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 1.05,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ORCL stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
