@@ -371,28 +371,28 @@
   },
   "2026-12-15": {
     "short_term": {
-      "runs": 105,
+      "runs": 106,
       "scored": 125,
       "entries": 2,
       "best_score": 62.8,
       "above_threshold": 4,
       "threshold": 60.0,
       "blocks": {
-        "keine_kandidaten": 57,
+        "keine_kandidaten": 58,
         "unter_min_alpha_score": 45,
         "tribunal_veto_oder_kein_preis": 1
       }
     },
     "day_trading": {
-      "runs": 105,
-      "scored": 316,
+      "runs": 106,
+      "scored": 325,
       "entries": 0,
       "best_score": 70,
       "above_threshold": 0,
       "threshold": 75.0,
       "blocks": {
         "ausserhalb_handelszeit": 12,
-        "unter_min_entry_score": 75,
+        "unter_min_entry_score": 76,
         "keine_kandidaten_nach_gates": 18
       }
     }
