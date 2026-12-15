@@ -204,14 +204,14 @@
   }
  },
  "GC=F": {
-  "fetched_ts": 1796755604.0231977,
+  "fetched_ts": 1797360699.9903028,
   "scores": {
    "available": false,
    "reason": "Kein bilanzierendes Unternehmen (Krypto/Future)"
   }
  },
  "BTC-USD": {
-  "fetched_ts": 1796755604.2489324,
+  "fetched_ts": 1797360700.1468756,
   "scores": {
    "available": false,
    "reason": "Kein bilanzierendes Unternehmen (Krypto/Future)"
@@ -239,10 +239,43 @@
   }
  },
  "CELH": {
-  "fetched_ts": 1796755601.847635,
+  "fetched_ts": 1797360698.1110837,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 4,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 3.21,
+   "altman_detail": {
+    "X1": 0.143,
+    "X2": 0.034,
+    "X3": 0.034,
+    "X4": 3.971,
+    "X5": 0.491
+   },
+   "altman_not_applicable": false,
+   "sector": "Consumer Defensive",
+   "beneish_m": -0.95,
+   "beneish_detail": {
+    "DSRI": 1.506,
+    "GMI": 0.996,
+    "AQI": 2.874,
+    "SGI": 1.855,
+    "DEPI": 0.461,
+    "SGAI": 0.821,
+    "LVGI": 1.578,
+    "TATA": -0.049
+   },
+   "computed_at": "2026-12-15"
   }
  },
  "MNTS": {
