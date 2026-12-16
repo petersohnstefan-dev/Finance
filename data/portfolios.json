@@ -1155,14 +1155,14 @@
           "name": "BRITISH AMERICAN TOBACCO PLC OR",
           "shares": 0.4275,
           "buy_price": 4687.356,
-          "current_price": 4460.0,
+          "current_price": 4468.0,
           "buy_date": "2026-12-07 17:42",
           "stop_loss": 4210.2,
           "take_profit": null,
           "reason": "📈 Growth & Smart Money (Alpha: 73/100, News: 75/100) | ⚖️ Tribunal (BUY): Der Kandidat erfüllt sowohl die Anforderungen an die Trendstärke (RSI 60.19, Gesamt-Score 94) als auch an die fundamentale Solidität (Piotroski 7/9, Altman-Z 99.70 in der Safe Zone). Die Datenabdeckung liegt mit 70% über der kritischen Mindestgrenze von 50%, und keines der Ausschlusskriterien (wie Klumpenrisiko, Distress-Zone oder reines Momentum ohne Fundamentaldaten) trifft zu.",
           "derivative_type": "STOCK",
           "peak_price": 4687.356,
-          "last_updated": "17:01:50"
+          "last_updated": "17:06:21"
         }
       },
       "history": [
@@ -2674,14 +2674,14 @@
           "name": "Salesforce, Inc.",
           "shares": 8.8063,
           "buy_price": 227.5642,
-          "current_price": 154.45,
+          "current_price": 154.62,
           "buy_date": "2026-11-05 07:02",
           "stop_loss": null,
           "take_profit": null,
           "reason": "🏰 Burggraben & Bilanz-Audit: 🛡️ Solide Bilanz | Piotroski: 7 / 9 (✅ Gute Solidität) | Analystenpotenzial 26.4% (ungedeckelt gekauft) | ⚖️ Tribunal (BUY): Der langfrist_score von 100, ein starker Piotroski-Score von 7 / 9 und ein moderates KGV von 20.33 spiegeln eine exzellente, mandatskonforme Bilanz- und Qualitätsbasis wider, während die Ausschlusskriterien (Piotroski < 4, Datenabdeckung < 50%, Sektor-Klumpenrisiko im Tech-Bereich mit UBER nicht übermässig verdichtet, reines Momentum) nicht greifen.",
           "derivative_type": "STOCK",
           "peak_price": 227.5642,
-          "last_updated": "17:01:50"
+          "last_updated": "17:06:21"
         }
       },
       "history": [
@@ -2887,7 +2887,7 @@
       ]
     },
     "day_trading": {
-      "cash": 3946.055911136622,
+      "cash": 3581.5072988730303,
       "positions": {
         "FSLR": {
           "symbol": "FSLR",
@@ -2913,6 +2913,19 @@
           "stop_loss": 35.874,
           "take_profit": null,
           "reason": "⚡ Daytrade (+1.3% Spike, Score 85/100 [volu15 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
+          "derivative_type": "STOCK",
+          "peak_price": 39.9397
+        },
+        "BKSY": {
+          "symbol": "BKSY",
+          "name": "BlackSky Technology Inc.",
+          "shares": 24.4325,
+          "buy_price": 14.8797,
+          "current_price": 14.85,
+          "buy_date": "2026-12-16 17:06",
+          "stop_loss": 13.365,
+          "take_profit": null,
+          "reason": "⚡ Daytrade (+1.9% Spike, Score 87/100 [volu25 tren20 spik15 stop12 mark15]) | 1x Aktie | Risiko 10%",
           "derivative_type": "STOCK"
         }
       },
@@ -7288,6 +7301,17 @@
           "total": 227.29,
           "date": "2026-12-16 17:02",
           "reason": "⚡ Daytrade (+1.3% Spike, Score 85/100 [volu15 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%"
+        },
+        {
+          "type": "BUY",
+          "symbol": "BKSY",
+          "name": "BlackSky Technology Inc.",
+          "product_type": "STOCK",
+          "shares": 24.4325,
+          "price": 14.85,
+          "total": 363.55,
+          "date": "2026-12-16 17:06",
+          "reason": "⚡ Daytrade (+1.9% Spike, Score 87/100 [volu25 tren20 spik15 stop12 mark15]) | 1x Aktie | Risiko 10%"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
