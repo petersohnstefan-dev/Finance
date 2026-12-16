@@ -1091,43 +1091,10 @@
   }
  },
  "SBS.DE": {
-  "fetched_ts": 1792758084.4068775,
+  "fetched_ts": 1797416782.4617648,
   "scores": {
-   "available": true,
-   "piotroski": 3,
-   "piotroski_detail": {
-    "ROA positiv": false,
-    "Operativer Cashflow positiv": false,
-    "ROA gestiegen": false,
-    "Cashflow > Gewinn (keine Accruals)": false,
-    "Verschuldung gesunken": false,
-    "Liquiditätsgrad gestiegen": true,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": false,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": 2.02,
-   "altman_detail": {
-    "X1": 0.375,
-    "X2": null,
-    "X3": 0.021,
-    "X4": 1.511,
-    "X5": 0.589
-   },
-   "altman_not_applicable": false,
-   "sector": "N/A",
-   "beneish_m": -2.07,
-   "beneish_detail": {
-    "DSRI": 1.406,
-    "GMI": 1.158,
-    "AQI": 1.004,
-    "SGI": 0.974,
-    "DEPI": 0.799,
-    "SGAI": 1.077,
-    "LVGI": 0.973,
-    "TATA": 0.0
-   },
-   "computed_at": "2026-10-23"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "MVV1.DE": {
@@ -1836,7 +1803,7 @@
   }
  },
  "HYQ.DE": {
-  "fetched_ts": 1789722700.3569016,
+  "fetched_ts": 1797416783.0365005,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
@@ -3394,43 +3361,10 @@
   }
  },
  "SIX2.DE": {
-  "fetched_ts": 1795809385.027878,
+  "fetched_ts": 1797416783.351216,
   "scores": {
-   "available": true,
-   "piotroski": 3,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": false,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": false,
-    "Verschuldung gesunken": false,
-    "Liquiditätsgrad gestiegen": false,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": false,
-    "Kapitalumschlag gestiegen": false
-   },
-   "altman_z": 1.92,
-   "altman_detail": {
-    "X1": 0.53,
-    "X2": null,
-    "X3": 0.077,
-    "X4": 0.718,
-    "X5": 0.6
-   },
-   "altman_not_applicable": false,
-   "sector": "N/A",
-   "beneish_m": -1.96,
-   "beneish_detail": {
-    "DSRI": 1.235,
-    "GMI": 1.017,
-    "AQI": 1.042,
-    "SGI": 1.07,
-    "DEPI": 0.963,
-    "SGAI": 1.025,
-    "LVGI": 1.07,
-    "TATA": 0.052
-   },
-   "computed_at": "2026-11-27"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "HEI.DE": {
@@ -3586,6 +3520,13 @@
     "TATA": -0.022
    },
    "computed_at": "2026-12-14"
+  }
+ },
+ "LEG.DE": {
+  "fetched_ts": 1797416782.0221574,
+  "scores": {
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  }
 }
