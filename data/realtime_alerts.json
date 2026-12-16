@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-16 20:36:14",
+    "time_str": "20:36:14",
+    "data_age_min": 0.2,
+    "window_span_min": 5.0,
+    "symbol": "RIVN",
+    "direction": "SHORT",
+    "trigger_price": 11.71,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 0.52,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RIVN stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-16 20:36:13",
+    "time_str": "20:36:13",
+    "data_age_min": 0.2,
+    "window_span_min": 5.0,
+    "symbol": "RKLB",
+    "direction": "SHORT",
+    "trigger_price": 53.49,
+    "change_1min_pct": 0.61,
+    "vol_ratio": 0.99,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RKLB stürzt um -0.61% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-16 20:36:12",
+    "time_str": "20:36:12",
+    "data_age_min": 2.2,
+    "window_span_min": 4.0,
+    "symbol": "JUP-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.8,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 JUP-USD stürzt um -1.80% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-16 20:31:19",
     "time_str": "20:31:19",
     "data_age_min": 0.3,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.37,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 CAT explodiert um +0.52% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 19:51:06",
-    "time_str": "19:51:06",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "ORCL",
-    "direction": "LONG",
-    "trigger_price": 109.92,
-    "change_1min_pct": 1.01,
-    "vol_ratio": 2.63,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ORCL explodiert um +1.01% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 19:51:05",
-    "time_str": "19:51:05",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "UBER",
-    "direction": "LONG",
-    "trigger_price": 57.69,
-    "change_1min_pct": 0.54,
-    "vol_ratio": 2.31,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 UBER explodiert um +0.54% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 19:51:05",
-    "time_str": "19:51:05",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "INTC",
-    "direction": "LONG",
-    "trigger_price": 53.4,
-    "change_1min_pct": 1.14,
-    "vol_ratio": 1.52,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 INTC explodiert um +1.14% in 5 Min.! Momentum aktiv."
   }
 ]
