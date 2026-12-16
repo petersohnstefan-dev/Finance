@@ -27,14 +27,14 @@
           "name": "IBM",
           "shares": 3.129,
           "buy_price": 265.6703,
-          "current_price": 269.52,
+          "current_price": 269.57,
           "buy_date": "2026-12-15 15:36",
           "stop_loss": 235.97,
           "take_profit": null,
           "reason": "⚡ Echtzeit-Spike (+1.8%, Alpha 60/100) | keine Optionsdaten | News 50/100 | ⚖️ Tribunal (BUY): Alle harten Ausschlusskriterien wurden geprueft und keines trifft zu: Die Bilanzqualitaet ist exzellent (Altman Z 3.48, Piotroski 7/9), die Datenabdeckung liegt mit 70% ueber der 50%-Mindestgrenze, es liegt kein Sektor-Klumpenrisiko vor (nur VKTX im Depot), und das Momentum wird durch fundamentale Nachrichten sowie solide Kennzahlen gestuetzt. Der breite Stop-Abstand von 11.0% erfordert zwar ein angepasstes Risikomanagement, widerspricht jedoch keinem der formalen Ausschlussgruende des Mandats.",
           "derivative_type": "STOCK",
           "peak_price": 269.83,
-          "last_updated": "20:56:24"
+          "last_updated": "21:01:48"
         },
         "TSLA": {
           "symbol": "TSLA",
@@ -2887,51 +2887,8 @@
       ]
     },
     "day_trading": {
-      "cash": 3581.5072988730303,
-      "positions": {
-        "FSLR": {
-          "symbol": "FSLR",
-          "name": "First Solar, Inc.",
-          "shares": 2.6686,
-          "buy_price": 136.3522,
-          "current_price": 140.85,
-          "buy_date": "2026-12-16 16:32",
-          "stop_loss": 136.49,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.2% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 141.16,
-          "last_updated": "20:56:24"
-        },
-        "IOT": {
-          "symbol": "IOT",
-          "name": "Samsara Inc.",
-          "shares": 5.6908,
-          "buy_price": 39.9397,
-          "current_price": 40.35,
-          "buy_date": "2026-12-16 17:02",
-          "stop_loss": 35.874,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.3% Spike, Score 85/100 [volu15 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 40.54,
-          "last_updated": "20:56:24"
-        },
-        "BKSY": {
-          "symbol": "BKSY",
-          "name": "BlackSky Technology Inc.",
-          "shares": 24.4325,
-          "buy_price": 14.8797,
-          "current_price": 15.31,
-          "buy_date": "2026-12-16 17:06",
-          "stop_loss": 13.365,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.9% Spike, Score 87/100 [volu25 tren20 spik15 stop12 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "last_updated": "20:56:24",
-          "peak_price": 15.31
-        }
-      },
+      "cash": 4556.10584854303,
+      "positions": {},
       "history": [
         {
           "type": "BUY",
@@ -7315,6 +7272,48 @@
           "total": 363.55,
           "date": "2026-12-16 17:06",
           "reason": "⚡ Daytrade (+1.9% Spike, Score 87/100 [volu25 tren20 spik15 stop12 mark15]) | 1x Aktie | Risiko 10%"
+        },
+        {
+          "type": "SELL",
+          "symbol": "FSLR",
+          "name": "First Solar, Inc.",
+          "product_type": "STOCK",
+          "shares": 2.6686,
+          "buy_price": 136.3522,
+          "sell_price": 140.5683,
+          "total": 375.12,
+          "pnl": 11.25,
+          "pnl_pct": 3.09,
+          "date": "2026-12-16 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+3.3%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "IOT",
+          "name": "Samsara Inc.",
+          "product_type": "STOCK",
+          "shares": 5.6908,
+          "buy_price": 39.9397,
+          "sell_price": 40.2693,
+          "total": 229.16,
+          "pnl": 1.88,
+          "pnl_pct": 0.83,
+          "date": "2026-12-16 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+1.0%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "BKSY",
+          "name": "BlackSky Technology Inc.",
+          "product_type": "STOCK",
+          "shares": 24.4325,
+          "buy_price": 14.8797,
+          "sell_price": 15.2794,
+          "total": 373.31,
+          "pnl": 9.77,
+          "pnl_pct": 2.69,
+          "date": "2026-12-16 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+2.9%) — Kein Übernacht-Risiko"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
