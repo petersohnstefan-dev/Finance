@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-16 14:31:14",
+    "time_str": "14:31:14",
+    "data_age_min": 1.1,
+    "window_span_min": 4.2,
+    "symbol": "PATH",
+    "direction": "LONG",
+    "trigger_price": 9.08,
+    "change_1min_pct": 0.55,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PATH explodiert um +0.55% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-16 14:31:13",
+    "time_str": "14:31:13",
+    "data_age_min": 0.2,
+    "window_span_min": 5.1,
+    "symbol": "GDX",
+    "direction": "SHORT",
+    "trigger_price": 74.33,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 GDX stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-16 14:26:05",
     "time_str": "14:26:05",
     "data_age_min": 0.2,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 COIN stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 13:01:19",
-    "time_str": "13:01:19",
-    "data_age_min": 2.3,
-    "window_span_min": 5.0,
-    "symbol": "JUP-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.0,
-    "change_1min_pct": 96.01,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 JUP-USD stürzt um -96.01% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 12:55:48",
-    "time_str": "12:55:48",
-    "data_age_min": 0.4,
-    "window_span_min": 5.4,
-    "symbol": "RKLB",
-    "direction": "LONG",
-    "trigger_price": 57.25,
-    "change_1min_pct": 1.11,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RKLB explodiert um +1.11% in 5 Min.! Momentum aktiv."
   }
 ]
