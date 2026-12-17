@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-17 18:35:50",
+    "time_str": "18:35:50",
+    "data_age_min": 2.8,
+    "window_span_min": 5.0,
+    "symbol": "RDWR",
+    "direction": "LONG",
+    "trigger_price": 45.67,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 0.33,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RDWR explodiert um +0.55% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-17 18:35:46",
+    "time_str": "18:35:46",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "LDO-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.21,
+    "change_1min_pct": 1.04,
+    "vol_ratio": 0.37,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 LDO-USD stürzt um -1.04% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-17 18:31:18",
     "time_str": "18:31:18",
     "data_age_min": 0.3,
@@ -622,31 +648,5 @@
     "vol_ratio": 2.32,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SEDG explodiert um +0.80% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-17 17:51:13",
-    "time_str": "17:51:13",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "TEM",
-    "direction": "SHORT",
-    "trigger_price": 63.74,
-    "change_1min_pct": 0.85,
-    "vol_ratio": 1.55,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 TEM stürzt um -0.85% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-17 17:51:12",
-    "time_str": "17:51:12",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "CELH",
-    "direction": "LONG",
-    "trigger_price": 34.68,
-    "change_1min_pct": 0.98,
-    "vol_ratio": 2.69,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CELH explodiert um +0.98% in 5 Min.! Momentum aktiv."
   }
 ]
