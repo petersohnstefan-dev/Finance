@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-17 10:10:52",
+    "time_str": "10:10:52",
+    "data_age_min": 0.3,
+    "window_span_min": 4.5,
+    "symbol": "ASTS",
+    "direction": "LONG",
+    "trigger_price": 24.1,
+    "change_1min_pct": 0.79,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ASTS explodiert um +0.79% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-17 10:10:52",
+    "time_str": "10:10:52",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "HIMS",
+    "direction": "LONG",
+    "trigger_price": 12.84,
+    "change_1min_pct": 1.1,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HIMS explodiert um +1.10% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-17 09:46:04",
     "time_str": "09:46:04",
     "data_age_min": 10.1,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 PACB explodiert um +0.74% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 22:01:37",
-    "time_str": "22:01:37",
-    "data_age_min": 0.4,
-    "window_span_min": 5.2,
-    "symbol": "AMAT",
-    "direction": "SHORT",
-    "trigger_price": 303.72,
-    "change_1min_pct": 1.28,
-    "vol_ratio": 2.9,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 AMAT stürzt um -1.28% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 22:01:37",
-    "time_str": "22:01:37",
-    "data_age_min": 0.6,
-    "window_span_min": 5.0,
-    "symbol": "TXN",
-    "direction": "SHORT",
-    "trigger_price": 272.99,
-    "change_1min_pct": 0.98,
-    "vol_ratio": 10.0,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 TXN stürzt um -0.98% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
