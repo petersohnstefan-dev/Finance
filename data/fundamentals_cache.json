@@ -620,10 +620,43 @@
   }
  },
  "SYM": {
-  "fetched_ts": 1796909497.1818712,
+  "fetched_ts": 1797540095.2419012,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 5,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 1.44,
+   "altman_detail": {
+    "X1": 0.067,
+    "X2": -0.558,
+    "X3": -0.038,
+    "X4": 2.224,
+    "X5": 0.936
+   },
+   "altman_not_applicable": false,
+   "sector": "Industrials",
+   "beneish_m": -4.19,
+   "beneish_detail": {
+    "DSRI": 0.737,
+    "GMI": 0.73,
+    "AQI": 2.053,
+    "SGI": 1.257,
+    "DEPI": 0.714,
+    "SGAI": 1.258,
+    "LVGI": 1.118,
+    "TATA": -0.399
+   },
+   "computed_at": "2026-12-17"
   }
  },
  "STRK-USD": {
