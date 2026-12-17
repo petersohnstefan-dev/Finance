@@ -965,10 +965,43 @@
   }
  },
  "REGN": {
-  "fetched_ts": 1793367106.555472,
+  "fetched_ts": 1797542192.8813155,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 6,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 9.24,
+   "altman_detail": {
+    "X1": 0.337,
+    "X2": 0.883,
+    "X3": 0.13,
+    "X4": 11.385,
+    "X5": 0.336
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.51,
+   "beneish_detail": {
+    "DSRI": 0.927,
+    "GMI": 1.012,
+    "AQI": 1.19,
+    "SGI": 0.997,
+    "DEPI": 0.99,
+    "SGAI": 0.917,
+    "LVGI": 0.998,
+    "TATA": -0.012
+   },
+   "computed_at": "2026-12-17"
   }
  },
  "ARRY": {
@@ -2021,7 +2054,7 @@
   }
  },
  "ARKG": {
-  "fetched_ts": 1795443991.8048062,
+  "fetched_ts": 1797542193.8571641,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
