@@ -1131,10 +1131,43 @@
   }
  },
  "MVV1.DE": {
-  "fetched_ts": 1789575399.5757058,
+  "fetched_ts": 1797520899.102087,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 7,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 1.76,
+   "altman_detail": {
+    "X1": 0.064,
+    "X2": 0.254,
+    "X3": 0.048,
+    "X4": 0.502,
+    "X5": 0.873
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.65,
+   "beneish_detail": {
+    "DSRI": 1.16,
+    "GMI": 0.907,
+    "AQI": 0.952,
+    "SGI": 0.915,
+    "DEPI": 0.979,
+    "SGAI": 1.056,
+    "LVGI": 0.891,
+    "TATA": -0.042
+   },
+   "computed_at": "2026-12-17"
   }
  },
  "IONS": {
