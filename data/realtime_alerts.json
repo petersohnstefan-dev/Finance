@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-17 18:15:36",
+    "time_str": "18:15:36",
+    "data_age_min": 0.6,
+    "window_span_min": 5.0,
+    "symbol": "SYM",
+    "direction": "SHORT",
+    "trigger_price": 32.7,
+    "change_1min_pct": 0.96,
+    "vol_ratio": 0.33,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SYM stürzt um -0.96% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-17 18:15:33",
+    "time_str": "18:15:33",
+    "data_age_min": 0.6,
+    "window_span_min": 5.0,
+    "symbol": "WIF-USD",
+    "direction": "LONG",
+    "trigger_price": 0.12,
+    "change_1min_pct": 1.24,
+    "vol_ratio": 1.69,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 WIF-USD explodiert um +1.24% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-17 18:10:59",
     "time_str": "18:10:59",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.53,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ACHR explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-17 17:41:04",
-    "time_str": "17:41:04",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "DUOL",
-    "direction": "SHORT",
-    "trigger_price": 169.41,
-    "change_1min_pct": 0.96,
-    "vol_ratio": 2.35,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 DUOL stürzt um -0.96% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-17 17:41:04",
-    "time_str": "17:41:04",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "NVCR",
-    "direction": "SHORT",
-    "trigger_price": 12.82,
-    "change_1min_pct": 0.74,
-    "vol_ratio": 1.39,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NVCR stürzt um -0.74% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
