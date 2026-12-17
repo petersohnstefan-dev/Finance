@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-17 10:36:03",
+    "time_str": "10:36:03",
+    "data_age_min": 0.0,
+    "window_span_min": 5.0,
+    "symbol": "MU",
+    "direction": "LONG",
+    "trigger_price": 832.35,
+    "change_1min_pct": 0.55,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MU explodiert um +0.55% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-17 10:35:59",
+    "time_str": "10:35:59",
+    "data_age_min": 0.4,
+    "window_span_min": 5.6,
+    "symbol": "ARM",
+    "direction": "LONG",
+    "trigger_price": 179.59,
+    "change_1min_pct": 0.72,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARM explodiert um +0.72% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-17 10:35:58",
+    "time_str": "10:35:58",
+    "data_age_min": 3.0,
+    "window_span_min": 5.0,
+    "symbol": "JUP-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.0,
+    "change_1min_pct": 95.97,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 JUP-USD stürzt um -95.97% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-17 10:31:04",
     "time_str": "10:31:04",
     "data_age_min": 0.1,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 WLD-USD stürzt um -1.79% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 22:11:24",
-    "time_str": "22:11:24",
-    "data_age_min": 7.3,
-    "window_span_min": 5.2,
-    "symbol": "HD",
-    "direction": "SHORT",
-    "trigger_price": 325.45,
-    "change_1min_pct": 0.91,
-    "vol_ratio": 0.12,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 HD stürzt um -0.91% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 22:11:20",
-    "time_str": "22:11:20",
-    "data_age_min": 0.1,
-    "window_span_min": 4.3,
-    "symbol": "SES",
-    "direction": "SHORT",
-    "trigger_price": 0.43,
-    "change_1min_pct": 1.3,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SES stürzt um -1.30% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-16 22:11:20",
-    "time_str": "22:11:20",
-    "data_age_min": 0.1,
-    "window_span_min": 9.2,
-    "symbol": "PL",
-    "direction": "LONG",
-    "trigger_price": 11.82,
-    "change_1min_pct": 1.48,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PL explodiert um +1.48% in 5 Min.! Momentum aktiv."
   }
 ]
