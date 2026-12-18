@@ -1,5 +1,57 @@
 [
   {
+    "timestamp": "2026-12-18 14:21:08",
+    "time_str": "14:21:08",
+    "data_age_min": 1.2,
+    "window_span_min": 5.0,
+    "symbol": "NOVO-B.CO",
+    "direction": "SHORT",
+    "trigger_price": 278.75,
+    "change_1min_pct": 0.62,
+    "vol_ratio": 10.0,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 NOVO-B.CO stürzt um -0.62% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 14:21:05",
+    "time_str": "14:21:05",
+    "data_age_min": 1.5,
+    "window_span_min": 4.6,
+    "symbol": "RUN",
+    "direction": "SHORT",
+    "trigger_price": 7.58,
+    "change_1min_pct": 0.77,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RUN stürzt um -0.77% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 14:21:04",
+    "time_str": "14:21:04",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "SOFI",
+    "direction": "SHORT",
+    "trigger_price": 12.39,
+    "change_1min_pct": 0.56,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SOFI stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 14:21:02",
+    "time_str": "14:21:02",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "FLOKI-USD",
+    "direction": "LONG",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.24,
+    "vol_ratio": 7.28,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FLOKI-USD explodiert um +1.24% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-18 14:15:54",
     "time_str": "14:15:54",
     "data_age_min": 0.1,
@@ -596,57 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 IONQ explodiert um +0.72% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 10:21:00",
-    "time_str": "10:21:00",
-    "data_age_min": 2.4,
-    "window_span_min": 4.6,
-    "symbol": "HIMS",
-    "direction": "LONG",
-    "trigger_price": 12.8,
-    "change_1min_pct": 0.55,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 HIMS explodiert um +0.55% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 10:20:58",
-    "time_str": "10:20:58",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "LDO-USD",
-    "direction": "LONG",
-    "trigger_price": 0.21,
-    "change_1min_pct": 1.38,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 LDO-USD explodiert um +1.38% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 10:15:55",
-    "time_str": "10:15:55",
-    "data_age_min": 1.4,
-    "window_span_min": 5.5,
-    "symbol": "ASTS",
-    "direction": "LONG",
-    "trigger_price": 25.4,
-    "change_1min_pct": 0.79,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ASTS explodiert um +0.79% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 10:15:55",
-    "time_str": "10:15:55",
-    "data_age_min": 0.5,
-    "window_span_min": 6.5,
-    "symbol": "MSTR",
-    "direction": "LONG",
-    "trigger_price": 56.18,
-    "change_1min_pct": 0.54,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MSTR explodiert um +0.54% in 5 Min.! Momentum aktiv."
   }
 ]
