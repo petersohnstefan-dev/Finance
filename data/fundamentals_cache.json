@@ -1735,43 +1735,10 @@
   }
  },
  "RIVN": {
-  "fetched_ts": 1796824930.0788546,
+  "fetched_ts": 1797605490.8611813,
   "scores": {
-   "available": true,
-   "piotroski": 4,
-   "piotroski_detail": {
-    "ROA positiv": false,
-    "Operativer Cashflow positiv": false,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": false,
-    "Liquiditätsgrad gestiegen": false,
-    "Keine Kapitalverwässerung": false,
-    "Bruttomarge gestiegen": true,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": -1.51,
-   "altman_detail": {
-    "X1": 0.33,
-    "X2": -1.813,
-    "X3": -0.225,
-    "X4": 1.683,
-    "X5": 0.362
-   },
-   "altman_not_applicable": false,
-   "sector": "Consumer Cyclical",
-   "beneish_m": -8.45,
-   "beneish_detail": {
-    "DSRI": 1.156,
-    "GMI": -9.033,
-    "AQI": 1.016,
-    "SGI": 1.084,
-    "DEPI": 1.573,
-    "SGAI": 0.905,
-    "LVGI": 1.26,
-    "TATA": -0.192
-   },
-   "computed_at": "2026-12-09"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "NEAR-USD": {
@@ -1946,7 +1913,7 @@
   }
  },
  "PL": {
-  "fetched_ts": 1796847983.1937168,
+  "fetched_ts": 1797605489.872213,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
@@ -2810,7 +2777,7 @@
   }
  },
  "BRRR": {
-  "fetched_ts": 1796416893.3542044,
+  "fetched_ts": 1797605491.9814887,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
