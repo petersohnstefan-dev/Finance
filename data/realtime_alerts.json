@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-18 21:26:03",
+    "time_str": "21:26:03",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "CHPT",
+    "direction": "LONG",
+    "trigger_price": 11.57,
+    "change_1min_pct": 1.01,
+    "vol_ratio": 0.18,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CHPT explodiert um +1.01% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 21:26:03",
+    "time_str": "21:26:03",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "ENVX",
+    "direction": "SHORT",
+    "trigger_price": 1.24,
+    "change_1min_pct": 1.2,
+    "vol_ratio": 3.65,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENVX stürzt um -1.20% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 21:26:03",
+    "time_str": "21:26:03",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "KVYO",
+    "direction": "LONG",
+    "trigger_price": 18.96,
+    "change_1min_pct": 0.5,
+    "vol_ratio": 0.59,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 KVYO explodiert um +0.50% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-18 21:21:01",
     "time_str": "21:21:01",
     "data_age_min": 1.0,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.43,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 HIMS stürzt um -0.68% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 20:16:09",
-    "time_str": "20:16:09",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "CHPT",
-    "direction": "LONG",
-    "trigger_price": 11.27,
-    "change_1min_pct": 0.54,
-    "vol_ratio": 0.55,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CHPT explodiert um +0.54% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 20:16:07",
-    "time_str": "20:16:07",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "VKTX",
-    "direction": "SHORT",
-    "trigger_price": 38.19,
-    "change_1min_pct": 0.68,
-    "vol_ratio": 1.79,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 VKTX stürzt um -0.68% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 20:16:07",
-    "time_str": "20:16:07",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "MRNA",
-    "direction": "SHORT",
-    "trigger_price": 243.4,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 0.57,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MRNA stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
