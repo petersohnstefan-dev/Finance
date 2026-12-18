@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-18 15:05:57",
+    "time_str": "15:05:57",
+    "data_age_min": 1.0,
+    "window_span_min": 6.0,
+    "symbol": "QBTS",
+    "direction": "SHORT",
+    "trigger_price": 9.06,
+    "change_1min_pct": 0.66,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QBTS stürzt um -0.66% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 15:05:56",
+    "time_str": "15:05:56",
+    "data_age_min": 2.6,
+    "window_span_min": 7.4,
+    "symbol": "PATH",
+    "direction": "LONG",
+    "trigger_price": 9.0,
+    "change_1min_pct": 0.67,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PATH explodiert um +0.67% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 15:05:56",
+    "time_str": "15:05:56",
+    "data_age_min": 0.7,
+    "window_span_min": 5.2,
+    "symbol": "HOOD",
+    "direction": "LONG",
+    "trigger_price": 70.5,
+    "change_1min_pct": 0.96,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 HOOD explodiert um +0.96% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-18 15:01:11",
     "time_str": "15:01:11",
     "data_age_min": 0.5,
@@ -609,44 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 RDDT explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 13:06:05",
-    "time_str": "13:06:05",
-    "data_age_min": 1.9,
-    "window_span_min": 4.2,
-    "symbol": "SNOW",
-    "direction": "LONG",
-    "trigger_price": 286.27,
-    "change_1min_pct": 0.71,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SNOW explodiert um +0.71% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 13:01:32",
-    "time_str": "13:01:32",
-    "data_age_min": 0.0,
-    "window_span_min": 4.5,
-    "symbol": "AMD",
-    "direction": "LONG",
-    "trigger_price": 508.1,
-    "change_1min_pct": 1.5,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 AMD explodiert um +1.50% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 13:01:29",
-    "time_str": "13:01:29",
-    "data_age_min": 0.7,
-    "window_span_min": 5.8,
-    "symbol": "PANW",
-    "direction": "LONG",
-    "trigger_price": 479.8,
-    "change_1min_pct": 0.8,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PANW explodiert um +0.80% in 5 Min.! Momentum aktiv."
   }
 ]
