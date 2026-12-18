@@ -911,43 +911,10 @@
   }
  },
  "TXN": {
-  "fetched_ts": 1795442526.3008337,
+  "fetched_ts": 1797604291.7248974,
   "scores": {
-   "available": true,
-   "piotroski": 7,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": false,
-    "Liquiditätsgrad gestiegen": true,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": false,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": 11.49,
-   "altman_detail": {
-    "X1": 0.306,
-    "X2": 1.51,
-    "X3": 0.181,
-    "X4": 13.161,
-    "X5": 0.511
-   },
-   "altman_not_applicable": false,
-   "sector": "Technology",
-   "beneish_m": -2.45,
-   "beneish_detail": {
-    "DSRI": 1.01,
-    "GMI": 1.02,
-    "AQI": 1.481,
-    "SGI": 1.13,
-    "DEPI": 0.876,
-    "SGAI": 0.917,
-    "LVGI": 1.04,
-    "TATA": -0.062
-   },
-   "computed_at": "2026-11-23"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "HALO": {
@@ -2618,43 +2585,10 @@
   }
  },
  "RGTI": {
-  "fetched_ts": 1796915185.976396,
+  "fetched_ts": 1797604290.281495,
   "scores": {
-   "available": true,
-   "piotroski": 4,
-   "piotroski_detail": {
-    "ROA positiv": false,
-    "Operativer Cashflow positiv": false,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": true,
-    "Liquiditätsgrad gestiegen": true,
-    "Keine Kapitalverwässerung": false,
-    "Bruttomarge gestiegen": false,
-    "Kapitalumschlag gestiegen": false
-   },
-   "altman_z": 17.51,
-   "altman_detail": {
-    "X1": 0.664,
-    "X2": -1.157,
-    "X3": -0.324,
-    "X4": 32.321,
-    "X5": 0.011
-   },
-   "altman_not_applicable": false,
-   "sector": "Technology",
-   "beneish_m": -2.14,
-   "beneish_detail": {
-    "DSRI": 1.6,
-    "GMI": 1.813,
-    "AQI": 2.67,
-    "SGI": 0.657,
-    "DEPI": 1.017,
-    "SGAI": 1.58,
-    "LVGI": 0.394,
-    "TATA": -0.237
-   },
-   "computed_at": "2026-12-10"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "MCD": {
@@ -3048,7 +2982,7 @@
   }
  },
  "ACHR": {
-  "fetched_ts": 1796838092.3954701,
+  "fetched_ts": 1797604289.5769637,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
@@ -3352,7 +3286,7 @@
   }
  },
  "CRWD": {
-  "fetched_ts": 1796797283.8199286,
+  "fetched_ts": 1797604291.3819928,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
