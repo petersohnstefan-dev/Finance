@@ -6,7 +6,7 @@
       "name": "⚡ Kurzfristiges Trading-Depot (Tage–Wochen / Squeezes & Hebel)",
       "strategy": "Trendfolgendes Swing-Trading über Tage bis Wochen auf Ausbrüche und Smart-Money-Signale. Volatilitätsskalierter Stop (ATR-Vielfaches) und Chandelier-Trailing statt festem Kursziel – Verluste eng begrenzt, Gewinner dürfen laufen.",
       "initial_cash": 10000.0,
-      "cash": 7593.457171472535,
+      "cash": 6759.31243971131,
       "positions": {
         "VKTX": {
           "symbol": "VKTX",
@@ -35,6 +35,18 @@
           "derivative_type": "STOCK",
           "peak_price": 283.78,
           "last_updated": "18:16:21"
+        },
+        "REL.L": {
+          "symbol": "REL.L",
+          "name": "RELX PLC ORD 14 51/116P",
+          "shares": 0.2557,
+          "buy_price": 3258.504,
+          "current_price": 3252.0,
+          "buy_date": "2026-12-18 18:26",
+          "stop_loss": 2894.28,
+          "take_profit": null,
+          "reason": "🚨 Smart-Money Ausbruch (Alpha 61/100) | keine Optionsdaten | LexisNexis Risk Solutions Achieves FedRAMP Moderate Certification, Expanding Secure Cloud Capabilities for Fed | ⚖️ Tribunal (BUY): Der Titel erfuellt saemtliche Kriterien des Kurzfrist-Trading-Mandats. Es liegt keine fundamentale Schieflage vor (Altman-Z-Score bei 270.53, Piotroski bei 7/9), und die Datenabdeckung liegt mit 70% ueber dem Mindestwert von 50%. Der Alpha-Score von 71.2 sowie das positive News-Sentiment von 68 untermauern das Momentum.",
+          "derivative_type": "STOCK"
         }
       },
       "history": [
@@ -1141,6 +1153,17 @@
           "pnl_pct": -0.9,
           "date": "2026-12-17 15:11",
           "reason": "🚨 Thesen-Bruch: Momentum & Smart-Money erodiert (Alpha: 56/100, PCR: 1.58) ➔ Vorzeitiger Ausstieg"
+        },
+        {
+          "type": "BUY",
+          "symbol": "REL.L",
+          "name": "RELX PLC ORD 14 51/116P",
+          "product_type": "STOCK",
+          "shares": 0.2557,
+          "price": 3252.0,
+          "total": 833.14,
+          "date": "2026-12-18 18:26",
+          "reason": "🚨 Smart-Money Ausbruch (Alpha 61/100) | keine Optionsdaten | LexisNexis Risk Solutions Achieves FedRAMP Moderate Certification, Expanding Secure Cloud Capabilities for Fed | ⚖️ Tribunal (BUY): Der Titel erfuellt saemtliche Kriterien des Kurzfrist-Trading-Mandats. Es liegt keine fundamentale Schieflage vor (Altman-Z-Score bei 270.53, Piotroski bei 7/9), und die Datenabdeckung liegt mit 70% ueber dem Mindestwert von 50%. Der Alpha-Score von 71.2 sowie das positive News-Sentiment von 68 untermauern das Momentum."
         }
       ]
     },
@@ -2915,7 +2938,7 @@
           "reason": "⚡ Daytrade (+0.7% Spike, Score 85/100 [volu25 tren20 spik5 stop20 mark15]) | 1x Aktie | Risiko 10%",
           "derivative_type": "STOCK",
           "peak_price": 3.61,
-          "last_updated": "18:16:21"
+          "last_updated": "18:26:37"
         },
         "QBTS": {
           "symbol": "QBTS",
@@ -7529,7 +7552,6 @@
     "short_term_HUBS": "2026-12-02T23:36:56.038750+01:00",
     "long_term_HUBS": "2026-12-18T19:11:50.208063+01:00",
     "short_term_CHPT": "2026-12-04T21:31:48.793259+01:00",
-    "short_term_REL.L": "2026-12-16T23:31:47.373576+01:00",
     "long_term_STRK-USD": "2026-12-18T17:01:52.320143+01:00",
     "long_term_ZS=F": "2026-12-10T13:36:10.659969+01:00",
     "short_term_ISRG": "2026-12-11T11:01:50.569816+01:00",
