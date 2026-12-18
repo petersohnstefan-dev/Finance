@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-18 13:31:12",
+    "time_str": "13:31:12",
+    "data_age_min": 2.0,
+    "window_span_min": 4.2,
+    "symbol": "QS",
+    "direction": "LONG",
+    "trigger_price": 2.66,
+    "change_1min_pct": 0.61,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QS explodiert um +0.61% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-18 13:31:11",
+    "time_str": "13:31:11",
+    "data_age_min": 3.0,
+    "window_span_min": 5.2,
+    "symbol": "DNA",
+    "direction": "SHORT",
+    "trigger_price": 7.01,
+    "change_1min_pct": 1.04,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DNA stürzt um -1.04% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-18 13:25:49",
     "time_str": "13:25:49",
     "data_age_min": 0.4,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.74,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 WLD-USD stürzt um -1.09% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 07:21:19",
-    "time_str": "07:21:19",
-    "data_age_min": 3.3,
-    "window_span_min": 4.0,
-    "symbol": "STRK-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.04,
-    "change_1min_pct": 1.06,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD stürzt um -1.06% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 07:01:11",
-    "time_str": "07:01:11",
-    "data_age_min": 2.2,
-    "window_span_min": 5.0,
-    "symbol": "JUP-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.0,
-    "change_1min_pct": 96.29,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 JUP-USD stürzt um -96.29% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
