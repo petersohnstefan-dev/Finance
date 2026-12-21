@@ -728,43 +728,10 @@
   }
  },
  "SEDG": {
-  "fetched_ts": 1797260185.3715234,
+  "fetched_ts": 1797887490.4868772,
   "scores": {
-   "available": true,
-   "piotroski": 6,
-   "piotroski_detail": {
-    "ROA positiv": false,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": false,
-    "Liquiditätsgrad gestiegen": true,
-    "Keine Kapitalverwässerung": false,
-    "Bruttomarge gestiegen": true,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": -0.03,
-   "altman_detail": {
-    "X1": 0.429,
-    "X2": -0.657,
-    "X3": -0.174,
-    "X4": 0.681,
-    "X5": 0.543
-   },
-   "altman_not_applicable": false,
-   "sector": "Technology",
-   "beneish_m": -6.69,
-   "beneish_detail": {
-    "DSRI": 1.269,
-    "GMI": -5.872,
-    "AQI": 0.624,
-    "SGI": 1.314,
-    "DEPI": 1.536,
-    "SGAI": 0.565,
-    "LVGI": 0.992,
-    "TATA": -0.234
-   },
-   "computed_at": "2026-12-14"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "ZTS": {
