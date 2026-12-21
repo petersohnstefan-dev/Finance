@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-21 12:31:19",
+    "time_str": "12:31:19",
+    "data_age_min": 0.2,
+    "window_span_min": 5.1,
+    "symbol": "IBIT",
+    "direction": "SHORT",
+    "trigger_price": 25.44,
+    "change_1min_pct": 0.51,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IBIT stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-21 12:25:58",
     "time_str": "12:25:58",
     "data_age_min": 2.6,
@@ -635,18 +648,5 @@
     "vol_ratio": 0.73,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 WLD-USD explodiert um +1.50% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 22:55:48",
-    "time_str": "22:55:48",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "PYTH-USD",
-    "direction": "LONG",
-    "trigger_price": 0.04,
-    "change_1min_pct": 1.57,
-    "vol_ratio": 0.72,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PYTH-USD explodiert um +1.57% in 5 Min.! Momentum aktiv."
   }
 ]
