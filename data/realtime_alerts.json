@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-21 10:46:07",
+    "time_str": "10:46:07",
+    "data_age_min": 0.1,
+    "window_span_min": 5.1,
+    "symbol": "ORCL",
+    "direction": "SHORT",
+    "trigger_price": 126.5,
+    "change_1min_pct": 0.57,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ORCL stürzt um -0.57% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-21 10:46:02",
+    "time_str": "10:46:02",
+    "data_age_min": 0.1,
+    "window_span_min": 8.9,
+    "symbol": "TEM",
+    "direction": "LONG",
+    "trigger_price": 70.68,
+    "change_1min_pct": 0.74,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 TEM explodiert um +0.74% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-21 10:40:59",
     "time_str": "10:40:59",
     "data_age_min": 0.7,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MSTR explodiert um +0.63% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 22:45:58",
-    "time_str": "22:45:58",
-    "data_age_min": 0.6,
-    "window_span_min": 8.3,
-    "symbol": "FBTC",
-    "direction": "LONG",
-    "trigger_price": 39.84,
-    "change_1min_pct": 0.57,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FBTC explodiert um +0.57% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 22:45:58",
-    "time_str": "22:45:58",
-    "data_age_min": 2.0,
-    "window_span_min": 4.0,
-    "symbol": "JUP-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.0,
-    "change_1min_pct": 96.15,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 JUP-USD stürzt um -96.15% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
