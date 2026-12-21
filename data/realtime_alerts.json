@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-21 07:36:00",
+    "time_str": "07:36:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "INJ-USD",
+    "direction": "LONG",
+    "trigger_price": 5.05,
+    "change_1min_pct": 1.02,
+    "vol_ratio": 1.58,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INJ-USD explodiert um +1.02% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-21 07:26:01",
     "time_str": "07:26:01",
     "data_age_min": 4.0,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 QS stürzt um -1.06% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-18 22:25:59",
-    "time_str": "22:25:59",
-    "data_age_min": 4.5,
-    "window_span_min": 2.5,
-    "symbol": "ENPH",
-    "direction": "SHORT",
-    "trigger_price": 21.71,
-    "change_1min_pct": 0.85,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ENPH stürzt um -0.85% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
