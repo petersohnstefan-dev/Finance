@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-21 22:21:11",
+    "time_str": "22:21:11",
+    "data_age_min": 9.3,
+    "window_span_min": 8.9,
+    "symbol": "CB",
+    "direction": "LONG",
+    "trigger_price": 359.54,
+    "change_1min_pct": 1.17,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CB explodiert um +1.17% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-21 22:21:10",
+    "time_str": "22:21:10",
+    "data_age_min": 0.6,
+    "window_span_min": 6.5,
+    "symbol": "IBM",
+    "direction": "SHORT",
+    "trigger_price": 278.58,
+    "change_1min_pct": 1.0,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 IBM stürzt um -1.00% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-21 22:21:04",
+    "time_str": "22:21:04",
+    "data_age_min": 2.1,
+    "window_span_min": 4.0,
+    "symbol": "JUP-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.42,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 JUP-USD stürzt um -1.42% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-21 22:16:05",
     "time_str": "22:16:05",
     "data_age_min": 0.4,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.36,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 AVGO explodiert um +0.53% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-21 21:55:50",
-    "time_str": "21:55:50",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "PL",
-    "direction": "LONG",
-    "trigger_price": 14.12,
-    "change_1min_pct": 0.78,
-    "vol_ratio": 1.19,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PL explodiert um +0.78% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-21 21:55:49",
-    "time_str": "21:55:49",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "CELH",
-    "direction": "LONG",
-    "trigger_price": 33.96,
-    "change_1min_pct": 1.52,
-    "vol_ratio": 1.81,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CELH explodiert um +1.52% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-21 21:55:49",
-    "time_str": "21:55:49",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "INCY",
-    "direction": "SHORT",
-    "trigger_price": 116.36,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 1.78,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 INCY stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
