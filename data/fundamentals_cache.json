@@ -817,10 +817,43 @@
   }
  },
  "AMAT": {
-  "fetched_ts": 1796826699.8906395,
+  "fetched_ts": 1797949916.9670084,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": null,
+   "piotroski_detail": {
+    "ROA positiv": null,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": null,
+    "Cashflow > Gewinn (keine Accruals)": null,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": null,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 12.22,
+   "altman_detail": {
+    "X1": 0.355,
+    "X2": 1.521,
+    "X3": null,
+    "X4": 14.53,
+    "X5": 0.949
+   },
+   "altman_not_applicable": false,
+   "sector": "Technology",
+   "beneish_m": null,
+   "beneish_detail": {
+    "DSRI": 0.8158399413958696,
+    "GMI": null,
+    "AQI": 1.0590718014602627,
+    "SGI": 1.2142554991539762,
+    "DEPI": 1.2189439620180167,
+    "SGAI": null,
+    "LVGI": 0.9837317368814337,
+    "TATA": null
+   },
+   "computed_at": "2026-12-22"
   }
  },
  "CRSP": {
@@ -1969,10 +2002,43 @@
   }
  },
  "NVAX": {
-  "fetched_ts": 1797339981.271219,
+  "fetched_ts": 1797949914.729989,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 6,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": false,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": false,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": -2.07,
+   "altman_detail": {
+    "X1": 0.441,
+    "X2": -3.883,
+    "X3": 0.395,
+    "X4": 0.963,
+    "X5": 0.955
+   },
+   "altman_not_applicable": false,
+   "sector": "Healthcare",
+   "beneish_m": 0.82,
+   "beneish_detail": {
+    "DSRI": 0.597,
+    "GMI": 0.752,
+    "AQI": 1.846,
+    "SGI": 1.647,
+    "DEPI": 0.48,
+    "SGAI": 0.284,
+    "LVGI": 0.705,
+    "TATA": 0.582
+   },
+   "computed_at": "2026-12-22"
   }
  },
  "TAN": {
@@ -2196,10 +2262,43 @@
   }
  },
  "INTC": {
-  "fetched_ts": 1797345100.944138,
+  "fetched_ts": 1797949913.1665096,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 6,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 2.9,
+   "altman_detail": {
+    "X1": 0.152,
+    "X2": 0.232,
+    "X3": 0.013,
+    "X4": 3.507,
+    "X5": 0.25
+   },
+   "altman_not_applicable": false,
+   "sector": "Technology",
+   "beneish_m": -2.61,
+   "beneish_detail": {
+    "DSRI": 1.109,
+    "GMI": 0.94,
+    "AQI": 0.876,
+    "SGI": 0.995,
+    "DEPI": 0.954,
+    "SGAI": 0.844,
+    "LVGI": 0.858,
+    "TATA": -0.046
+   },
+   "computed_at": "2026-12-22"
   }
  },
  "CI": {
