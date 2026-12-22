@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-22 17:31:12",
+    "time_str": "17:31:12",
+    "data_age_min": 1.2,
+    "window_span_min": 5.0,
+    "symbol": "CHPT",
+    "direction": "SHORT",
+    "trigger_price": 12.52,
+    "change_1min_pct": 0.56,
+    "vol_ratio": 0.89,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CHPT stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-22 17:31:10",
+    "time_str": "17:31:10",
+    "data_age_min": 10.2,
+    "window_span_min": 5.0,
+    "symbol": "PL=F",
+    "direction": "SHORT",
+    "trigger_price": 1311.3,
+    "change_1min_pct": 0.52,
+    "vol_ratio": 0.91,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PL=F stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-22 17:25:59",
     "time_str": "17:25:59",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.08,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 BKSY stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 16:51:08",
-    "time_str": "16:51:08",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "QBTS",
-    "direction": "SHORT",
-    "trigger_price": 9.8,
-    "change_1min_pct": 0.71,
-    "vol_ratio": 0.31,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QBTS stürzt um -0.71% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 16:51:07",
-    "time_str": "16:51:07",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "ELF",
-    "direction": "SHORT",
-    "trigger_price": 97.02,
-    "change_1min_pct": 0.7,
-    "vol_ratio": 0.74,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ELF stürzt um -0.70% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
