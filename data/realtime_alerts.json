@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-22 07:35:54",
+    "time_str": "07:35:54",
+    "data_age_min": 1.9,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.05,
+    "change_1min_pct": 1.15,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD explodiert um +1.15% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-22 07:21:06",
     "time_str": "07:21:06",
     "data_age_min": 1.1,
@@ -635,18 +648,5 @@
     "vol_ratio": 10.0,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 TXN explodiert um +1.05% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-21 22:01:30",
-    "time_str": "22:01:30",
-    "data_age_min": 2.5,
-    "window_span_min": 5.0,
-    "symbol": "UBER",
-    "direction": "SHORT",
-    "trigger_price": 60.42,
-    "change_1min_pct": 0.51,
-    "vol_ratio": 3.65,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 UBER stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
