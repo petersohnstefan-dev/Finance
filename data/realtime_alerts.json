@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-22 09:05:56",
+    "time_str": "09:05:56",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "INVE-B.ST",
+    "direction": "LONG",
+    "trigger_price": 422.2,
+    "change_1min_pct": 0.58,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INVE-B.ST explodiert um +0.58% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-22 09:05:56",
+    "time_str": "09:05:56",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "DSV.CO",
+    "direction": "SHORT",
+    "trigger_price": 1400.5,
+    "change_1min_pct": 0.53,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DSV.CO stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-22 08:55:48",
     "time_str": "08:55:48",
     "data_age_min": 2.8,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MDB stürzt um -0.65% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-21 22:06:25",
-    "time_str": "22:06:25",
-    "data_age_min": 0.0,
-    "window_span_min": 5.4,
-    "symbol": "COIN",
-    "direction": "SHORT",
-    "trigger_price": 96.05,
-    "change_1min_pct": 0.79,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 COIN stürzt um -0.79% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-21 22:06:25",
-    "time_str": "22:06:25",
-    "data_age_min": 0.9,
-    "window_span_min": 4.6,
-    "symbol": "PLTR",
-    "direction": "SHORT",
-    "trigger_price": 206.1,
-    "change_1min_pct": 0.51,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PLTR stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
