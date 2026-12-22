@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-22 22:45:58",
+    "time_str": "22:45:58",
+    "data_age_min": 1.8,
+    "window_span_min": 2.1,
+    "symbol": "ADBE",
+    "direction": "SHORT",
+    "trigger_price": 204.0,
+    "change_1min_pct": 1.05,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ADBE stürzt um -1.05% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-22 22:45:53",
+    "time_str": "22:45:53",
+    "data_age_min": 3.2,
+    "window_span_min": 8.7,
+    "symbol": "XLU",
+    "direction": "LONG",
+    "trigger_price": 43.18,
+    "change_1min_pct": 0.5,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 XLU explodiert um +0.50% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-22 22:41:09",
     "time_str": "22:41:09",
     "data_age_min": 0.1,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.96,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ACHR stürzt um -1.03% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 21:55:50",
-    "time_str": "21:55:50",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "PATH",
-    "direction": "LONG",
-    "trigger_price": 9.05,
-    "change_1min_pct": 0.61,
-    "vol_ratio": 2.1,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PATH explodiert um +0.61% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 21:55:49",
-    "time_str": "21:55:49",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "BMRN",
-    "direction": "LONG",
-    "trigger_price": 63.51,
-    "change_1min_pct": 0.53,
-    "vol_ratio": 1.7,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BMRN explodiert um +0.53% in 5 Min.! Momentum aktiv."
   }
 ]
