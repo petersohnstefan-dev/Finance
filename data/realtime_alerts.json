@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-22 20:01:25",
+    "time_str": "20:01:25",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "SES",
+    "direction": "SHORT",
+    "trigger_price": 0.4,
+    "change_1min_pct": 1.41,
+    "vol_ratio": 0.51,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SES stürzt um -1.41% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-22 20:01:25",
+    "time_str": "20:01:25",
+    "data_age_min": 1.4,
+    "window_span_min": 5.0,
+    "symbol": "MNTS",
+    "direction": "LONG",
+    "trigger_price": 1.72,
+    "change_1min_pct": 1.18,
+    "vol_ratio": 0.25,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MNTS explodiert um +1.18% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-22 20:01:23",
+    "time_str": "20:01:23",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "PACB",
+    "direction": "LONG",
+    "trigger_price": 1.59,
+    "change_1min_pct": 0.96,
+    "vol_ratio": 0.22,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PACB explodiert um +0.96% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-22 19:51:12",
     "time_str": "19:51:12",
     "data_age_min": 2.2,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.58,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 CHPT explodiert um +0.62% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 18:26:05",
-    "time_str": "18:26:05",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "FSLR",
-    "direction": "SHORT",
-    "trigger_price": 152.35,
-    "change_1min_pct": 0.65,
-    "vol_ratio": 1.35,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FSLR stürzt um -0.65% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 18:26:04",
-    "time_str": "18:26:04",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "ARRY",
-    "direction": "SHORT",
-    "trigger_price": 3.86,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 0.38,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ARRY stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 18:26:04",
-    "time_str": "18:26:04",
-    "data_age_min": 3.1,
-    "window_span_min": 2.0,
-    "symbol": "BLNK",
-    "direction": "LONG",
-    "trigger_price": 6.04,
-    "change_1min_pct": 1.17,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BLNK explodiert um +1.17% in 5 Min.! Momentum aktiv."
   }
 ]
