@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-22 22:26:01",
+    "time_str": "22:26:01",
+    "data_age_min": 2.3,
+    "window_span_min": 4.8,
+    "symbol": "RUN",
+    "direction": "LONG",
+    "trigger_price": 7.91,
+    "change_1min_pct": 0.51,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RUN explodiert um +0.51% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-22 22:26:00",
+    "time_str": "22:26:00",
+    "data_age_min": 0.7,
+    "window_span_min": 4.3,
+    "symbol": "SRPT",
+    "direction": "LONG",
+    "trigger_price": 13.53,
+    "change_1min_pct": 0.97,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SRPT explodiert um +0.97% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-22 22:20:58",
     "time_str": "22:20:58",
     "data_age_min": 1.1,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 STRK-USD explodiert um +1.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 21:51:06",
-    "time_str": "21:51:06",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "NOW",
-    "direction": "LONG",
-    "trigger_price": 78.57,
-    "change_1min_pct": 0.56,
-    "vol_ratio": 1.65,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NOW explodiert um +0.56% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 21:51:02",
-    "time_str": "21:51:02",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "BKSY",
-    "direction": "SHORT",
-    "trigger_price": 18.99,
-    "change_1min_pct": 0.91,
-    "vol_ratio": 0.72,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BKSY stürzt um -0.91% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
