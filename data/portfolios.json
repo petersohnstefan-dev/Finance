@@ -2962,51 +2962,8 @@
       ]
     },
     "day_trading": {
-      "cash": 3561.0941772521082,
-      "positions": {
-        "CL=F": {
-          "symbol": "CL=F",
-          "name": "Crude Oil Feb 27",
-          "shares": 2.6871,
-          "buy_price": 84.158,
-          "current_price": 84.34,
-          "buy_date": "2026-12-22 14:11",
-          "stop_loss": 75.591,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+0.7% Spike, Score 75/100 [volu25 tren10 spik5 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "last_updated": "20:56:27",
-          "peak_price": 84.96
-        },
-        "SEDG": {
-          "symbol": "SEDG",
-          "name": "SolarEdge Technologies, Inc.",
-          "shares": 17.369,
-          "buy_price": 20.8316,
-          "current_price": 20.6,
-          "buy_date": "2026-12-22 15:32",
-          "stop_loss": 18.711,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+2.3% Spike, Score 75/100 [volu0 tren20 spik20 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 20.89,
-          "last_updated": "20:56:27"
-        },
-        "INTC": {
-          "symbol": "INTC",
-          "name": "Intel Corporation",
-          "shares": 6.4357,
-          "buy_price": 56.2022,
-          "current_price": 56.6,
-          "buy_date": "2026-12-22 15:47",
-          "stop_loss": 50.481,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.5% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 56.81,
-          "last_updated": "20:56:27"
-        }
-      },
+      "cash": 4504.888827184108,
+      "positions": {},
       "history": [
         {
           "type": "BUY",
@@ -7690,6 +7647,48 @@
           "total": 361.7,
           "date": "2026-12-22 15:47",
           "reason": "⚡ Daytrade (+1.5% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%"
+        },
+        {
+          "type": "SELL",
+          "symbol": "CL=F",
+          "name": "Crude Oil Feb 27",
+          "product_type": "STOCK",
+          "shares": 2.6871,
+          "buy_price": 84.158,
+          "sell_price": 84.1713,
+          "total": 226.18,
+          "pnl": 0.04,
+          "pnl_pct": 0.02,
+          "date": "2026-12-22 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+0.2%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "SEDG",
+          "name": "SolarEdge Technologies, Inc.",
+          "product_type": "STOCK",
+          "shares": 17.369,
+          "buy_price": 20.8316,
+          "sell_price": 20.5588,
+          "total": 357.09,
+          "pnl": -4.74,
+          "pnl_pct": -1.31,
+          "date": "2026-12-22 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (-1.1%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "INTC",
+          "name": "Intel Corporation",
+          "product_type": "STOCK",
+          "shares": 6.4357,
+          "buy_price": 56.2022,
+          "sell_price": 56.4868,
+          "total": 363.53,
+          "pnl": 1.83,
+          "pnl_pct": 0.51,
+          "date": "2026-12-22 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+0.7%) — Kein Übernacht-Risiko"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
