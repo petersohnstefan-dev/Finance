@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-23 21:16:04",
+    "time_str": "21:16:04",
+    "data_age_min": 1.1,
+    "window_span_min": 4.0,
+    "symbol": "CHPT",
+    "direction": "LONG",
+    "trigger_price": 12.94,
+    "change_1min_pct": 0.81,
+    "vol_ratio": 2.94,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CHPT explodiert um +0.81% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-23 21:16:03",
+    "time_str": "21:16:03",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "ARVN",
+    "direction": "LONG",
+    "trigger_price": 6.24,
+    "change_1min_pct": 0.81,
+    "vol_ratio": 1.2,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARVN explodiert um +0.81% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-23 21:11:03",
     "time_str": "21:11:03",
     "data_age_min": 0.1,
@@ -622,31 +648,5 @@
     "vol_ratio": 6.1,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 PENDLE-USD explodiert um +1.18% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 19:27:48",
-    "time_str": "19:27:48",
-    "data_age_min": 1.8,
-    "window_span_min": 6.0,
-    "symbol": "BKSY",
-    "direction": "SHORT",
-    "trigger_price": 18.16,
-    "change_1min_pct": 0.55,
-    "vol_ratio": 1.02,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BKSY stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 19:27:45",
-    "time_str": "19:27:45",
-    "data_age_min": 0.8,
-    "window_span_min": 5.0,
-    "symbol": "BONK-USD",
-    "direction": "LONG",
-    "trigger_price": 0.0,
-    "change_1min_pct": 1.04,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BONK-USD explodiert um +1.04% in 5 Min.! Momentum aktiv."
   }
 ]
