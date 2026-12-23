@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-23 20:46:23",
+    "time_str": "20:46:23",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "SEDG",
+    "direction": "LONG",
+    "trigger_price": 20.27,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 0.63,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SEDG explodiert um +0.55% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-23 20:46:23",
+    "time_str": "20:46:23",
+    "data_age_min": 0.4,
+    "window_span_min": 4.0,
+    "symbol": "BLNK",
+    "direction": "LONG",
+    "trigger_price": 5.9,
+    "change_1min_pct": 1.37,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BLNK explodiert um +1.37% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-23 20:46:23",
+    "time_str": "20:46:23",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "MNTS",
+    "direction": "SHORT",
+    "trigger_price": 1.74,
+    "change_1min_pct": 0.57,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MNTS stürzt um -0.57% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-23 20:41:03",
     "time_str": "20:41:03",
     "data_age_min": 1.1,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.96,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ARVN stürzt um -0.73% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 18:55:59",
-    "time_str": "18:55:59",
-    "data_age_min": 2.0,
-    "window_span_min": 5.0,
-    "symbol": "JUP-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.0,
-    "change_1min_pct": 95.3,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 JUP-USD stürzt um -95.30% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 18:51:02",
-    "time_str": "18:51:02",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "CHPT",
-    "direction": "LONG",
-    "trigger_price": 12.78,
-    "change_1min_pct": 0.95,
-    "vol_ratio": 0.9,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CHPT explodiert um +0.95% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 18:51:01",
-    "time_str": "18:51:01",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "LUNR",
-    "direction": "LONG",
-    "trigger_price": 10.3,
-    "change_1min_pct": 0.83,
-    "vol_ratio": 1.23,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 LUNR explodiert um +0.83% in 5 Min.! Momentum aktiv."
   }
 ]

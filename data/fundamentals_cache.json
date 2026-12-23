@@ -1594,7 +1594,7 @@
   }
  },
  "NET": {
-  "fetched_ts": 1797438987.1645896,
+  "fetched_ts": 1798055214.3698153,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
@@ -2920,7 +2920,7 @@
   }
  },
  "ZS": {
-  "fetched_ts": 1797438987.5051348,
+  "fetched_ts": 1798055214.8077872,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
@@ -3675,43 +3675,10 @@
   }
  },
  "AIR.DE": {
-  "fetched_ts": 1797267721.9431148,
+  "fetched_ts": 1798055216.4778683,
   "scores": {
-   "available": true,
-   "piotroski": 8,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": true,
-    "Verschuldung gesunken": true,
-    "Liquiditätsgrad gestiegen": true,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": false,
-    "Kapitalumschlag gestiegen": true
-   },
-   "altman_z": 1.91,
-   "altman_detail": {
-    "X1": 0.075,
-    "X2": 0.166,
-    "X3": 0.053,
-    "X4": 1.456,
-    "X5": 0.544
-   },
-   "altman_not_applicable": false,
-   "sector": "N/A",
-   "beneish_m": -2.55,
-   "beneish_detail": {
-    "DSRI": 0.972,
-    "GMI": 1.032,
-    "AQI": 0.925,
-    "SGI": 1.061,
-    "DEPI": 0.996,
-    "SGAI": 0.927,
-    "LVGI": 0.975,
-    "TATA": -0.022
-   },
-   "computed_at": "2026-12-14"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "LEG.DE": {
@@ -3766,6 +3733,13 @@
     "TATA": 0.02
    },
    "computed_at": "2026-12-21"
+  }
+ },
+ "RWE.DE": {
+  "fetched_ts": 1798055215.9794652,
+  "scores": {
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  }
 }
