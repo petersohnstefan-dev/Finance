@@ -3132,10 +3132,43 @@
   }
  },
  "TLX.DE": {
-  "fetched_ts": 1796400124.7761717,
+  "fetched_ts": 1798042001.1737697,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 9,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": null,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": null,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 0.6,
+   "altman_detail": {
+    "X1": null,
+    "X2": 0.068,
+    "X3": 0.029,
+    "X4": 0.228,
+    "X5": 0.268
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": null,
+   "beneish_detail": {
+    "DSRI": 0.9757626864045937,
+    "GMI": null,
+    "AQI": null,
+    "SGI": 1.0160045307714898,
+    "DEPI": null,
+    "SGAI": null,
+    "LVGI": null,
+    "TATA": -0.02480449522713949
+   },
+   "computed_at": "2026-12-23"
   }
  },
  "HM-B.ST": {
@@ -3450,7 +3483,7 @@
   }
  },
  "XLY": {
-  "fetched_ts": 1796211980.7913525,
+  "fetched_ts": 1798042002.0174277,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
