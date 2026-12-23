@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-23 09:01:23",
+    "time_str": "09:01:23",
+    "data_age_min": 1.4,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.06,
+    "change_1min_pct": 1.04,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -1.04% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-23 08:36:01",
     "time_str": "08:36:01",
     "data_age_min": 12.0,
@@ -635,18 +648,5 @@
     "vol_ratio": 2.27,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 IONQ explodiert um +0.60% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 22:01:24",
-    "time_str": "22:01:24",
-    "data_age_min": 0.1,
-    "window_span_min": 5.3,
-    "symbol": "COIN",
-    "direction": "LONG",
-    "trigger_price": 97.54,
-    "change_1min_pct": 0.59,
-    "vol_ratio": 3.32,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 COIN explodiert um +0.59% in 5 Min.! Momentum aktiv."
   }
 ]
