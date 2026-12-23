@@ -1223,7 +1223,7 @@
       "name": "📈 Mittelfristiges Trend- & Growth-Depot (1–6 Monate / Swing)",
       "strategy": "Mittelfristige Trendfolge auf Wachstumswerte über der 50-Tage-Linie, mit Gewinnsicherung per Trailing-Stop und aktiver Makro-Absicherung über einen Index-Short bei erhöhtem VIX.",
       "initial_cash": 10000.0,
-      "cash": 6780.237205681399,
+      "cash": 4775.237205681399,
       "positions": {
         "BATS.L": {
           "symbol": "BATS.L",
@@ -1238,6 +1238,18 @@
           "derivative_type": "STOCK",
           "peak_price": 4687.356,
           "last_updated": "22:51:36"
+        },
+        "HOOD": {
+          "symbol": "HOOD",
+          "name": "Robinhood Markets, Inc.",
+          "shares": 26.5569,
+          "buy_price": 75.4606,
+          "current_price": 75.31,
+          "buy_date": "2026-12-23 07:01",
+          "stop_loss": 67.779,
+          "take_profit": null,
+          "reason": "📈 Growth & Smart Money (Alpha: 62/100, News: 56/100) | ⚖️ Tribunal (BUY): Die Faktenlage zeigt eine solide Fundamentaldatenbasis mit einem Piotroski-Score von 6/9, einer starken Eigenkapitalrendite (ROE) von 21.45% und einem hohen Analystenpotenzial von rund 53.9%. Die Datenabdeckung liegt mit 70% über der kritischen Mindestgrenze von 50%, und im Depot befindet sich aktuell keine Sektorüberschneidung mit 'Financial Services' (nur BATS.L ist vorhanden). Die Ausschlusskriterien für eine Ablehnung greifen somit nicht.",
+          "derivative_type": "STOCK"
         }
       },
       "history": [
@@ -2693,6 +2705,17 @@
           "pnl_pct": 17.13,
           "date": "2026-12-15 15:56",
           "reason": "🎯 Mittelfrist-Trailing-Stop gegriffen (+17.4% Gewinn gesichert)"
+        },
+        {
+          "type": "BUY",
+          "symbol": "HOOD",
+          "name": "Robinhood Markets, Inc.",
+          "product_type": "STOCK",
+          "shares": 26.5569,
+          "price": 75.31,
+          "total": 2004.0,
+          "date": "2026-12-23 07:01",
+          "reason": "📈 Growth & Smart Money (Alpha: 62/100, News: 56/100) | ⚖️ Tribunal (BUY): Die Faktenlage zeigt eine solide Fundamentaldatenbasis mit einem Piotroski-Score von 6/9, einer starken Eigenkapitalrendite (ROE) von 21.45% und einem hohen Analystenpotenzial von rund 53.9%. Die Datenabdeckung liegt mit 70% über der kritischen Mindestgrenze von 50%, und im Depot befindet sich aktuell keine Sektorüberschneidung mit 'Financial Services' (nur BATS.L ist vorhanden). Die Ausschlusskriterien für eine Ablehnung greifen somit nicht."
         }
       ]
     },
@@ -7751,7 +7774,7 @@
     "long_term_RUNE-USD": "2026-12-02T16:51:19.839403+01:00",
     "long_term_CT=F": "2026-12-16T11:36:22.157094+01:00",
     "short_term_HUBS": "2026-12-02T23:36:56.038750+01:00",
-    "long_term_HUBS": "2026-12-23T04:56:03.815743+01:00",
+    "long_term_HUBS": "2026-12-23T11:01:43.258408+01:00",
     "short_term_CHPT": "2026-12-04T21:31:48.793259+01:00",
     "long_term_STRK-USD": "2026-12-18T17:01:52.320143+01:00",
     "long_term_ZS=F": "2026-12-21T14:06:33.554413+01:00",
@@ -7762,8 +7785,7 @@
     "short_term_REGN": "2026-12-18T11:06:29.337869+01:00",
     "short_term_ABT": "2026-12-21T22:46:43.804776+01:00",
     "short_term_SPGI": "2026-12-21T21:41:52.621622+01:00",
-    "short_term_VKTX": "2026-12-21T19:51:39.011039+01:00",
-    "medium_term_HOOD": "2026-12-22T01:21:38.382323+01:00"
+    "short_term_VKTX": "2026-12-21T19:51:39.011039+01:00"
   },
   "daily_limit_waivers": {
     "day_trading": [
