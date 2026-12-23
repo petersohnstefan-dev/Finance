@@ -1237,7 +1237,7 @@
           "reason": "📈 Growth & Smart Money (Alpha: 73/100, News: 75/100) | ⚖️ Tribunal (BUY): Der Kandidat erfüllt sowohl die Anforderungen an die Trendstärke (RSI 60.19, Gesamt-Score 94) als auch an die fundamentale Solidität (Piotroski 7/9, Altman-Z 99.70 in der Safe Zone). Die Datenabdeckung liegt mit 70% über der kritischen Mindestgrenze von 50%, und keines der Ausschlusskriterien (wie Klumpenrisiko, Distress-Zone oder reines Momentum ohne Fundamentaldaten) trifft zu.",
           "derivative_type": "STOCK",
           "peak_price": 4687.356,
-          "last_updated": "07:51:42"
+          "last_updated": "08:06:09"
         },
         "HOOD": {
           "symbol": "HOOD",
@@ -1250,7 +1250,7 @@
           "take_profit": null,
           "reason": "📈 Growth & Smart Money (Alpha: 62/100, News: 56/100) | ⚖️ Tribunal (BUY): Die Faktenlage zeigt eine solide Fundamentaldatenbasis mit einem Piotroski-Score von 6/9, einer starken Eigenkapitalrendite (ROE) von 21.45% und einem hohen Analystenpotenzial von rund 53.9%. Die Datenabdeckung liegt mit 70% über der kritischen Mindestgrenze von 50%, und im Depot befindet sich aktuell keine Sektorüberschneidung mit 'Financial Services' (nur BATS.L ist vorhanden). Die Ausschlusskriterien für eine Ablehnung greifen somit nicht.",
           "derivative_type": "STOCK",
-          "last_updated": "07:31:50",
+          "last_updated": "08:06:09",
           "peak_price": 75.4606
         }
       },
@@ -2987,8 +2987,21 @@
       ]
     },
     "day_trading": {
-      "cash": 4504.888827184108,
-      "positions": {},
+      "cash": 4141.335374372331,
+      "positions": {
+        "INJ-USD": {
+          "symbol": "INJ-USD",
+          "name": "Injective USD",
+          "shares": 73.2502,
+          "buy_price": 4.9495,
+          "current_price": 4.92,
+          "buy_date": "2026-12-23 08:06",
+          "stop_loss": 4.428,
+          "take_profit": null,
+          "reason": "⚡ Daytrade (+1.4% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
+          "derivative_type": "STOCK"
+        }
+      },
       "history": [
         {
           "type": "BUY",
@@ -7714,6 +7727,17 @@
           "pnl_pct": 0.51,
           "date": "2026-12-22 21:01",
           "reason": "🛡️ EOD Pflichtverkauf (+0.7%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "BUY",
+          "symbol": "INJ-USD",
+          "name": "Injective USD",
+          "product_type": "STOCK",
+          "shares": 73.2502,
+          "price": 4.92,
+          "total": 362.55,
+          "date": "2026-12-23 08:06",
+          "reason": "⚡ Daytrade (+1.4% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",

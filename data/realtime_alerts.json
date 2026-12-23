@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-23 08:05:47",
+    "time_str": "08:05:47",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "INJ-USD",
+    "direction": "SHORT",
+    "trigger_price": 4.92,
+    "change_1min_pct": 1.36,
+    "vol_ratio": 0.26,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INJ-USD stürzt um -1.36% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-23 07:16:00",
     "time_str": "07:16:00",
     "data_age_min": 3.0,
@@ -635,18 +648,5 @@
     "vol_ratio": 2.54,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 TXN explodiert um +0.55% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-22 21:55:53",
-    "time_str": "21:55:53",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "INTC",
-    "direction": "LONG",
-    "trigger_price": 56.89,
-    "change_1min_pct": 0.78,
-    "vol_ratio": 1.99,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 INTC explodiert um +0.78% in 5 Min.! Momentum aktiv."
   }
 ]
