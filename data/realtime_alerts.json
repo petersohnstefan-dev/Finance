@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-23 17:01:26",
+    "time_str": "17:01:26",
+    "data_age_min": 1.5,
+    "window_span_min": 6.0,
+    "symbol": "BLNK",
+    "direction": "SHORT",
+    "trigger_price": 5.39,
+    "change_1min_pct": 0.83,
+    "vol_ratio": 0.16,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BLNK stürzt um -0.83% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-23 17:01:26",
+    "time_str": "17:01:26",
+    "data_age_min": 0.5,
+    "window_span_min": 5.0,
+    "symbol": "BKSY",
+    "direction": "LONG",
+    "trigger_price": 18.56,
+    "change_1min_pct": 0.51,
+    "vol_ratio": 1.11,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BKSY explodiert um +0.51% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-23 16:55:51",
     "time_str": "16:55:51",
     "data_age_min": 0.9,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.87,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SEDG stürzt um -0.62% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 16:21:05",
-    "time_str": "16:21:05",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "ARRY",
-    "direction": "SHORT",
-    "trigger_price": 3.79,
-    "change_1min_pct": 0.79,
-    "vol_ratio": 0.28,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ARRY stürzt um -0.79% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 16:21:05",
-    "time_str": "16:21:05",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "BLNK",
-    "direction": "SHORT",
-    "trigger_price": 5.32,
-    "change_1min_pct": 0.91,
-    "vol_ratio": 0.43,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BLNK stürzt um -0.91% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
