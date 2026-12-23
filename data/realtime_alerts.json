@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-23 22:16:05",
+    "time_str": "22:16:05",
+    "data_age_min": 4.6,
+    "window_span_min": 8.5,
+    "symbol": "TOST",
+    "direction": "SHORT",
+    "trigger_price": 33.85,
+    "change_1min_pct": 0.59,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 TOST stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-23 22:16:04",
+    "time_str": "22:16:04",
+    "data_age_min": 7.3,
+    "window_span_min": 8.8,
+    "symbol": "ARVN",
+    "direction": "SHORT",
+    "trigger_price": 6.19,
+    "change_1min_pct": 0.64,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ARVN stürzt um -0.64% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-23 22:10:57",
     "time_str": "22:10:57",
     "data_age_min": 4.6,
@@ -622,31 +648,5 @@
     "vol_ratio": 1.29,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MRNA explodiert um +1.07% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 21:55:58",
-    "time_str": "21:55:58",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "URA",
-    "direction": "SHORT",
-    "trigger_price": 30.5,
-    "change_1min_pct": 0.54,
-    "vol_ratio": 3.55,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 URA stürzt um -0.54% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 21:55:57",
-    "time_str": "21:55:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "SOXX",
-    "direction": "LONG",
-    "trigger_price": 143.15,
-    "change_1min_pct": 0.62,
-    "vol_ratio": 3.34,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SOXX explodiert um +0.62% in 5 Min.! Momentum aktiv."
   }
 ]
