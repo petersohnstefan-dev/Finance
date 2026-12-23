@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-23 19:27:48",
+    "time_str": "19:27:48",
+    "data_age_min": 1.8,
+    "window_span_min": 6.0,
+    "symbol": "BKSY",
+    "direction": "SHORT",
+    "trigger_price": 18.16,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 1.02,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BKSY stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-23 19:27:45",
+    "time_str": "19:27:45",
+    "data_age_min": 0.8,
+    "window_span_min": 5.0,
+    "symbol": "BONK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.04,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BONK-USD explodiert um +1.04% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-23 19:25:59",
     "time_str": "19:25:59",
     "data_age_min": 1.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 2.21,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SYM stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 17:55:55",
-    "time_str": "17:55:55",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "NVCR",
-    "direction": "LONG",
-    "trigger_price": 13.04,
-    "change_1min_pct": 0.62,
-    "vol_ratio": 3.61,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 NVCR explodiert um +0.62% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 17:55:53",
-    "time_str": "17:55:53",
-    "data_age_min": 1.9,
-    "window_span_min": 5.0,
-    "symbol": "STRK-USD",
-    "direction": "LONG",
-    "trigger_price": 0.06,
-    "change_1min_pct": 1.06,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD explodiert um +1.06% in 5 Min.! Momentum aktiv."
   }
 ]
