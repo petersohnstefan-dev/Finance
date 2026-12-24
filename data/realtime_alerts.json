@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-24 12:56:00",
+    "time_str": "12:56:00",
+    "data_age_min": 2.0,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.06,
+    "change_1min_pct": 1.69,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD explodiert um +1.69% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-24 12:55:59",
+    "time_str": "12:55:59",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "INJ-USD",
+    "direction": "LONG",
+    "trigger_price": 5.36,
+    "change_1min_pct": 1.23,
+    "vol_ratio": 4.03,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 INJ-USD explodiert um +1.23% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-24 12:46:06",
     "time_str": "12:46:06",
     "data_age_min": 2.1,
@@ -622,31 +648,5 @@
     "vol_ratio": 4.0,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 KVYO explodiert um +0.56% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 22:01:18",
-    "time_str": "22:01:18",
-    "data_age_min": 2.3,
-    "window_span_min": 5.0,
-    "symbol": "S",
-    "direction": "LONG",
-    "trigger_price": 34.33,
-    "change_1min_pct": 0.51,
-    "vol_ratio": 5.34,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 S explodiert um +0.51% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 22:01:18",
-    "time_str": "22:01:18",
-    "data_age_min": 2.3,
-    "window_span_min": 5.0,
-    "symbol": "HUBS",
-    "direction": "LONG",
-    "trigger_price": 157.14,
-    "change_1min_pct": 0.56,
-    "vol_ratio": 8.95,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 HUBS explodiert um +0.56% in 5 Min.! Momentum aktiv."
   }
 ]
