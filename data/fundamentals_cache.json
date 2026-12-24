@@ -2764,7 +2764,7 @@
   }
  },
  "XLU": {
-  "fetched_ts": 1796305879.6670754,
+  "fetched_ts": 1798098704.6308768,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
@@ -2997,10 +2997,43 @@
   }
  },
  "PEP": {
-  "fetched_ts": 1791453713.0886557,
+  "fetched_ts": 1798098706.5244462,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 5,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": false,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": false,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 3.43,
+   "altman_detail": {
+    "X1": -0.045,
+    "X2": 0.678,
+    "X3": 0.106,
+    "X4": 2.192,
+    "X5": 0.875
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.56,
+   "beneish_detail": {
+    "DSRI": 1.068,
+    "GMI": 1.007,
+    "AQI": 1.014,
+    "SGI": 1.023,
+    "DEPI": 0.981,
+    "SGAI": 0.983,
+    "LVGI": 1.011,
+    "TATA": -0.035
+   },
+   "computed_at": "2026-12-24"
   }
  },
  "JOBY": {
