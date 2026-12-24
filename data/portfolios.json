@@ -2987,51 +2987,8 @@
       ]
     },
     "day_trading": {
-      "cash": 3413.2017358063385,
-      "positions": {
-        "INJ-USD": {
-          "symbol": "INJ-USD",
-          "name": "Injective USD",
-          "shares": 67.1226,
-          "buy_price": 5.3868,
-          "current_price": 5.14,
-          "buy_date": "2026-12-24 12:56",
-          "stop_loss": 4.824,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.2% Spike, Score 85/100 [volu25 tren10 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 5.3868,
-          "last_updated": "20:46:31"
-        },
-        "HOOD": {
-          "symbol": "HOOD",
-          "name": "Robinhood Markets, Inc.",
-          "shares": 4.6188,
-          "buy_price": 77.8855,
-          "current_price": 76.64,
-          "buy_date": "2026-12-24 15:32",
-          "stop_loss": 69.957,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.8% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 77.8855,
-          "last_updated": "20:46:31"
-        },
-        "KVYO": {
-          "symbol": "KVYO",
-          "name": "Klaviyo, Inc. Series A",
-          "shares": 18.9439,
-          "buy_price": 18.9879,
-          "current_price": 19.3,
-          "buy_date": "2026-12-24 15:47",
-          "stop_loss": 17.055,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+2.5% Spike, Score 75/100 [volu0 tren20 spik20 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 19.3,
-          "last_updated": "20:46:31"
-        }
-      },
+      "cash": 4471.649746782338,
+      "positions": {},
       "history": [
         {
           "type": "BUY",
@@ -7865,6 +7822,48 @@
           "total": 359.7,
           "date": "2026-12-24 15:47",
           "reason": "⚡ Daytrade (+2.5% Spike, Score 75/100 [volu0 tren20 spik20 stop20 mark15]) | 1x Aktie | Risiko 10%"
+        },
+        {
+          "type": "SELL",
+          "symbol": "INJ-USD",
+          "name": "Injective USD",
+          "product_type": "STOCK",
+          "shares": 67.1226,
+          "buy_price": 5.3868,
+          "sell_price": 5.1143,
+          "total": 343.29,
+          "pnl": -18.29,
+          "pnl_pct": -5.06,
+          "date": "2026-12-24 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (-4.6%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "HOOD",
+          "name": "Robinhood Markets, Inc.",
+          "product_type": "STOCK",
+          "shares": 4.6188,
+          "buy_price": 77.8855,
+          "sell_price": 76.4867,
+          "total": 353.28,
+          "pnl": -6.46,
+          "pnl_pct": -1.8,
+          "date": "2026-12-24 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (-1.6%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "KVYO",
+          "name": "Klaviyo, Inc. Series A",
+          "product_type": "STOCK",
+          "shares": 18.9439,
+          "buy_price": 18.9879,
+          "sell_price": 19.2614,
+          "total": 364.89,
+          "pnl": 5.18,
+          "pnl_pct": 1.44,
+          "date": "2026-12-24 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+1.6%) — Kein Übernacht-Risiko"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
