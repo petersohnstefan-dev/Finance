@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-24 07:11:04",
+    "time_str": "07:11:04",
+    "data_age_min": 2.1,
+    "window_span_min": 4.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.06,
+    "change_1min_pct": 1.01,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -1.01% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-24 00:22:34",
     "time_str": "00:22:34",
     "data_age_min": 11.3,
@@ -635,18 +648,5 @@
     "vol_ratio": 2.97,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 AMAT explodiert um +0.76% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-23 21:56:04",
-    "time_str": "21:56:04",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "CSCO",
-    "direction": "SHORT",
-    "trigger_price": 131.03,
-    "change_1min_pct": 0.51,
-    "vol_ratio": 5.45,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CSCO stürzt um -0.51% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
