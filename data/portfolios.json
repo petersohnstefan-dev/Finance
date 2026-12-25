@@ -34,7 +34,7 @@
           "reason": "🚨 Smart-Money Ausbruch (Alpha 61/100) | keine Optionsdaten | LexisNexis Risk Solutions Achieves FedRAMP Moderate Certification, Expanding Secure Cloud Capabilities for Fed | ⚖️ Tribunal (BUY): Der Titel erfuellt saemtliche Kriterien des Kurzfrist-Trading-Mandats. Es liegt keine fundamentale Schieflage vor (Altman-Z-Score bei 270.53, Piotroski bei 7/9), und die Datenabdeckung liegt mit 70% ueber dem Mindestwert von 50%. Der Alpha-Score von 71.2 sowie das positive News-Sentiment von 68 untermauern das Momentum.",
           "derivative_type": "STOCK",
           "peak_price": 3360.0,
-          "last_updated": "15:06:37"
+          "last_updated": "15:51:34"
         },
         "PFV.DE": {
           "symbol": "PFV.DE",
@@ -48,7 +48,7 @@
           "reason": "🚨 Smart-Money Ausbruch (Alpha 63/100) | keine Optionsdaten | Séché Environnement: Proposed acquisition of Flamme Group | ⚖️ Tribunal (BUY): Das Kurzfrist-Mandat wird durch einen extrem starken Kurzfrist-Score von 95 und ein Alpha-Signal von 68.8 gestützt. Fundamentale Schieflagen sind als Ausschlussgrund klar widerlegt (Altman-Z bei 4.56 in der Safe Zone und Piotroski bei 8/9). Die Datenabdeckung liegt mit 70% über der Mindestgrenze von 50%, und das News-Sentiment ist positiv.",
           "derivative_type": "STOCK",
           "peak_price": 169.2,
-          "last_updated": "15:06:37"
+          "last_updated": "15:51:34"
         },
         "ABT": {
           "symbol": "ABT",
@@ -62,7 +62,7 @@
           "reason": "🚨 Smart-Money Ausbruch (Alpha 56/100) | keine Optionsdaten | Abbott (ABT) Rises Higher Than Market: Key Facts | ⚖️ Tribunal (BUY): Das Mandat verlangt kurzfristiges Trading über Tage bis Wochen. Abbott (ABT) zeigt einen starken Alpha-Score von 66.3, einen hohen Gesamt-Score von 89 und ein positives News-Sentiment von 62. Fundamentale Ausschlussgründe liegen nicht vor: Der Altman-Z-Score von 5.00 signalisiert keine Insolvenzgefahr, der Piotroski-Score steht bei soliden 6 von 9 und der Beneish-M-Score ist unauffällig. Die Datenabdeckung liegt mit 70% über der geforderten Mindestgrenze von 50%, und es besteht kein Klumpenrisiko im Sektor Healthcare (bisherige Positionen: IBM, REL.L, PFV.DE). Daher sind die Voraussetzungen für eine Freigabe erfüllt.",
           "derivative_type": "STOCK",
           "peak_price": 108.2461,
-          "last_updated": "15:06:37"
+          "last_updated": "15:51:34"
         }
       },
       "history": [
@@ -2763,7 +2763,7 @@
           "take_profit": null,
           "reason": "Gold: Makro-Wertspeicher & Inflationsschutz im Bullenmarkt",
           "derivative_type": "STOCK",
-          "last_updated": "15:06:37",
+          "last_updated": "15:51:34",
           "peak_price": 4640.8
         },
         "BTC-USD": {
@@ -2806,7 +2806,7 @@
           "reason": "🏰 Burggraben & Bilanz-Audit: 🛡️ Solide Bilanz | Piotroski: 7 / 9 (✅ Gute Solidität) | Analystenpotenzial 26.4% (ungedeckelt gekauft) | ⚖️ Tribunal (BUY): Der langfrist_score von 100, ein starker Piotroski-Score von 7 / 9 und ein moderates KGV von 20.33 spiegeln eine exzellente, mandatskonforme Bilanz- und Qualitätsbasis wider, während die Ausschlusskriterien (Piotroski < 4, Datenabdeckung < 50%, Sektor-Klumpenrisiko im Tech-Bereich mit UBER nicht übermässig verdichtet, reines Momentum) nicht greifen.",
           "derivative_type": "STOCK",
           "peak_price": 227.5642,
-          "last_updated": "15:06:37"
+          "last_updated": "15:51:34"
         }
       },
       "history": [
@@ -3012,8 +3012,21 @@
       ]
     },
     "day_trading": {
-      "cash": 4471.649746782338,
-      "positions": {},
+      "cash": 4111.129107141039,
+      "positions": {
+        "AAVE-USD": {
+          "symbol": "AAVE-USD",
+          "name": "Aave USD",
+          "shares": 3.7771,
+          "buy_price": 95.1835,
+          "current_price": 94.71,
+          "buy_date": "2026-12-25 15:51",
+          "stop_loss": 85.239,
+          "take_profit": null,
+          "reason": "⚡ Daytrade (+1.3% Spike, Score 95/100 [volu25 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
+          "derivative_type": "STOCK"
+        }
+      },
       "history": [
         {
           "type": "BUY",
@@ -7889,6 +7902,17 @@
           "pnl_pct": 1.44,
           "date": "2026-12-24 21:01",
           "reason": "🛡️ EOD Pflichtverkauf (+1.6%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "BUY",
+          "symbol": "AAVE-USD",
+          "name": "Aave USD",
+          "product_type": "STOCK",
+          "shares": 3.7771,
+          "price": 94.71,
+          "total": 359.52,
+          "date": "2026-12-25 15:51",
+          "reason": "⚡ Daytrade (+1.3% Spike, Score 95/100 [volu25 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
@@ -7953,7 +7977,7 @@
     "short_term_HUBS": "2026-12-02T23:36:56.038750+01:00",
     "long_term_HUBS": "2026-12-25T19:11:46.677056+01:00",
     "short_term_CHPT": "2026-12-04T21:31:48.793259+01:00",
-    "long_term_STRK-USD": "2026-12-25T13:06:46.911548+01:00",
+    "long_term_STRK-USD": "2026-12-25T19:51:41.431067+01:00",
     "long_term_ZS=F": "2026-12-25T11:21:49.182296+01:00",
     "short_term_ISRG": "2026-12-11T11:01:50.569816+01:00",
     "short_term_BATS.L": "2026-12-14T11:21:23.826171+01:00",

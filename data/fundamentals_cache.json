@@ -3292,10 +3292,43 @@
   }
  },
  "CRWD": {
-  "fetched_ts": 1797604291.3819928,
+  "fetched_ts": 1798210299.3274758,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 4,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": false,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": false,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 24.87,
+   "altman_detail": {
+    "X1": 0.292,
+    "X2": -0.116,
+    "X3": -0.009,
+    "X4": 40.457,
+    "X5": 0.434
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.95,
+   "beneish_detail": {
+    "DSRI": 0.991,
+    "GMI": 1.004,
+    "AQI": 1.171,
+    "SGI": 1.217,
+    "DEPI": 0.965,
+    "SGAI": 1.025,
+    "LVGI": 0.92,
+    "TATA": -0.16
+   },
+   "computed_at": "2026-12-25"
   }
  },
  "SHEL.L": {
