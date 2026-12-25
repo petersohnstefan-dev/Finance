@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-25 08:56:00",
+    "time_str": "08:56:00",
+    "data_age_min": 2.0,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.06,
+    "change_1min_pct": 1.31,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD explodiert um +1.31% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-25 08:56:00",
+    "time_str": "08:56:00",
+    "data_age_min": 1.0,
+    "window_span_min": 5.0,
+    "symbol": "BONK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.01,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BONK-USD explodiert um +1.01% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-25 07:55:59",
     "time_str": "07:55:59",
     "data_age_min": 2.0,
@@ -622,31 +648,5 @@
     "vol_ratio": 0.58,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 BONK-USD stürzt um -1.01% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-24 19:01:25",
-    "time_str": "19:01:25",
-    "data_age_min": 2.4,
-    "window_span_min": 5.0,
-    "symbol": "SEDG",
-    "direction": "SHORT",
-    "trigger_price": 20.6,
-    "change_1min_pct": 0.6,
-    "vol_ratio": 2.87,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SEDG stürzt um -0.60% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-24 19:01:24",
-    "time_str": "19:01:24",
-    "data_age_min": 2.4,
-    "window_span_min": 5.0,
-    "symbol": "SRPT",
-    "direction": "LONG",
-    "trigger_price": 13.99,
-    "change_1min_pct": 0.54,
-    "vol_ratio": 2.72,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SRPT explodiert um +0.54% in 5 Min.! Momentum aktiv."
   }
 ]
