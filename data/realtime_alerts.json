@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-25 15:31:13",
+    "time_str": "15:31:13",
+    "data_age_min": 0.2,
+    "window_span_min": 5.0,
+    "symbol": "PENDLE-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.95,
+    "change_1min_pct": 1.15,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PENDLE-USD stürzt um -1.15% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-25 15:01:19",
     "time_str": "15:01:19",
     "data_age_min": 0.3,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 CELH stürzt um -0.80% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-24 19:11:10",
-    "time_str": "19:11:10",
-    "data_age_min": 2.2,
-    "window_span_min": 5.0,
-    "symbol": "ORCL",
-    "direction": "SHORT",
-    "trigger_price": 119.21,
-    "change_1min_pct": 0.68,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ORCL stürzt um -0.68% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
