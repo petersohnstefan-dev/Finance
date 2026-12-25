@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-25 15:01:19",
+    "time_str": "15:01:19",
+    "data_age_min": 0.3,
+    "window_span_min": 5.0,
+    "symbol": "PENDLE-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.96,
+    "change_1min_pct": 1.21,
+    "vol_ratio": 0.06,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PENDLE-USD stürzt um -1.21% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-25 15:01:18",
+    "time_str": "15:01:18",
+    "data_age_min": 0.3,
+    "window_span_min": 5.0,
+    "symbol": "BONK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.01,
+    "vol_ratio": 0.4,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BONK-USD explodiert um +1.01% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-25 14:50:59",
     "time_str": "14:50:59",
     "data_age_min": 3.0,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ORCL stürzt um -0.68% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-24 19:11:06",
-    "time_str": "19:11:06",
-    "data_age_min": 11.1,
-    "window_span_min": 6.0,
-    "symbol": "BLNK",
-    "direction": "SHORT",
-    "trigger_price": 6.33,
-    "change_1min_pct": 0.78,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BLNK stürzt um -0.78% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-24 19:11:06",
-    "time_str": "19:11:06",
-    "data_age_min": 3.1,
-    "window_span_min": 4.0,
-    "symbol": "ENVX",
-    "direction": "LONG",
-    "trigger_price": 1.4,
-    "change_1min_pct": 0.56,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ENVX explodiert um +0.56% in 5 Min.! Momentum aktiv."
   }
 ]
