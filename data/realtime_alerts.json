@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-25 17:01:24",
+    "time_str": "17:01:24",
+    "data_age_min": 1.4,
+    "window_span_min": 5.0,
+    "symbol": "PENDLE-USD",
+    "direction": "LONG",
+    "trigger_price": 0.95,
+    "change_1min_pct": 1.27,
+    "vol_ratio": 0.09,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PENDLE-USD explodiert um +1.27% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-25 16:46:04",
     "time_str": "16:46:04",
     "data_age_min": 1.1,
@@ -635,18 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MRNA stürzt um -0.53% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-24 19:21:03",
-    "time_str": "19:21:03",
-    "data_age_min": 2.1,
-    "window_span_min": 4.0,
-    "symbol": "ETHA",
-    "direction": "SHORT",
-    "trigger_price": 35.23,
-    "change_1min_pct": 0.62,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ETHA stürzt um -0.62% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
