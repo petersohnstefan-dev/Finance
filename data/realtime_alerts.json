@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-25 11:41:02",
+    "time_str": "11:41:02",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "PENDLE-USD",
+    "direction": "LONG",
+    "trigger_price": 1.0,
+    "change_1min_pct": 2.11,
+    "vol_ratio": 4.15,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PENDLE-USD explodiert um +2.11% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-25 10:10:54",
     "time_str": "10:10:54",
     "data_age_min": 1.9,
@@ -635,18 +648,5 @@
     "vol_ratio": 0.34,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 FBTC stürzt um -0.66% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-24 19:05:55",
-    "time_str": "19:05:55",
-    "data_age_min": 1.9,
-    "window_span_min": 5.0,
-    "symbol": "IBIT",
-    "direction": "SHORT",
-    "trigger_price": 27.88,
-    "change_1min_pct": 0.71,
-    "vol_ratio": 1.63,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 IBIT stürzt um -0.71% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
