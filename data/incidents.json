@@ -1,5 +1,21 @@
 [
  {
+  "timestamp": "2026-12-26 01:26:14",
+  "component": "ai_journal",
+  "kind": "param_change_rejected",
+  "severity": "info",
+  "message": "Depot short_term: 2 Parameteraenderung(en) abgelehnt",
+  "context": {
+   "depot": "short_term",
+   "abgelehnt": {
+    "short_term_stop_loss_pct": "seit der Aenderung am 2026-12-23 (0.11 -> 0.12) erst 1 abgeschlossene Trades; mindestens 5 noetig, um die Wirkung zu beurteilen",
+    "short_term_stop_atr_mult": "seit der Aenderung am 2026-12-18 (2.0 -> 2.25) erst 2 abgeschlossene Trades; mindestens 5 noetig, um die Wirkung zu beurteilen"
+   }
+  },
+  "count": 1,
+  "last_seen": "2026-12-26 01:26:14"
+ },
+ {
   "timestamp": "2026-12-19 00:50:25",
   "component": "ai_journal",
   "kind": "param_change_rejected",
