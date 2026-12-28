@@ -1750,10 +1750,43 @@
   }
  },
  "MRNA": {
-  "fetched_ts": 1797604880.6836853,
+  "fetched_ts": 1798468905.4656634,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 4,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": false,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": false
+   },
+   "altman_z": 16.09,
+   "altman_detail": {
+    "X1": 0.369,
+    "X2": 0.585,
+    "X3": -0.224,
+    "X4": 25.672,
+    "X5": 0.158
+   },
+   "altman_not_applicable": false,
+   "sector": "Healthcare",
+   "beneish_m": -3.36,
+   "beneish_detail": {
+    "DSRI": 0.856,
+    "GMI": 0.989,
+    "AQI": 1.167,
+    "SGI": 0.601,
+    "DEPI": 0.858,
+    "SGAI": 1.443,
+    "LVGI": 1.013,
+    "TATA": -0.077
+   },
+   "computed_at": "2026-12-28"
   }
  },
  "HG=F": {
