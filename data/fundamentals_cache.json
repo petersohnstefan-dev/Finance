@@ -14,10 +14,43 @@
   }
  },
  "ENPH": {
-  "fetched_ts": 1797886288.5517645,
+  "fetched_ts": 1798491397.4506629,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 6,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": false,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": false,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 1.73,
+   "altman_detail": {
+    "X1": 0.383,
+    "X2": -0.058,
+    "X3": 0.06,
+    "X4": 1.226,
+    "X5": 0.42
+   },
+   "altman_not_applicable": false,
+   "sector": "Technology",
+   "beneish_m": -2.54,
+   "beneish_detail": {
+    "DSRI": 0.928,
+    "GMI": 1.014,
+    "AQI": 0.527,
+    "SGI": 1.107,
+    "DEPI": 0.959,
+    "SGAI": 0.892,
+    "LVGI": 0.913,
+    "TATA": 0.01
+   },
+   "computed_at": "2026-12-28"
   }
  },
  "VKTX": {
