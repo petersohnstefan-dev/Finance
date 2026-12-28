@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-28 18:31:07",
+    "time_str": "18:31:07",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "CHPT",
+    "direction": "SHORT",
+    "trigger_price": 12.76,
+    "change_1min_pct": 1.01,
+    "vol_ratio": 1.53,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CHPT stürzt um -1.01% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-28 18:31:07",
+    "time_str": "18:31:07",
+    "data_age_min": 1.1,
+    "window_span_min": 5.0,
+    "symbol": "PL",
+    "direction": "LONG",
+    "trigger_price": 12.01,
+    "change_1min_pct": 0.5,
+    "vol_ratio": 7.16,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PL explodiert um +0.50% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-28 18:31:05",
+    "time_str": "18:31:05",
+    "data_age_min": 0.1,
+    "window_span_min": 5.0,
+    "symbol": "PACB",
+    "direction": "LONG",
+    "trigger_price": 1.73,
+    "change_1min_pct": 4.54,
+    "vol_ratio": 7.11,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PACB explodiert um +4.54% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-28 18:26:04",
     "time_str": "18:26:04",
     "data_age_min": 14.1,
@@ -609,44 +648,5 @@
     "vol_ratio": 2.47,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 ASTS stürzt um -0.82% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 17:16:02",
-    "time_str": "17:16:02",
-    "data_age_min": 1.1,
-    "window_span_min": 5.0,
-    "symbol": "MSTR",
-    "direction": "SHORT",
-    "trigger_price": 62.57,
-    "change_1min_pct": 0.56,
-    "vol_ratio": 1.14,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MSTR stürzt um -0.56% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 17:11:12",
-    "time_str": "17:11:12",
-    "data_age_min": 1.2,
-    "window_span_min": 5.0,
-    "symbol": "MNTS",
-    "direction": "LONG",
-    "trigger_price": 1.78,
-    "change_1min_pct": 1.71,
-    "vol_ratio": 0.3,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MNTS explodiert um +1.71% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 17:11:11",
-    "time_str": "17:11:11",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "CAVA",
-    "direction": "LONG",
-    "trigger_price": 55.29,
-    "change_1min_pct": 0.78,
-    "vol_ratio": 0.48,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 CAVA explodiert um +0.78% in 5 Min.! Momentum aktiv."
   }
 ]
