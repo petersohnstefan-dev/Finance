@@ -94,10 +94,43 @@
   }
  },
  "SRT3.DE": {
-  "fetched_ts": 1791231105.9658542,
+  "fetched_ts": 1798491729.6157827,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 8,
+   "piotroski_detail": {
+    "ROA positiv": true,
+    "Operativer Cashflow positiv": true,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": true,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": false,
+    "Keine Kapitalverwässerung": true,
+    "Bruttomarge gestiegen": true,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 2.67,
+   "altman_detail": {
+    "X1": -0.021,
+    "X2": null,
+    "X3": 0.053,
+    "X4": 3.587,
+    "X5": 0.364
+   },
+   "altman_not_applicable": false,
+   "sector": "N/A",
+   "beneish_m": -2.98,
+   "beneish_detail": {
+    "DSRI": 0.719,
+    "GMI": 0.975,
+    "AQI": 1.015,
+    "SGI": 1.047,
+    "DEPI": 1.031,
+    "SGAI": 0.969,
+    "LVGI": 0.98,
+    "TATA": -0.062
+   },
+   "computed_at": "2026-12-28"
   }
  },
  "GYC.DE": {
