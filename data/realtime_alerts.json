@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-28 22:11:11",
+    "time_str": "22:11:11",
+    "data_age_min": 1.1,
+    "window_span_min": 3.1,
+    "symbol": "ZTS",
+    "direction": "LONG",
+    "trigger_price": 84.83,
+    "change_1min_pct": 0.59,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ZTS explodiert um +0.59% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-28 22:11:06",
+    "time_str": "22:11:06",
+    "data_age_min": 2.5,
+    "window_span_min": 3.6,
+    "symbol": "LUNR",
+    "direction": "LONG",
+    "trigger_price": 9.55,
+    "change_1min_pct": 0.63,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 LUNR explodiert um +0.63% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-28 22:11:06",
+    "time_str": "22:11:06",
+    "data_age_min": 3.5,
+    "window_span_min": 5.7,
+    "symbol": "FOUR",
+    "direction": "SHORT",
+    "trigger_price": 41.1,
+    "change_1min_pct": 2.8,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 FOUR stürzt um -2.80% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-28 22:05:59",
     "time_str": "22:05:59",
     "data_age_min": 7.0,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.57,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 LCID stürzt um -0.70% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 21:41:08",
-    "time_str": "21:41:08",
-    "data_age_min": 1.2,
-    "window_span_min": 5.0,
-    "symbol": "BEAM",
-    "direction": "LONG",
-    "trigger_price": 26.1,
-    "change_1min_pct": 0.95,
-    "vol_ratio": 1.99,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BEAM explodiert um +0.95% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 21:35:59",
-    "time_str": "21:35:59",
-    "data_age_min": 1.0,
-    "window_span_min": 2.0,
-    "symbol": "MNTS",
-    "direction": "SHORT",
-    "trigger_price": 1.72,
-    "change_1min_pct": 0.52,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MNTS stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 21:35:59",
-    "time_str": "21:35:59",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "LUNR",
-    "direction": "SHORT",
-    "trigger_price": 9.47,
-    "change_1min_pct": 0.63,
-    "vol_ratio": 1.16,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 LUNR stürzt um -0.63% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
