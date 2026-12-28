@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-28 21:01:27",
+    "time_str": "21:01:27",
+    "data_age_min": 1.5,
+    "window_span_min": 5.0,
+    "symbol": "CHPT",
+    "direction": "SHORT",
+    "trigger_price": 12.71,
+    "change_1min_pct": 0.55,
+    "vol_ratio": 0.43,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 CHPT stürzt um -0.55% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-28 21:01:25",
+    "time_str": "21:01:25",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "DNA",
+    "direction": "SHORT",
+    "trigger_price": 6.62,
+    "change_1min_pct": 0.61,
+    "vol_ratio": 4.17,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DNA stürzt um -0.61% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-28 21:01:25",
+    "time_str": "21:01:25",
+    "data_age_min": 0.4,
+    "window_span_min": 5.0,
+    "symbol": "PACB",
+    "direction": "LONG",
+    "trigger_price": 1.73,
+    "change_1min_pct": 0.58,
+    "vol_ratio": 0.79,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PACB explodiert um +0.58% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-28 20:56:31",
     "time_str": "20:56:31",
     "data_age_min": 2.5,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.57,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 LUNR explodiert um +0.68% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 18:35:55",
-    "time_str": "18:35:55",
-    "data_age_min": 0.9,
-    "window_span_min": 4.0,
-    "symbol": "SHLS",
-    "direction": "SHORT",
-    "trigger_price": 6.66,
-    "change_1min_pct": 0.67,
-    "vol_ratio": 1.92,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SHLS stürzt um -0.67% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 18:35:55",
-    "time_str": "18:35:55",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "SEDG",
-    "direction": "SHORT",
-    "trigger_price": 20.22,
-    "change_1min_pct": 0.59,
-    "vol_ratio": 0.8,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 SEDG stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-28 18:35:55",
-    "time_str": "18:35:55",
-    "data_age_min": 0.9,
-    "window_span_min": 5.0,
-    "symbol": "ENPH",
-    "direction": "SHORT",
-    "trigger_price": 21.78,
-    "change_1min_pct": 0.62,
-    "vol_ratio": 1.2,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ENPH stürzt um -0.62% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]

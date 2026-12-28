@@ -3012,37 +3012,8 @@
       ]
     },
     "day_trading": {
-      "cash": 3746.71226111369,
-      "positions": {
-        "MU": {
-          "symbol": "MU",
-          "name": "Micron Technology, Inc.",
-          "shares": 0.4903,
-          "buy_price": 729.9871,
-          "current_price": 744.3,
-          "buy_date": "2026-12-28 14:51",
-          "stop_loss": 730.72,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.4% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "peak_price": 760.19,
-          "last_updated": "20:46:44"
-        },
-        "SMCI": {
-          "symbol": "SMCI",
-          "name": "Super Micro Computer, Inc.",
-          "shares": 13.3468,
-          "buy_price": 26.8235,
-          "current_price": 26.75,
-          "buy_date": "2026-12-28 15:37",
-          "stop_loss": 24.093,
-          "take_profit": null,
-          "reason": "⚡ Daytrade (+1.4% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%",
-          "derivative_type": "STOCK",
-          "last_updated": "20:46:44",
-          "peak_price": 27.02
-        }
-      },
+      "cash": 4465.22553673369,
+      "positions": {},
       "history": [
         {
           "type": "BUY",
@@ -7965,6 +7936,34 @@
           "total": 358.01,
           "date": "2026-12-28 15:37",
           "reason": "⚡ Daytrade (+1.4% Spike, Score 70/100 [volu0 tren20 spik15 stop20 mark15]) | 1x Aktie | Risiko 10%"
+        },
+        {
+          "type": "SELL",
+          "symbol": "MU",
+          "name": "Micron Technology, Inc.",
+          "product_type": "STOCK",
+          "shares": 0.4903,
+          "buy_price": 729.9871,
+          "sell_price": 742.8114,
+          "total": 364.2,
+          "pnl": 6.29,
+          "pnl_pct": 1.76,
+          "date": "2026-12-28 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (+2.0%) — Kein Übernacht-Risiko"
+        },
+        {
+          "type": "SELL",
+          "symbol": "SMCI",
+          "name": "Super Micro Computer, Inc.",
+          "product_type": "STOCK",
+          "shares": 13.3468,
+          "buy_price": 26.8235,
+          "sell_price": 26.6965,
+          "total": 356.31,
+          "pnl": -1.7,
+          "pnl_pct": -0.47,
+          "date": "2026-12-28 21:01",
+          "reason": "🛡️ EOD Pflichtverkauf (-0.3%) — Kein Übernacht-Risiko"
         }
       ],
       "name": "🔥 Daytrader-Depot (Intraday / Momentum mit Risiko-Budget)",
