@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-29 17:01:17",
+    "time_str": "17:01:17",
+    "data_age_min": 0.3,
+    "window_span_min": 5.0,
+    "symbol": "RDDT",
+    "direction": "SHORT",
+    "trigger_price": 108.49,
+    "change_1min_pct": 0.62,
+    "vol_ratio": 1.2,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RDDT stürzt um -0.62% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-29 17:01:17",
+    "time_str": "17:01:17",
+    "data_age_min": 0.3,
+    "window_span_min": 5.0,
+    "symbol": "MRNA",
+    "direction": "LONG",
+    "trigger_price": 248.81,
+    "change_1min_pct": 0.84,
+    "vol_ratio": 1.37,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 MRNA explodiert um +0.84% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-29 17:01:15",
+    "time_str": "17:01:15",
+    "data_age_min": 0.3,
+    "window_span_min": 5.0,
+    "symbol": "BONK-USD",
+    "direction": "LONG",
+    "trigger_price": 0.0,
+    "change_1min_pct": 1.07,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 BONK-USD explodiert um +1.07% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-29 16:55:59",
     "time_str": "16:55:59",
     "data_age_min": 1.0,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.66,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 EZBC stürzt um -0.65% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-29 16:25:57",
-    "time_str": "16:25:57",
-    "data_age_min": 1.0,
-    "window_span_min": 6.0,
-    "symbol": "BRRR",
-    "direction": "SHORT",
-    "trigger_price": 13.51,
-    "change_1min_pct": 0.59,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 BRRR stürzt um -0.59% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-29 16:25:57",
-    "time_str": "16:25:57",
-    "data_age_min": 3.0,
-    "window_span_min": 7.0,
-    "symbol": "HODL",
-    "direction": "SHORT",
-    "trigger_price": 13.56,
-    "change_1min_pct": 0.57,
-    "vol_ratio": 2.26,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 HODL stürzt um -0.57% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-29 16:25:57",
-    "time_str": "16:25:57",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "FBTC",
-    "direction": "SHORT",
-    "trigger_price": 41.66,
-    "change_1min_pct": 0.57,
-    "vol_ratio": 2.51,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 FBTC stürzt um -0.57% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
