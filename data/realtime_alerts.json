@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-29 21:05:56",
+    "time_str": "21:05:56",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "QS",
+    "direction": "LONG",
+    "trigger_price": 2.56,
+    "change_1min_pct": 0.59,
+    "vol_ratio": 1.08,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 QS explodiert um +0.59% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-29 21:05:55",
+    "time_str": "21:05:55",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "RXRX",
+    "direction": "LONG",
+    "trigger_price": 3.11,
+    "change_1min_pct": 0.65,
+    "vol_ratio": 0.95,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 RXRX explodiert um +0.65% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-29 21:01:20",
     "time_str": "21:01:20",
     "data_age_min": 0.4,
@@ -622,31 +648,5 @@
     "vol_ratio": 6.76,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 COIN stürzt um -0.69% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-29 18:56:08",
-    "time_str": "18:56:08",
-    "data_age_min": 0.1,
-    "window_span_min": 5.0,
-    "symbol": "ELF",
-    "direction": "LONG",
-    "trigger_price": 98.26,
-    "change_1min_pct": 0.61,
-    "vol_ratio": 1.83,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ELF explodiert um +0.61% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-29 18:50:59",
-    "time_str": "18:50:59",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "PL",
-    "direction": "SHORT",
-    "trigger_price": 12.05,
-    "change_1min_pct": 0.52,
-    "vol_ratio": 1.18,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PL stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
