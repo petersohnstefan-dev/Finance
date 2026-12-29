@@ -1828,10 +1828,43 @@
   }
  },
  "BEAM": {
-  "fetched_ts": 1797017497.6254945,
+  "fetched_ts": 1798568207.9787424,
   "scores": {
-   "available": false,
-   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
+   "available": true,
+   "piotroski": 4,
+   "piotroski_detail": {
+    "ROA positiv": false,
+    "Operativer Cashflow positiv": false,
+    "ROA gestiegen": true,
+    "Cashflow > Gewinn (keine Accruals)": false,
+    "Verschuldung gesunken": true,
+    "Liquiditätsgrad gestiegen": true,
+    "Keine Kapitalverwässerung": false,
+    "Bruttomarge gestiegen": null,
+    "Kapitalumschlag gestiegen": true
+   },
+   "altman_z": 5.41,
+   "altman_detail": {
+    "X1": 0.791,
+    "X2": -1.108,
+    "X3": -0.259,
+    "X4": 11.286,
+    "X5": 0.094
+   },
+   "altman_not_applicable": false,
+   "sector": "Healthcare",
+   "beneish_m": -0.23,
+   "beneish_detail": {
+    "DSRI": null,
+    "GMI": null,
+    "AQI": 1.256,
+    "SGI": 2.2,
+    "DEPI": 0.939,
+    "SGAI": 0.464,
+    "LVGI": 0.534,
+    "TATA": 0.179
+   },
+   "computed_at": "2026-12-29"
   }
  },
  "RXRX": {
