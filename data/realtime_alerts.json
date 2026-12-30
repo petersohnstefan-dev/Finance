@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-30 14:11:07",
+    "time_str": "14:11:07",
+    "data_age_min": 0.5,
+    "window_span_min": 6.6,
+    "symbol": "ENVX",
+    "direction": "SHORT",
+    "trigger_price": 1.18,
+    "change_1min_pct": 0.76,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENVX stürzt um -0.76% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-30 14:11:06",
+    "time_str": "14:11:06",
+    "data_age_min": 0.7,
+    "window_span_min": 3.4,
+    "symbol": "DNA",
+    "direction": "LONG",
+    "trigger_price": 7.29,
+    "change_1min_pct": 0.69,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DNA explodiert um +0.69% in 5 Min.! Momentum aktiv."
+  },
+  {
     "timestamp": "2026-12-30 14:06:04",
     "time_str": "14:06:04",
     "data_age_min": 1.8,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 SYK stürzt um -1.11% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-29 22:56:06",
-    "time_str": "22:56:06",
-    "data_age_min": 0.3,
-    "window_span_min": 4.8,
-    "symbol": "QBTS",
-    "direction": "SHORT",
-    "trigger_price": 8.94,
-    "change_1min_pct": 0.65,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QBTS stürzt um -0.65% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-29 22:56:01",
-    "time_str": "22:56:01",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "WIF-USD",
-    "direction": "LONG",
-    "trigger_price": 0.12,
-    "change_1min_pct": 1.54,
-    "vol_ratio": 1.06,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 WIF-USD explodiert um +1.54% in 5 Min.! Momentum aktiv."
   }
 ]
