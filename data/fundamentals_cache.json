@@ -1420,43 +1420,10 @@
   }
  },
  "ESTC": {
-  "fetched_ts": 1797518798.4600086,
+  "fetched_ts": 1798730783.1995964,
   "scores": {
-   "available": true,
-   "piotroski": 6,
-   "piotroski_detail": {
-    "ROA positiv": true,
-    "Operativer Cashflow positiv": true,
-    "ROA gestiegen": true,
-    "Cashflow > Gewinn (keine Accruals)": false,
-    "Verschuldung gesunken": true,
-    "Liquiditätsgrad gestiegen": false,
-    "Keine Kapitalverwässerung": true,
-    "Bruttomarge gestiegen": true,
-    "Kapitalumschlag gestiegen": false
-   },
-   "altman_z": 3.23,
-   "altman_detail": {
-    "X1": 0.26,
-    "X2": -0.232,
-    "X3": 0.007,
-    "X4": 4.45,
-    "X5": 0.552
-   },
-   "altman_not_applicable": false,
-   "sector": "Technology",
-   "beneish_m": -7.12,
-   "beneish_detail": {
-    "DSRI": 1.054,
-    "GMI": 0.978,
-    "AQI": -11.191,
-    "SGI": 1.173,
-    "DEPI": 0.986,
-    "SGAI": 0.974,
-    "LVGI": 0.926,
-    "TATA": 0.013
-   },
-   "computed_at": "2026-12-17"
+   "available": false,
+   "reason": "Weniger als zwei Geschäftsjahre verfügbar"
   }
  },
  "ARGX": {
@@ -1488,7 +1455,7 @@
   }
  },
  "BILL": {
-  "fetched_ts": 1794925282.9070003,
+  "fetched_ts": 1798730782.6754334,
   "scores": {
    "available": false,
    "reason": "Weniger als zwei Geschäftsjahre verfügbar"
