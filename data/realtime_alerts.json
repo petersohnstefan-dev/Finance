@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-31 20:45:53",
+    "time_str": "20:45:53",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "SES",
+    "direction": "LONG",
+    "trigger_price": 5.7,
+    "change_1min_pct": 1.78,
+    "vol_ratio": 1.39,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SES explodiert um +1.78% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-31 20:45:53",
+    "time_str": "20:45:53",
+    "data_age_min": 0.9,
+    "window_span_min": 5.0,
+    "symbol": "DDOG",
+    "direction": "LONG",
+    "trigger_price": 200.2,
+    "change_1min_pct": 0.63,
+    "vol_ratio": 1.23,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 DDOG explodiert um +0.63% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-31 20:45:52",
+    "time_str": "20:45:52",
+    "data_age_min": 0.9,
+    "window_span_min": 4.0,
+    "symbol": "PACB",
+    "direction": "SHORT",
+    "trigger_price": 1.62,
+    "change_1min_pct": 0.61,
+    "vol_ratio": 0.2,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PACB stürzt um -0.61% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-31 20:35:55",
     "time_str": "20:35:55",
     "data_age_min": 3.9,
@@ -609,44 +648,5 @@
     "vol_ratio": 1.93,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 CAVA stürzt um -0.71% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-31 18:06:00",
-    "time_str": "18:06:00",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "MNTS",
-    "direction": "LONG",
-    "trigger_price": 1.59,
-    "change_1min_pct": 0.63,
-    "vol_ratio": 0.97,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 MNTS explodiert um +0.63% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-31 18:05:58",
-    "time_str": "18:05:58",
-    "data_age_min": 1.0,
-    "window_span_min": 5.0,
-    "symbol": "PACB",
-    "direction": "LONG",
-    "trigger_price": 1.62,
-    "change_1min_pct": 0.61,
-    "vol_ratio": 0.17,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 PACB explodiert um +0.61% in 5 Min.! Momentum aktiv."
-  },
-  {
-    "timestamp": "2026-12-31 18:01:33",
-    "time_str": "18:01:33",
-    "data_age_min": 1.6,
-    "window_span_min": 5.0,
-    "symbol": "STRK-USD",
-    "direction": "SHORT",
-    "trigger_price": 0.07,
-    "change_1min_pct": 1.32,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 STRK-USD stürzt um -1.32% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
