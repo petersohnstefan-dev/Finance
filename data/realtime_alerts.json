@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-31 17:01:27",
+    "time_str": "17:01:27",
+    "data_age_min": 0.5,
+    "window_span_min": 4.0,
+    "symbol": "SES",
+    "direction": "SHORT",
+    "trigger_price": 5.32,
+    "change_1min_pct": 0.7,
+    "vol_ratio": 0.77,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 SES stürzt um -0.70% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-31 17:01:23",
+    "time_str": "17:01:23",
+    "data_age_min": 1.4,
+    "window_span_min": 6.0,
+    "symbol": "EZBC",
+    "direction": "SHORT",
+    "trigger_price": 28.63,
+    "change_1min_pct": 0.52,
+    "vol_ratio": 0.3,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 EZBC stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
+    "timestamp": "2026-12-31 17:01:23",
+    "time_str": "17:01:23",
+    "data_age_min": 1.4,
+    "window_span_min": 5.0,
+    "symbol": "STRK-USD",
+    "direction": "SHORT",
+    "trigger_price": 0.08,
+    "change_1min_pct": 1.17,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 STRK-USD stürzt um -1.17% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-31 16:55:53",
     "time_str": "16:55:53",
     "data_age_min": 0.9,
@@ -609,44 +648,5 @@
     "vol_ratio": 0.15,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 TIA-USD stürzt um -1.04% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-31 16:16:09",
-    "time_str": "16:16:09",
-    "data_age_min": 1.2,
-    "window_span_min": 5.0,
-    "symbol": "ENVX",
-    "direction": "SHORT",
-    "trigger_price": 1.07,
-    "change_1min_pct": 0.93,
-    "vol_ratio": 2.68,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ENVX stürzt um -0.93% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-31 16:16:09",
-    "time_str": "16:16:09",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "QUBT",
-    "direction": "SHORT",
-    "trigger_price": 5.13,
-    "change_1min_pct": 0.61,
-    "vol_ratio": 0.41,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 QUBT stürzt um -0.61% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-31 16:16:09",
-    "time_str": "16:16:09",
-    "data_age_min": 0.2,
-    "window_span_min": 5.0,
-    "symbol": "RGTI",
-    "direction": "SHORT",
-    "trigger_price": 10.02,
-    "change_1min_pct": 0.94,
-    "vol_ratio": 0.66,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 RGTI stürzt um -0.94% in 5 Min. ab! Panik-Verkauf aktiv."
   }
 ]
