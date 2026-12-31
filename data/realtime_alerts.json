@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-31 13:40:54",
+    "time_str": "13:40:54",
+    "data_age_min": 10.8,
+    "window_span_min": 2.1,
+    "symbol": "ENVX",
+    "direction": "LONG",
+    "trigger_price": 1.11,
+    "change_1min_pct": 0.76,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 ENVX explodiert um +0.76% in 5 Min.! Momentum aktiv."
+  },
+  {
+    "timestamp": "2026-12-31 13:40:54",
+    "time_str": "13:40:54",
+    "data_age_min": 0.4,
+    "window_span_min": 4.5,
+    "symbol": "PL",
+    "direction": "SHORT",
+    "trigger_price": 11.5,
+    "change_1min_pct": 0.52,
+    "vol_ratio": null,
+    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
+    "message": "🚨 PL stürzt um -0.52% in 5 Min. ab! Panik-Verkauf aktiv."
+  },
+  {
     "timestamp": "2026-12-31 13:35:46",
     "time_str": "13:35:46",
     "data_age_min": 2.2,
@@ -622,31 +648,5 @@
     "vol_ratio": null,
     "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
     "message": "🚨 MNTS stürzt um -1.88% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-30 22:41:06",
-    "time_str": "22:41:06",
-    "data_age_min": 1.5,
-    "window_span_min": 3.6,
-    "symbol": "OKTA",
-    "direction": "SHORT",
-    "trigger_price": 255.5,
-    "change_1min_pct": 0.58,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 OKTA stürzt um -0.58% in 5 Min. ab! Panik-Verkauf aktiv."
-  },
-  {
-    "timestamp": "2026-12-30 22:41:04",
-    "time_str": "22:41:04",
-    "data_age_min": 4.0,
-    "window_span_min": 9.1,
-    "symbol": "ETHW",
-    "direction": "LONG",
-    "trigger_price": 11.24,
-    "change_1min_pct": 0.73,
-    "vol_ratio": null,
-    "urgency": "⚡ EXTREM (Sofortiger Intraday-Ausbruch)",
-    "message": "🚨 ETHW explodiert um +0.73% in 5 Min.! Momentum aktiv."
   }
 ]
