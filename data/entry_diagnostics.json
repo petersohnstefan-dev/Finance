@@ -371,19 +371,19 @@
   },
   "2027-01-01": {
     "short_term": {
-      "runs": 112,
-      "scored": 392,
+      "runs": 113,
+      "scored": 394,
       "entries": 0,
       "best_score": 65.7,
-      "above_threshold": 221,
+      "above_threshold": 223,
       "threshold": 55.0,
       "blocks": {
-        "depot_voll": 110,
+        "depot_voll": 111,
         "unter_min_alpha_score": 2
       }
     },
     "day_trading": {
-      "runs": 112,
+      "runs": 113,
       "scored": 20,
       "entries": 1,
       "best_score": 80,
@@ -391,7 +391,7 @@
       "threshold": 75.0,
       "blocks": {
         "ausserhalb_handelszeit": 13,
-        "keine_kandidaten_nach_gates": 90,
+        "keine_kandidaten_nach_gates": 91,
         "unter_min_entry_score": 8
       }
     }
